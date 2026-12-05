@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="KBO FA, 외국인 선수 계약, 트레이드와 선수 이동을 팀별로 모아보는 비공식 팬 프로젝트.">
+  <meta name="description" content="KBO FA, 외국인 선수 계약과 트레이드를 팀별로 모아보는 비공식 팬 프로젝트.">
   <meta name="color-scheme" content="light">
   <title>FA | KBO Stove League</title>
   <link rel="stylesheet" href="styles.css">
@@ -32,7 +32,7 @@
         </div>
       </details>
       <details id="foreign-source-guide" class="footer-guide foreign-source-guide" hidden>
-        <summary><span class="footer-guide-title">자료 출처</span><time id="foreign-update" class="foreign-update"></time></summary>
+        <summary><span class="footer-guide-title">외국인선수 안내</span><time id="foreign-update" class="foreign-update"></time></summary>
         <div class="footer-guide-content">
           <p>계약 정보는 KBO와 각 구단의 발표 및 관련 보도를 바탕으로 정리했습니다.</p>
           <p id="foreign-photo-note">일부 선수는 현 소속 구단 공식 프로필 사진이 공개되기 전까지 AI로 유니폼을 합성한 사진을 사용합니다.</p>
@@ -40,7 +40,16 @@
       </details>
     <span id="board-summary">2027 FA 승인 명단 · 계약 정보 확인 중</span>
     <span class="footer-links"><span>비공식 팬 프로젝트</span></span>
+    <button type="button" id="show-sources" class="footer-sources" aria-haspopup="dialog">자료 출처</button>
   </footer>
+  <dialog id="sources-dialog" class="sources-dialog" aria-labelledby="sources-title">
+    <header>
+      <h2 id="sources-title">자료 출처</h2>
+      <form method="dialog"><button type="submit" aria-label="출처 닫기">×</button></form>
+    </header>
+    <p>확정 계약과 취재 보도는 원문에서 확인할 수 있어요. 일부 외국인선수 사진은 유니폼을 AI로 합성했습니다.</p>
+    <div id="sources-content"></div>
+  </dialog>
   <dialog id="player-dialog" class="profile-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
   <noscript><p class="noscript">현황판을 보려면 브라우저의 JavaScript를 켜주세요.</p></noscript>
 </body>

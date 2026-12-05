@@ -57,11 +57,6 @@
       ? `<img class="team-logo" src="${esc(team.logo)}" alt="${esc(team.label)}" width="80" height="80">`
       : `<span class="team-logo-fallback">${esc(team.label)}</span>`;
   }
-  function pendingBoard(label) {
-    return `<h1 class="sr-only">${esc(label)}</h1><div class="board-scroll" tabindex="0" aria-label="${esc(label)} 구단별 현황"><div class="team-board pending-board">${data.teams.map(team =>
-      `<section class="team-column" data-team="${esc(team.key)}"><h2 class="team-heading">${teamLogo(team)}</h2></section>`
-    ).join("")}</div></div><p class="board-empty-message">공식 발표 자료 준비 중</p>`;
-  }
   function tradeItem(item) {
     if (item.kind === "player") {
       return `<li class="trade-player">${photo(item)}${playerName(item)}</li>`;
@@ -311,9 +306,10 @@
     const asOf = data.fa_watch?.as_of;
     const snapshot = asOf ? `<time class="fa-snapshot" datetime="${esc(asOf)}">${esc(asOf.slice(5, 10).replace("-", "."))} ${esc(asOf.slice(11, 16))} 기준</time>` : "";
     return `<div class="fa-screen"><h1 class="sr-only">${data.fa_year} FA 이적 현황</h1>
-      <div class="movement-grid"><section class="movement-panel" aria-labelledby="watch-heading"><header><h2 id="watch-heading">미정 ${pending}명</h2>${snapshot}</header>
+      <div class="movement-grid"><section class="movement-panel" aria-labelledby="watch-heading"><header><h2 id="watch-heading">FA 구단 동향</h2>${snapshot}</header>
+      ${watched.length ? '<div class="watch-column-labels" aria-hidden="true"><span>FA 선수</span><span>거론 구단</span></div>' : ""}
       <div class="watch-list">${watched.map(item => item.html).join("") || '<p class="watch-empty">관련 소식 확인 중</p>'}</div>${pending > watched.length ? '<a class="watch-roster-link" href="#fa-roster">승인선수 전체 보기</a>' : ""}</section>
-      <section class="movement-panel confirmed-panel" aria-labelledby="confirmed-heading" tabindex="0"><header><h2 id="confirmed-heading">확정 ${confirmed.length}명</h2></header>
+      <section class="movement-panel confirmed-panel" aria-labelledby="confirmed-heading" tabindex="0"><header><h2 id="confirmed-heading">확정 <span class="confirmed-count"><strong>${confirmed.length}</strong>명</span></h2></header>
       <ol class="confirmed-list" aria-label="2026 시즌 최종 순위 · 계약 구단 기준">${data.teams.map((team, index) => {
         const players = confirmed.filter(player => (player.contract_status === "moved" ? player.destination_team_key : player.team_key) === team.key)
           .sort((a, b) => collator.compare(a.name, b.name));
@@ -324,6 +320,55 @@
   function showTabOverflow() {
     tabs.parentElement.classList.toggle("has-more", tabs.scrollWidth - tabs.clientWidth - tabs.scrollLeft > 2);
   }
+  function sourceGroup(title, entries) {
+    const links = new Map();
+    for (const [label, url] of entries) {
+      const href = safeUrl(url);
+      if (href !== "#" && !links.has(href)) links.set(href, label);
+    }
+    if (!links.size) return "";
+    return `<details class="source-group"><summary>${esc(title)}</summary><ul class="credit-list">${[...links].map(([href, label]) =>
+      `<li><a href="${href}" target="_blank" rel="noopener noreferrer">${esc(label)}</a></li>`
+    ).join("")}</ul></details>`;
+  }
+  function sourceGroups() {
+    const foreignDetails = Object.entries(data.foreign.details || {});
+    const faDetails = Object.values(data.fa_details || {});
+    return [
+      sourceGroup("KBO 공시와 시즌 기록", [
+        ["FA 승인 선수 명단", data.fa_source?.url],
+        ["FA 등급 및 보상 기준", data.fa_status?.grade_source_url],
+        ...faDetails.map(detail => [`${detail.name} · 정규시즌 기록`, detail.source]),
+        ...foreignDetails.map(([id, detail]) => [`${data.foreign.players.find(player => player.id === id)?.name || detail.native_name} · 시즌 기록`, detail.stats_source]),
+      ]),
+      sourceGroup("FA 계약과 관련 보도", [
+        ...data.players.map(player => [`${player.name} · 계약 근거`, player.contract_source_url]),
+        ...(data.fa_watch?.players || []).flatMap(player => player.sources.map(story => [`${story.source_name} · ${story.title}`, story.url])),
+        ...faDetails.flatMap(detail => (detail.articles || []).map(article => [`${article.publisher} · ${article.title}`, article.url])),
+      ]),
+      sourceGroup("외국인선수 계약과 트레이드", [
+        ...data.foreign.players.map(player => [`${player.name} · ${player.source_title || "계약 근거"}`, player.source_url]),
+        ...data.events.filter(event => event.category === "trade").map(event => [event.source_title, event.source_url]),
+      ]),
+      sourceGroup("선수 사진과 구단 로고", [
+        ...data.teams.flatMap(team => [[`${team.label} · 로고`, team.source_url], [`${team.label} · 워드마크`, team.wordmark_source_url]]),
+        ...data.players.map(player => [`${player.name} · 프로필 사진`, player.profile_url]),
+        ...data.foreign.players.map(player => [`${player.name} · ${player.photo_kind === "ai_uniform_composite" ? "AI 합성에 사용한 프로필 원본" : "프로필 사진"}`, player.photo_source_url]),
+      ]),
+      sourceGroup("선수 영상", foreignDetails.flatMap(([, detail]) => (detail.videos || []).map(video =>
+        [`${video.channel || "YouTube"} · ${video.title}`, `https://www.youtube.com/watch?v=${video.id}`]
+      ))),
+    ].join("");
+  }
+  const sourcesDialog = document.getElementById("sources-dialog");
+  document.getElementById("show-sources").addEventListener("click", () => {
+    document.getElementById("sources-content").innerHTML = sourceGroups();
+    sourcesDialog.showModal();
+    sourcesDialog.scrollTop = 0;
+  });
+  sourcesDialog.addEventListener("click", event => {
+    if (event.target === sourcesDialog) sourcesDialog.close();
+  });
   function render() {
     cancelWatchHover();
     cancelWatchClose();
@@ -352,16 +397,14 @@
         renderedForeign = data.foreign;
         cutOutBoardPortraits();
       }
-    } else if (state.tab === "trade") {
+    } else {
       panel.innerHTML = tradeBoard();
       cutOutBoardPortraits();
-    } else {
-      panel.innerHTML = pendingBoard(labels[state.tab]);
     }
     document.getElementById("board-summary").textContent = faTabs.has(state.tab)
       ? `${data.fa_year} FA 승인 명단 · ${data.fa_status?.checked_on || data.checked_on} 확인`
       : state.tab === "foreign" ? `${data.foreign.season} 계약 발표 · ${data.foreign.checked_on} 확인`
-      : state.tab === "trade" ? "구단 발표로 확인된 트레이드" : "공식 발표 자료 준비 중";
+      : "구단 발표로 확인된 트레이드";
     document.getElementById("fa-grade-guide").hidden = state.tab !== "fa-roster";
     document.getElementById("foreign-source-guide").hidden = state.tab !== "foreign";
     const foreignUpdate = document.getElementById("foreign-update");

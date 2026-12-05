@@ -16,10 +16,6 @@ window.STOVE_DATA = {
     {
       "id": "trade",
       "label": "트레이드"
-    },
-    {
-      "id": "other",
-      "label": "기타"
     }
   ],
   "instagram": {
