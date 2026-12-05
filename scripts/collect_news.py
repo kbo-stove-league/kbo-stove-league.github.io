@@ -4,6 +4,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 import json
 from pathlib import Path
+from time import sleep
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -56,6 +57,17 @@ def recent_matches(query, cutoff, player_name=None):
         }
 
 
+def collect_query(query, cutoff, name):
+    for attempt in range(3):
+        try:
+            return list(recent_matches(query, cutoff, name))
+        except (OSError, ET.ParseError) as error:
+            permanent = isinstance(error, urllib.error.HTTPError) and error.code < 500 and error.code != 429
+            if permanent or attempt == 2:
+                raise
+            sleep(2 ** attempt)
+
+
 def main():
     now = datetime.now(KOREA)
     cutoff = now.replace(hour=15, minute=0, second=0, microsecond=0) - timedelta(days=1)
@@ -73,11 +85,12 @@ def main():
     failures = []
     for category, query, name in queries:
         try:
-            for article in recent_matches(query, cutoff, name):
+            for article in collect_query(query, cutoff, name):
                 key = (article["search_result_url"], category, name)
                 candidates[key] = {**article, "category": category, "player": name}
         except (OSError, urllib.error.URLError, ET.ParseError, ValueError) as error:
             failures.append({"query": query, "error": str(error)})
+            print(f"Search failed: {query} ({error})")
 
     report = {
         "checked_at": now.isoformat(),
