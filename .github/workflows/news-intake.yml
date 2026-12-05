@@ -1,0 +1,32 @@
+name: Collect KBO news candidates
+
+on:
+  schedule:
+    # Korean time 00:17, 02:17, …, 22:17.
+    - cron: '17 1-23/2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: news-intake
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Collect recent article candidates
+        run: python3 scripts/collect_news.py
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: kbo-news-review
+          path: news-review.json
+          retention-days: 7
+          if-no-files-found: error
