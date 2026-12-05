@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KBO FA, 외국인 선수 계약, 트레이드와 선수 이동을 팀별로 모아보는 비공식 팬 프로젝트.">
+  <meta name="color-scheme" content="light">
+  <title>FA | KBO Stove League</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="board-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#board">현황판으로 이동</a>
+  <header class="site-header">
+    <a class="brand" href="#fa" aria-label="KBO Stove League 홈"><span class="brand-kbo">KBO</span><span class="brand-title">Stove League</span></a>
+    <div class="tab-strip"><nav id="tabs" class="tabs" role="tablist" aria-label="소식 종류"></nav></div>
+  </header>
+  <main>
+    <section id="board" class="board" aria-label="스토브리그 현황판">
+      <section id="tab-panel" class="tab-panel" role="tabpanel" tabindex="0"></section>
+    </section>
+  </main>
+  <footer class="site-footer">
+      <details id="fa-grade-guide" class="footer-guide fa-grade-guide" hidden>
+        <summary><span class="fa-grade-title"><span aria-hidden="true">⚾</span> FA 등급 안내</span><small class="fa-roster-note">롯데와 키움은 2027년 KBO FA 승인 선수가 없습니다.</small></summary>
+        <div class="fa-grade-terms">
+          <span><b data-grade="A">A</b> 200% + 선수 1명 또는 300%</span>
+          <span><b data-grade="B">B</b> 100% + 선수 1명 또는 200%</span>
+          <span><b data-grade="C">C</b> 150% · 선수 보상 없음</span>
+          <span>직전 연봉 기준</span>
+        </div>
+      </details>
+      <details id="foreign-source-guide" class="footer-guide foreign-source-guide" hidden>
+        <summary><span class="footer-guide-title">자료 출처</span><time id="foreign-update" class="foreign-update"></time></summary>
+        <div class="footer-guide-content">
+          <p>계약 정보는 KBO와 각 구단의 발표 및 관련 보도를 바탕으로 정리했습니다.</p>
+          <p id="foreign-photo-note">일부 선수는 현 소속 구단 공식 프로필 사진이 공개되기 전까지 AI로 유니폼을 합성한 사진을 사용합니다.</p>
+        </div>
+      </details>
+    <span id="board-summary">2027 FA 승인 명단 · 계약 정보 확인 중</span>
+    <span class="footer-links"><span>비공식 팬 프로젝트</span></span>
+  </footer>
+  <dialog id="player-dialog" class="profile-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+  <noscript><p class="noscript">현황판을 보려면 브라우저의 JavaScript를 켜주세요.</p></noscript>
+</body>
+</html>
