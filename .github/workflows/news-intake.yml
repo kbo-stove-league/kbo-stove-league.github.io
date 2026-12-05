@@ -30,3 +30,39 @@ jobs:
           path: news-review.json
           retention-days: 7
           if-no-files-found: error
+  verify-and-update-fa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.save.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify current KBO FA announcements
+        run: python3 scripts/update_fa.py
+      - name: Save verified FA data
+        id: save
+        run: |
+          set -e
+          if git diff --quiet -- board-data.js; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- board-data.js
+          git commit -m 'Update verified KBO FA contracts'
+          git push origin HEAD:main
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  publish-updated-site:
+    needs: verify-and-update-fa
+    if: needs.verify-and-update-fa.outputs.revision != ''
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+    with:
+      revision: ${{ needs.verify-and-update-fa.outputs.revision }}

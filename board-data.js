@@ -104,14 +104,38 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-03T14:53:48+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-05",
-    "as_of": "2026-12-05T12:00:00+09:00",
-    "updated_at": "2026-12-05T04:14:00.787Z",
+    "checked_on": "2026-12-06",
+    "as_of": "2026-12-06T01:26:01+09:00",
+    "updated_at": "2026-12-05T16:26:01.896Z",
     "recent_since": "2026-12-04T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0001",
         "sources": [
+          {
+            "title": "원태인 삼성 잔류 합의 보도",
+            "source_name": "스타뉴스",
+            "reporter": "김우종",
+            "published_on": "2026-12-06",
+            "published_at": "2026-12-06T00:00:00+09:00",
+            "summary": "스타뉴스는 5일 삼성과 원태인 측이 잔류에 합의했으며, 구단이 이르면 6일 공식 발표할 예정이라고 보도했습니다.",
+            "url": "https://www.starnewskorea.com/sports/2026/12/06/2026120522194847016",
+            "tier": "reported",
+            "team_key": "samsung",
+            "team_context": "잔류 합의 보도"
+          },
+          {
+            "title": "원태인, 삼성 잔류 계약 보도",
+            "source_name": "스포츠조선",
+            "reporter": "이종서",
+            "published_on": "2026-12-05",
+            "published_at": "2026-12-05T23:38:00+09:00",
+            "summary": "스포츠조선은 삼성과 원태인이 5일 잔류 계약을 맺었다고 보도했습니다. 구단 발표와 계약 조건은 별도로 확인 중입니다.",
+            "url": "https://www.chosun.com/sports/baseball/2026/12/05/MEYDKZRVGQ4GCMJXMI2TGNZZGQ/",
+            "tier": "reported",
+            "team_key": "samsung",
+            "team_context": "잔류 합의 보도"
+          },
           {
             "tier": "reported",
             "title": "구자욱 이적 뒤 삼성·NC의 원태인 경쟁에 관심",
@@ -308,7 +332,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "samsung": "조건 상향 보도",
+          "samsung": "잔류 합의 보도",
           "nc": "협상 보도",
           "doosan": "후보 거론",
           "kia": "조건 제안 보도"
@@ -1323,6 +1347,24 @@ window.STOVE_DATA = {
         "c-50030"
       ],
       "articles": [
+        {
+          "title": "원태인 삼성 잔류 합의 보도",
+          "publisher": "스타뉴스",
+          "reporter": "김우종",
+          "date": "2026-12-06",
+          "published_at": "2026-12-06T00:00:00+09:00",
+          "url": "https://www.starnewskorea.com/sports/2026/12/06/2026120522194847016",
+          "tier": "reported"
+        },
+        {
+          "title": "원태인, 삼성 잔류 계약 보도",
+          "publisher": "스포츠조선",
+          "reporter": "이종서",
+          "date": "2026-12-05",
+          "published_at": "2026-12-05T23:38:00+09:00",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/05/MEYDKZRVGQ4GCMJXMI2TGNZZGQ/",
+          "tier": "reported"
+        },
         {
           "title": "구자욱 이적 뒤 삼성·NC의 원태인 경쟁에 관심",
           "publisher": "OSEN",
