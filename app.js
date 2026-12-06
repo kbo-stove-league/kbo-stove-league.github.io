@@ -595,8 +595,8 @@
     return '<button type="button" class="profile-close" data-close aria-label="선수 상세 닫기" title="선수 상세 닫기 (Esc)"><span aria-hidden="true">×</span></button>';
   }
   function profileSectionNav(sections) {
-    return `<nav class="profile-section-nav" aria-label="아래에서 볼 수 있는 정보"><span>바로 가기</span>
-      ${sections.map(([id, label]) => `<button type="button" data-profile-section="${id}">${label} <span aria-hidden="true">↓</span></button>`).join("")}</nav>`;
+    return `<nav class="profile-section-nav" aria-label="상세 정보 바로가기">
+      ${sections.map(([id, label]) => `<button type="button" data-profile-section="${id}" aria-controls="${id}">${label}<span class="profile-jump-icon" aria-hidden="true"></span></button>`).join("")}</nav>`;
   }
   function profileScouting(detail, title) {
     return detail.headline ? `<section class="profile-scouting" aria-label="${esc(title)}"><p class="profile-scouting-label">${esc(title)}</p><p class="profile-headline">${esc(detail.headline)}</p></section>` : "";
@@ -681,18 +681,18 @@
         ${profileHandedness(detail, kind)}
       </div></div>
       ${profileCloseButton()}</div>
-      ${kind === "pitcher" ? profileSectionNav([
-        ["profile-pitch-mix", "구종 구성"],
+      ${profileSectionNav([
+        kind === "pitcher" ? ["profile-pitch-mix", "구종 구성"] : ["profile-season-records", "2026 타격 기록"],
         ["profile-comparison", "비교 선수"],
         ...(articles.length ? [["profile-related-articles", "관련 기사"]] : []),
-      ]) : ""}
+      ])}
     </div>
       ${latest ? `<div class="profile-latest">${evidenceChip(official ? "official" : latest.tier || "reported", official ? "구단 발표 인용" : undefined)}<small>최신 · ${esc(latest.publisher)} · ${esc(latest.date)}</small><a href="${safeUrl(latest.url)}" target="_blank" rel="noopener noreferrer">${articleTitle(latest.title)}</a></div>` : ""}
     <div class="profile-grid">
       <div class="profile-stats">
         ${profileScouting(detail, "FA 시장 평가")}
         ${profileEvaluation(detail)}
-        <section class="profile-section"><div class="profile-section-heading"><h3>2026 정규시즌 ${records}</h3></div>${statsTable(detail, kind, [2026], `2026 정규시즌 ${records}`)}</section>
+        <section class="profile-section"><div class="profile-section-heading"><h3 id="profile-season-records" tabindex="-1">2026 정규시즌 ${records}</h3></div>${statsTable(detail, kind, [2026], `2026 정규시즌 ${records}`)}</section>
         <section class="profile-section"><h3>2023–2025 정규시즌</h3>${statsTable(detail, kind, profileYears.slice(1), `2023년부터 2025년 정규시즌 ${records}`)}</section>
         ${kind === "pitcher" ? profilePitchMix(detail) : ""}
         <section class="profile-section profile-comparison"><h3 id="profile-comparison" tabindex="-1">비교 가능한 선수</h3>
@@ -733,14 +733,16 @@
       </div></div>
       ${profileCloseButton()}
     </div>
-      ${kind === "pitcher" ? profileSectionNav([["profile-pitch-mix", "구종 구성"], ["profile-videos", "투구 영상"]]) : ""}
+      ${profileSectionNav(kind === "pitcher"
+        ? [["profile-pitch-mix", "구종 구성"], ["profile-videos", "투구 영상"]]
+        : [["profile-season-records", "타격 기록"], ...(videos.length ? [["profile-videos", "타격 영상"]] : [])])}
     </div>
     <div class="profile-grid">
       <div class="profile-stats">
         ${profileScouting(detail, "선수 유형")}
         ${profileEvaluation(detail)}
         <section class="profile-section">
-          <div class="profile-section-heading"><h3>${scope}</h3></div>
+          <div class="profile-section-heading"><h3 id="profile-season-records" tabindex="-1">${scope}</h3></div>
           ${rows.length ? `<p class="compare-scroll-hint">표를 좌우로 밀면 나머지 지표를 볼 수 있어요.</p><div class="profile-table-scroll" tabindex="0" role="region" aria-label="${scope}"><table class="profile-table foreign-stat-table" aria-label="${scope}">
             <thead><tr><th scope="col">시즌</th><th scope="col">리그 · 팀</th>${metrics.map(metricHeading).join("")}</tr></thead>
             <tbody>${rows.map(row => `<tr><th scope="row">${esc(row.season)}</th><td>${esc([row.league, row.team].filter(Boolean).join(" · "))}</td>${metrics.map(([key]) => `<td>${esc(row.stats[key] ?? "—")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
