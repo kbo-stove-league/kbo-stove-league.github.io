@@ -95,9 +95,9 @@ window.STOVE_DATA = {
     }
   ],
   "fa_status": {
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-06",
     "grade_source_url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
-    "updated_at": "2026-12-03T14:53:48+09:00"
+    "updated_at": "2026-12-06T12:19:23.380829Z"
   },
   "fa_watch": {
     "checked_on": "2026-12-06",
@@ -105,240 +105,6 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-05T16:26:01.896Z",
     "recent_since": "2026-12-04T15:00:00+09:00",
     "players": [
-      {
-        "player_id": "p-0001",
-        "sources": [
-          {
-            "title": "원태인 삼성 잔류 합의 보도",
-            "source_name": "스타뉴스",
-            "reporter": "김우종",
-            "published_on": "2026-12-06",
-            "published_at": "2026-12-06T00:00:00+09:00",
-            "summary": "스타뉴스는 5일 삼성과 원태인 측이 잔류에 합의했으며, 구단이 이르면 6일 공식 발표할 예정이라고 보도했습니다.",
-            "url": "https://www.starnewskorea.com/sports/2026/12/06/2026120522194847016",
-            "tier": "reported",
-            "team_key": "samsung",
-            "team_context": "잔류 합의 보도"
-          },
-          {
-            "title": "원태인, 삼성 잔류 계약 보도",
-            "source_name": "스포츠조선",
-            "reporter": "이종서",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T23:38:00+09:00",
-            "summary": "스포츠조선은 삼성과 원태인이 5일 잔류 계약을 맺었다고 보도했습니다. 구단 발표와 계약 조건은 별도로 확인 중입니다.",
-            "url": "https://www.chosun.com/sports/baseball/2026/12/05/MEYDKZRVGQ4GCMJXMI2TGNZZGQ/",
-            "tier": "reported",
-            "team_key": "samsung",
-            "team_context": "잔류 합의 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "구자욱 이적 뒤 삼성·NC의 원태인 경쟁에 관심",
-            "source_name": "OSEN",
-            "reporter": "한용섭",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T10:41:00+09:00",
-            "summary": "삼성이 잔류를 추진하고 NC도 영입을 시도하면서 경쟁이 이어진다고 보도했다. 최종 행선지와 계약 금액은 확인되지 않았다.",
-            "url": "https://www.osen.co.kr/article/G1112919427",
-            "team_key": "samsung",
-            "team_context": "삼성·NC 경쟁 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "구자욱 이적 뒤 삼성·NC의 원태인 경쟁에 관심",
-            "source_name": "OSEN",
-            "reporter": "한용섭",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T10:41:00+09:00",
-            "summary": "삼성이 잔류를 추진하고 NC도 영입을 시도하면서 경쟁이 이어진다고 보도했다. 최종 행선지와 계약 금액은 확인되지 않았다.",
-            "url": "https://www.osen.co.kr/article/G1112919427",
-            "team_key": "nc",
-            "team_context": "삼성·NC 경쟁 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "NC가 원태인 영입에 집중한다고 보도",
-            "source_name": "OSEN",
-            "reporter": "손찬익",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T06:40:00+09:00",
-            "summary": "야구 관계자 취재를 바탕으로 NC가 원태인 영입에 적극적이라고 전했다. 구단의 계약 발표는 없었다.",
-            "url": "https://osen.co.kr/article/G1112919400",
-            "team_key": "nc",
-            "team_context": "영입 추진 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "삼성·NC와 함께 KIA도 원태인 영입 경쟁에 거론",
-            "source_name": "OSEN",
-            "reporter": "조형래",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T11:40:00+09:00",
-            "summary": "OSEN은 KIA를 원태인 영입 경쟁 구단으로 언급했다. 이 기사에서 새 조건이나 구단 발언을 공개하지 않았다.",
-            "url": "https://www.mt.co.kr/amp/sports/2026/12/05/202612050959774594O",
-            "team_key": "kia",
-            "team_context": "영입 경쟁 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "NC, 원태인 측과 협상 중",
-            "source_name": "스포츠조선",
-            "published_on": "2026-12-04",
-            "summary": "NC가 영입 의사를 공개적으로 밝힌 뒤 원태인 측과 대화를 이어가고 있다고 전했다.",
-            "url": "https://www.chosun.com/sports/baseball/2026/12/04/MVSTEMBRMM4GCNZVGE2DKMBVG4/",
-            "team_key": "nc",
-            "team_context": "협상 보도",
-            "published_at": "2026-12-04T10:40:00+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "원태인 영입전에 두산도 후보로 거론",
-            "source_name": "엑스포츠뉴스",
-            "published_on": "2026-12-04",
-            "summary": "두산이 영입전 변수로 거론됐으나, 선수 측 접촉이나 조건 제시 여부는 확인되지 않았다.",
-            "url": "https://m.sports.naver.com/kbaseball/article/311/0002087090",
-            "team_key": "doosan",
-            "team_context": "후보 거론",
-            "verified_public_at": "2026-12-04T18:29:00+09:00",
-            "verification_url": "https://www.fmkorea.com/10624770148"
-          },
-          {
-            "tier": "reported",
-            "title": "삼성, 원태인 잔류 조건을 높일 계획이라고 보도",
-            "source_name": "엑스포츠뉴스",
-            "published_on": "2026-12-04",
-            "summary": "4일 저녁 공개된 보도에서 삼성이 조건 상향을 준비 중이며 최종 행선지는 정해지지 않았다고 전했다.",
-            "url": "https://m.sports.naver.com/kbaseball/article/311/0002087090",
-            "team_key": "samsung",
-            "team_context": "조건 상향 보도",
-            "verified_public_at": "2026-12-04T18:29:00+09:00",
-            "verification_url": "https://www.fmkorea.com/10624770148"
-          },
-          {
-            "tier": "reported",
-            "title": "원태인 영입전에 KIA도 관심을 보인다는 보도",
-            "source_name": "인터풋볼",
-            "published_on": "2026-12-04",
-            "summary": "삼성과 NC에 이어 KIA도 원태인 영입에 관심을 보인다고 전했다.",
-            "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699888",
-            "team_key": "kia",
-            "team_context": "관심 보도",
-            "published_at": "2026-12-04T05:54:00+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "KIA, 원태인 측에 계약 조건 제안 보도",
-            "source_name": "엑스포츠뉴스",
-            "published_on": "2026-12-04",
-            "summary": "KIA가 원태인 측에 조건을 전달했다고 전했다. 세부 조건은 확인되지 않았다.",
-            "url": "https://www.xportsnews.com/article/2225704",
-            "team_key": "kia",
-            "team_context": "제안 보도",
-            "published_at": "2026-12-04T00:47:00+09:00"
-          },
-          {
-            "tier": "community",
-            "title": "원태인과 두산의 접촉을 주장한 게시글",
-            "source_name": "FM코리아",
-            "published_on": "2026-12-03",
-            "summary": "게시글에서 접촉을 주장했다. 구단이나 취재 보도로 접촉 여부는 확인되지 않았다.",
-            "url": "https://www.fmkorea.com/10622037059",
-            "team_key": "doosan",
-            "team_context": "접촉 미확인"
-          },
-          {
-            "tier": "reported",
-            "title": "두산의 외부 FA 선택지로 원태인 거론",
-            "source_name": "엑스포츠뉴스",
-            "published_on": "2026-12-03",
-            "summary": "기사가 두산의 선택지로 원태인을 짚었지만 구단이 선수 측에 연락했다고 보도하지 않았다.",
-            "url": "https://www.xportsnews.com/article/2225589",
-            "team_key": "doosan",
-            "team_context": "영입 가능성 분석"
-          },
-          {
-            "tier": "reported",
-            "title": "NC 단장, 원태인 측에 연락했다고 밝혀",
-            "source_name": "스포츠조선",
-            "published_on": "2026-11-24",
-            "summary": "임선남 단장이 선수 측에 연락했고 만남을 추진한다고 전했다.",
-            "url": "https://www.sportschosun.com/baseball/2026-11-24/202611240100146510013644",
-            "team_key": "nc",
-            "team_context": "접촉 공개"
-          },
-          {
-            "tier": "reported",
-            "title": "NC, 원태인 측과 만난 뒤 세부 조건 논의 보도",
-            "source_name": "인터풋볼",
-            "published_on": "2026-12-04",
-            "summary": "NC가 원태인 측 에이전트를 만난 뒤 계약 세부 조건을 논의 중이라고 전했다.",
-            "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699888",
-            "team_key": "nc",
-            "team_context": "협상 보도",
-            "published_at": "2026-12-04T05:54:00+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "구자욱 이탈 이후 삼성의 원태인 잔류 전략에 관심",
-            "source_name": "스포츠조선",
-            "published_on": "2026-12-04",
-            "summary": "구자욱이 떠난 뒤 삼성이 원태인 잔류를 위해 조건을 조정할지가 변수라고 전했다.",
-            "url": "https://www.chosun.com/sports/baseball/2026/12/04/MVSTEMBRMM4GCNZVGE2DKMBVG4/",
-            "team_key": "samsung",
-            "team_context": "잔류 협상 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "삼성 단장, 원태인 잔류에 최선을 다하겠다고 밝혀",
-            "source_name": "스타뉴스",
-            "published_on": "2026-12-03",
-            "summary": "이종열 삼성 단장은 구자욱 계약 발표 뒤 원태인을 잡기 위해 힘쓰겠다고 말했다.",
-            "url": "https://www.starnewskorea.com/sports/2026/12/03/2026120315310394390",
-            "team_key": "samsung",
-            "team_context": "잔류 추진"
-          },
-          {
-            "tier": "reported",
-            "title": "마음 먹으면 초대형 계약 터뜨렸다…NC, 이번엔 원태인, 역대 FA 최고액 계약 영입할까",
-            "source_name": "OSEN",
-            "published_on": "2026-12-02",
-            "summary": "OSEN은 선발 보강이 필요한 NC가 원태인 측을 만나 협상 중이라고 전했다.",
-            "url": "https://www.osen.co.kr/article/G1112917646",
-            "team": "NC",
-            "team_key": "nc",
-            "team_context": "협상 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "MLB 직장폐쇄 이후 원태인의 국내 협상에 관심",
-            "source_name": "OSEN · 머니투데이 게재",
-            "published_on": "2026-12-02",
-            "summary": "OSEN은 메이저리그 직장폐쇄로 원태인의 미국 진출 선택지가 좁아지면서 국내 협상이 속도를 낼 가능성을 짚었다.",
-            "url": "https://www.mt.co.kr/sports/2026/12/02/202612021336772237O"
-          },
-          {
-            "tier": "reported",
-            "title": "NC 단장, 원태인 측에 전화로 연락했다고 밝혀",
-            "source_name": "뉴시스",
-            "published_on": "2026-11-24",
-            "summary": "임선남 NC 단장은 원태인 영입에 관심이 있으며 원태인 측과 유선으로 연락한 뒤 만남을 추진한다고 말했다.",
-            "url": "https://mobile.newsis.com/view/NISX20261124_0003881388",
-            "team": "NC"
-          }
-        ],
-        "team_labels": {
-          "samsung": "잔류 합의 보도",
-          "nc": "협상 보도",
-          "doosan": "후보 거론",
-          "kia": "조건 제안 보도"
-        },
-        "contact_team_keys": [
-          "samsung",
-          "nc",
-          "kia"
-        ]
-      },
       {
         "player_id": "p-0011",
         "sources": [
@@ -916,10 +682,17 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0001.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=69446",
       "grade": "A",
-      "contract_status": "pending",
+      "contract_status": "retained",
       "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017383",
+      "current_contract": {
+        "term": "4년",
+        "total_won": 19500000000,
+        "signing_bonus_won": 10000000000,
+        "options_won": 1500000000,
+        "salary_total_won": 8000000000,
+        "max_total": true
+      },
       "position": "투수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=69446",
       "position_detail": "2026 KBO 정규시즌 삼성 투수 26경기, 145 1/3이닝"
@@ -1343,6 +1116,13 @@ window.STOVE_DATA = {
         "c-50030"
       ],
       "articles": [
+        {
+          "title": "원태인, 삼성 잔류 발표",
+          "publisher": "삼성 라이온즈",
+          "date": "2026-12-06",
+          "url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017383",
+          "tier": "official"
+        },
         {
           "title": "원태인 삼성 잔류 합의 보도",
           "publisher": "스타뉴스",
