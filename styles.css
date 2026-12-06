@@ -370,6 +370,34 @@ html:has(.profile-dialog[open]) { background: #090b0a; }
 .profile-section-nav button:is(:hover, :focus-visible) { border-color: var(--profile-accent); color: var(--profile-accent); }
 .profile-jump-icon { display: grid; place-items: center; width: 16px; height: 16px; border-left: 1px solid var(--line); color: var(--profile-accent); }
 .profile-jump-icon::before { content: ""; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translate(2px, -1px) rotate(45deg); }
+.fan-discussion { border-top: 1px solid var(--line); padding-top: 18px; }
+.fan-discussion [hidden] { display: none; }
+.discussion-opinion { padding: 14px; border: 1px solid var(--line); border-left: 3px solid var(--profile-accent); background: var(--soft); }
+.discussion-opinion > div, .discussion-actions, .discussion-comments header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; }
+.discussion-opinion strong { color: var(--profile-accent); font-size: .875rem; }
+.discussion-opinion time, .discussion-comments time, .discussion-actions small { color: var(--profile-muted); font-size: .75rem; }
+.discussion-opinion p, .discussion-comments p { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .875rem; line-height: 1.6; }
+.discussion-status { margin: 10px 0; font-size: .875rem; }
+.discussion-status:empty { margin: 0; }
+.discussion-form { margin-top: 14px; }
+.discussion-teams { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 12px; padding: 0; border: 0; min-inline-size: 0; }
+.discussion-teams legend, .discussion-comment-label { margin-bottom: 5px; font-size: .8125rem; font-weight: 650; }
+.discussion-teams label { position: relative; cursor: pointer; }
+.discussion-teams input { position: absolute; opacity: 0; }
+.discussion-teams label > span { display: grid; place-items: center; min-width: 44px; min-height: 48px; padding: 3px; border: 1px solid var(--line); border-radius: 4px; }
+.discussion-teams label > span small { font-size: .625rem; }
+.discussion-teams input:checked + span { border-color: var(--profile-accent); background: var(--soft); }
+.discussion-teams input:focus-visible + span { outline: 2px solid var(--profile-accent); outline-offset: 2px; }
+.discussion-teams .team-logo, .discussion-comments .team-logo { width: 23px; }
+.discussion-comment-label { display: block; }
+.discussion-form textarea { display: block; width: 100%; padding: 9px; border: 1px solid var(--line); border-radius: 4px; background: var(--profile-surface); color: var(--ink); font: inherit; resize: vertical; }
+.discussion-actions { margin-top: 7px; }
+.discussion-actions button { min-height: 40px; padding: 0 12px; border: 0; border-radius: 4px; background: var(--profile-accent); color: #17200f; font-weight: 700; }
+.discussion-actions button:disabled { opacity: .65; }
+.discussion-comments { margin: 12px 0 0; padding: 0; list-style: none; }
+.discussion-comments > li { padding: 10px 0; border-top: 1px solid var(--line); }
+.discussion-comments header { justify-content: flex-start; font-size: .875rem; }
+.discussion-comments header time { margin-inline-start: auto; }
 .profile-dialog :is(.profile-meta, .profile-native-name, .profile-latest small, .profile-facts dt, .profile-muted, .profile-contracts dt, .profile-contracts small, .comparison-identity span, .profile-articles span, .compare-scroll-hint) { color: var(--profile-muted); }
 .profile-native-name { margin: 0; font-size: 1rem; }
 .profile-handedness { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 15px; row-gap: 3px; margin: 7px 0 0; font-size: .8125rem; }

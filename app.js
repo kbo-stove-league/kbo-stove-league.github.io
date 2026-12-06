@@ -598,6 +598,107 @@
     return `<nav class="profile-section-nav" aria-label="상세 정보 바로가기">
       ${sections.map(([id, label]) => `<button type="button" data-profile-section="${id}" aria-controls="${id}">${label}<span class="profile-jump-icon" aria-hidden="true"></span></button>`).join("")}</nav>`;
   }
+  const discussionApi = document.querySelector('meta[name="fan-discussion-api"]')?.content;
+  function discussionPanel(player) {
+    if (!discussionApi) return "";
+    return `<section class="profile-section profile-wide fan-discussion" data-discussion-player="${esc(player.id)}">
+      <h3 id="profile-fan-discussion" tabindex="-1">팬 댓글</h3>
+      <div class="discussion-opinion" hidden><div><strong>운영자 전망</strong><time></time></div><p></p></div>
+      <p class="discussion-status profile-muted" role="status">운영자 전망을 불러오는 중이에요.</p>
+      <form class="discussion-form" hidden>
+        <fieldset class="discussion-teams"><legend>응원 구단</legend>
+          ${data.teams.map(team => `<label aria-label="${esc(team.label)}"><input type="radio" name="fan-team" value="${esc(team.key)}" required><span>${teamLogo(team)}<small>${esc(teamShort[team.key] || team.label)}</small></span></label>`).join("")}
+        </fieldset>
+        <label class="discussion-comment-label" for="discussion-comment">전망에 대한 내 의견</label>
+        <textarea id="discussion-comment" maxlength="500" required rows="3" placeholder="이 전망을 어떻게 보나요?"></textarea>
+        <div class="discussion-actions"><small>댓글은 팀별 익명 닉네임으로 공개돼요.</small><button type="submit">댓글 등록</button></div>
+      </form>
+      <ul class="discussion-comments" aria-label="팬 댓글"></ul>
+    </section>`;
+  }
+  function storedDiscussionFan() {
+    try { return JSON.parse(localStorage.getItem("stove-discussion-fan")) || {}; }
+    catch { return {}; }
+  }
+  async function initDiscussion(section) {
+    const endpoint = new URL(`/v1/players/${section.dataset.discussionPlayer}`, discussionApi);
+    const opinion = section.querySelector(".discussion-opinion");
+    const status = section.querySelector(".discussion-status");
+    const form = section.querySelector(".discussion-form");
+    const list = section.querySelector(".discussion-comments");
+    const textarea = form.querySelector("textarea");
+    const submit = form.querySelector("button[type=submit]");
+    const roster = new Map(data.teams.map(team => [team.key, team]));
+    const dateText = new Intl.DateTimeFormat("ko-KR", { dateStyle: "medium", timeZone: "Asia/Seoul" });
+    let fan = storedDiscussionFan();
+    let draftId;
+    const saveFan = next => {
+      fan = next;
+      try { localStorage.setItem("stove-discussion-fan", JSON.stringify(next)); } catch {}
+    };
+    const markTeam = () => {
+      const radio = [...form.querySelectorAll('input[name="fan-team"]')].find(item => item.value === fan.team);
+      if (radio) radio.checked = true;
+      form.querySelector("fieldset").hidden = Boolean(fan.number);
+      if (fan.number) form.querySelector(".discussion-actions small").textContent = `${teamShort[fan.team] || roster.get(fan.team)?.label}팬${fan.number}으로 댓글을 남겨요.`;
+    };
+    const request = async (url, options) => {
+      const result = await fetch(url, options);
+      const payload = await result.json();
+      if (!result.ok) throw new Error(payload.error || "잠시 뒤 다시 시도해 주세요.");
+      return payload;
+    };
+    const fetchThread = async () => {
+      const thread = await request(endpoint);
+      if (!section.isConnected) return;
+      if (!thread.opinion) { status.textContent = "아직 운영자 전망이 올라오지 않았어요."; return; }
+      const stamp = opinion.querySelector("time");
+      stamp.dateTime = new Date(thread.opinion.updated_at).toISOString();
+      stamp.textContent = dateText.format(thread.opinion.updated_at);
+      opinion.querySelector("p").textContent = thread.opinion.body;
+      opinion.hidden = false;
+      form.hidden = false;
+      markTeam();
+      status.textContent = thread.comments.length ? "" : "아직 댓글이 없어요.";
+      list.replaceChildren(...thread.comments.map(item => {
+        const row = document.createElement("li");
+        const identity = document.createElement("header");
+        const label = document.createElement("strong");
+        const time = document.createElement("time");
+        const body = document.createElement("p");
+        const team = roster.get(item.team);
+        if (team) identity.insertAdjacentHTML("beforeend", teamLogo(team));
+        label.textContent = `${teamShort[item.team] || team?.label || ""}팬${item.number}`;
+        time.dateTime = new Date(item.created_at).toISOString();
+        time.textContent = dateText.format(item.created_at);
+        body.textContent = item.body;
+        identity.append(label, time);
+        row.append(identity, body);
+        return row;
+      }));
+    };
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      const team = fan.team || new FormData(form).get("fan-team");
+      if (!textarea.value.trim() || !team) return;
+      if (!fan.guest) saveFan({guest: crypto.randomUUID()});
+      draftId ||= crypto.randomUUID();
+      submit.disabled = true;
+      try {
+        const result = await request(endpoint.href + "/comments", {method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({id: draftId, guest: fan.guest, team, body: textarea.value})});
+        saveFan({guest: fan.guest, ...result.fan});
+        textarea.value = "";
+        draftId = null;
+        markTeam();
+        try { await fetchThread(); }
+        catch { status.textContent = "댓글은 등록됐어요. 목록은 잠시 뒤 다시 열어 주세요."; }
+      } catch (error) {
+        status.textContent = error.message || "댓글을 등록하지 못했어요.";
+      } finally { submit.disabled = false; }
+    });
+    await fetchThread().catch(() => { status.textContent = "팬 댓글을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요."; });
+  }
   function profileScouting(detail, title) {
     return detail.headline ? `<section class="profile-scouting" aria-label="${esc(title)}"><p class="profile-scouting-label">${esc(title)}</p><p class="profile-headline">${esc(detail.headline)}</p></section>` : "";
   }
@@ -685,6 +786,7 @@
         kind === "pitcher" ? ["profile-pitch-mix", "구종 구성"] : ["profile-season-records", "2026 타격 기록"],
         ["profile-comparison", "비교 선수"],
         ...(articles.length ? [["profile-related-articles", "관련 기사"]] : []),
+        ...(discussionApi ? [["profile-fan-discussion", "팬 댓글"]] : []),
       ])}
     </div>
       ${latest ? `<div class="profile-latest">${evidenceChip(official ? "official" : latest.tier || "reported", official ? "구단 발표 인용" : undefined)}<small>최신 · ${esc(latest.publisher)} · ${esc(latest.date)}</small><a href="${safeUrl(latest.url)}" target="_blank" rel="noopener noreferrer">${articleTitle(latest.title)}</a></div>` : ""}
@@ -711,7 +813,8 @@
       </aside>
     </div>
     <section id="profile-comparison-result" class="profile-section profile-wide" aria-labelledby="comparison-title" hidden><h3 id="comparison-title">시즌 기록 비교</h3><div class="compare-year" role="group" aria-label="비교 시즌"><span>시즌</span>${[...profileYears].reverse().map(value => `<button type="button" data-compare-year="${value}" aria-pressed="${value === 2026}">${value}</button>`).join("")}</div><p class="compare-scroll-hint">표를 좌우로 밀면 나머지 지표를 볼 수 있어요.</p><div class="profile-table-scroll" data-comparison-table role="region" aria-label="선수 비교표" tabindex="0" aria-live="polite"></div><section class="comparison-contracts" aria-labelledby="comparison-contract-title"><h4 id="comparison-contract-title">계약 규모 비교</h4><div class="comparison-contract-grid" data-comparison-contracts></div></section></section>
-    ${articles.length ? `<section class="profile-section profile-wide"><h3 id="profile-related-articles" tabindex="-1">관련 기사</h3><ul class="profile-articles">${articles.map(article => `<li><a href="${safeUrl(article.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(article.publisher)} · ${esc(article.date)}</span><strong>${articleTitle(article.title)}</strong></a></li>`).join("")}</ul></section>` : ""}`;
+    ${articles.length ? `<section class="profile-section profile-wide"><h3 id="profile-related-articles" tabindex="-1">관련 기사</h3><ul class="profile-articles">${articles.map(article => `<li><a href="${safeUrl(article.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(article.publisher)} · ${esc(article.date)}</span><strong>${articleTitle(article.title)}</strong></a></li>`).join("")}</ul></section>` : ""}
+    ${discussionPanel(player)}`;
   }
   function foreignProfile(player) {
     const team = data.teams.find(team => team.key === player.team_key);
@@ -829,6 +932,8 @@
     const isForeign = state.tab === "foreign";
     if (isForeign) panel.querySelector(`[data-player="${player.id}"]`)?.closest(".team-column")?.classList.add("is-selected");
     document.getElementById("dialog-content").innerHTML = trade ? tradeProfile(trade) : isForeign ? foreignProfile(player) : faRosterProfile(player);
+    const discussion = dialog.querySelector("[data-discussion-player]");
+    if (discussion) initDiscussion(discussion);
     if (!dialog.open) dialog.showModal();
     dialog.scrollTop = 0;
   }
