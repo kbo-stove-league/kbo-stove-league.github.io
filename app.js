@@ -594,16 +594,33 @@
   function profileCloseButton() {
     return '<button type="button" class="profile-close" data-close aria-label="선수 상세 닫기" title="선수 상세 닫기 (Esc)"><span aria-hidden="true">×</span></button>';
   }
-  function profileSectionNav(sections) {
+  function profileSectionNav(sections, primary = sections[0]?.[0]) {
     return `<nav class="profile-section-nav" aria-label="상세 정보 바로가기">
-      ${sections.map(([id, label]) => `<button type="button" data-profile-section="${id}" aria-controls="${id}">${label}<span class="profile-jump-icon" aria-hidden="true"></span></button>`).join("")}</nav>`;
+      ${sections.map(([id, label]) => `<button type="button" class="${id === primary ? "profile-jump-primary" : "profile-jump-secondary"}" data-profile-section="${id}" aria-controls="${id}"><span>${label}</span><svg class="profile-jump-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`).join("")}</nav>`;
+  }
+  function renderOutlook(paragraph, text) {
+    const highlights = /\*\*([^*\n]+)\*\*|(잔류 가능성(?:이|을)?(?: 매우 높(?:다고|게|다))?|잔류에 (?:근소하게 )?무게|근소하게 우세|이적 가능성|연평균 금액|AAV|보장 기간|보상선수 없이|보상 부담|출전 기회|[\d,.]+\s*억\s*원)/g;
+    const content = document.createDocumentFragment();
+    let offset = 0;
+    let automatic = 0;
+    for (const match of text.matchAll(highlights)) {
+      if (!match[1] && automatic >= 4) continue;
+      content.append(text.slice(offset, match.index));
+      const emphasis = document.createElement("strong");
+      emphasis.textContent = match[1] || match[2];
+      content.append(emphasis);
+      offset = match.index + match[0].length;
+      if (!match[1]) automatic++;
+    }
+    content.append(text.slice(offset));
+    paragraph.replaceChildren(content);
   }
   const discussionApi = document.querySelector('meta[name="fan-discussion-api"]')?.content;
   function discussionPanel(player) {
     if (!discussionApi) return "";
     return `<section class="profile-section profile-wide fan-discussion" data-discussion-player="${esc(player.id)}">
       <h3 id="profile-fan-discussion" tabindex="-1">운영자 전망</h3>
-      <div class="discussion-opinion" hidden><div><time></time></div><p></p></div>
+      <div class="discussion-opinion" hidden><p></p></div>
       <p class="discussion-status profile-muted" role="status">운영자 전망을 불러오는 중이에요.</p>
       <form class="discussion-form" aria-labelledby="discussion-comments-heading" hidden>
         <h3 id="discussion-comments-heading">팬 댓글</h3>
@@ -653,10 +670,7 @@
       const thread = await request(endpoint);
       if (!section.isConnected) return;
       if (!thread.opinion) { status.textContent = "아직 운영자 전망이 올라오지 않았어요."; return; }
-      const stamp = opinion.querySelector("time");
-      stamp.dateTime = new Date(thread.opinion.updated_at).toISOString();
-      stamp.textContent = dateText.format(thread.opinion.updated_at);
-      opinion.querySelector("p").textContent = thread.opinion.body;
+      renderOutlook(opinion.querySelector("p"), thread.opinion.body);
       opinion.hidden = false;
       form.hidden = false;
       markTeam();
@@ -784,10 +798,10 @@
       </div></div>
       ${profileCloseButton()}</div>
       ${profileSectionNav([
+        ...(discussionApi ? [["profile-fan-discussion", "운영자 전망"]] : []),
         kind === "pitcher" ? ["profile-pitch-mix", "구종 구성"] : ["profile-season-records", "2026 타격 기록"],
         ["profile-comparison", "비교 선수"],
         ...(articles.length ? [["profile-related-articles", "관련 기사"]] : []),
-        ...(discussionApi ? [["profile-fan-discussion", "팬 댓글"]] : []),
       ])}
     </div>
       ${latest ? `<div class="profile-latest">${evidenceChip(official ? "official" : latest.tier || "reported", official ? "구단 발표 인용" : undefined)}<small>최신 · ${esc(latest.publisher)} · ${esc(latest.date)}</small><a href="${safeUrl(latest.url)}" target="_blank" rel="noopener noreferrer">${articleTitle(latest.title)}</a></div>` : ""}
@@ -1031,9 +1045,11 @@
     }
     const sectionId = event.target.closest("[data-profile-section]")?.dataset.profileSection;
     if (sectionId) {
-      const heading = document.getElementById(sectionId);
-      heading.focus({preventScroll: true});
-      scrollToProfileSection(heading);
+      const heading = dialog.querySelector(`#${sectionId}`);
+      if (heading) {
+        heading.focus({preventScroll: true});
+        scrollToProfileSection(heading);
+      }
       return;
     }
     const button = event.target.closest("[data-compare]");
