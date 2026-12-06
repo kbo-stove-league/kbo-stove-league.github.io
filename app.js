@@ -629,14 +629,14 @@
         </fieldset>
         <label class="discussion-comment-label" for="discussion-comment">전망에 대한 내 의견</label>
         <textarea id="discussion-comment" maxlength="500" required rows="3" placeholder="이 전망을 어떻게 보나요?"></textarea>
-        <div class="discussion-actions"><small>댓글은 팀별 익명 닉네임으로 공개돼요.</small><button type="submit">댓글 등록</button></div>
+        <div class="discussion-actions"><small>이 선수에게 처음 댓글을 남긴 순서대로 번호가 붙어요.</small><button type="submit">댓글 등록</button></div>
       </form>
       <ul class="discussion-comments" aria-label="팬 댓글"></ul>
     </section>`;
   }
-  function storedDiscussionFan() {
-    try { return JSON.parse(localStorage.getItem("stove-discussion-fan")) || {}; }
-    catch { return {}; }
+  function storedDiscussionGuest() {
+    try { return JSON.parse(localStorage.getItem("stove-discussion-fan"))?.guest; }
+    catch { return undefined; }
   }
   async function initDiscussion(section) {
     const endpoint = new URL(`/v1/players/${section.dataset.discussionPlayer}`, discussionApi);
@@ -648,12 +648,9 @@
     const submit = form.querySelector("button[type=submit]");
     const roster = new Map(data.teams.map(team => [team.key, team]));
     const dateText = new Intl.DateTimeFormat("ko-KR", { dateStyle: "medium", timeZone: "Asia/Seoul" });
-    let fan = storedDiscussionFan();
+    let guest = storedDiscussionGuest();
+    let fan = {};
     let draftId;
-    const saveFan = next => {
-      fan = next;
-      try { localStorage.setItem("stove-discussion-fan", JSON.stringify(next)); } catch {}
-    };
     const markTeam = () => {
       const radio = [...form.querySelectorAll('input[name="fan-team"]')].find(item => item.value === fan.team);
       if (radio) radio.checked = true;
@@ -667,10 +664,11 @@
       return payload;
     };
     const fetchThread = async () => {
-      const thread = await request(endpoint);
+      const thread = await request(endpoint, guest ? {headers: {"X-Discussion-Guest": guest}} : undefined);
       if (!section.isConnected) return;
       if (!thread.opinion) { status.textContent = "아직 운영자 전망이 올라오지 않았어요."; return; }
       renderOutlook(opinion.querySelector("p"), thread.opinion.body);
+      fan = thread.identity || {};
       opinion.hidden = false;
       form.hidden = false;
       markTeam();
@@ -696,13 +694,16 @@
       event.preventDefault();
       const team = fan.team || new FormData(form).get("fan-team");
       if (!textarea.value.trim() || !team) return;
-      if (!fan.guest) saveFan({guest: crypto.randomUUID()});
+      if (!guest) {
+        guest = crypto.randomUUID();
+        try { localStorage.setItem("stove-discussion-fan", JSON.stringify({guest})); } catch {}
+      }
       draftId ||= crypto.randomUUID();
       submit.disabled = true;
       try {
         const result = await request(endpoint.href + "/comments", {method: "POST", headers: {"Content-Type": "application/json"},
-          body: JSON.stringify({id: draftId, guest: fan.guest, team, body: textarea.value})});
-        saveFan({guest: fan.guest, ...result.fan});
+          body: JSON.stringify({id: draftId, guest, team, body: textarea.value})});
+        fan = result.fan;
         textarea.value = "";
         draftId = null;
         markTeam();
