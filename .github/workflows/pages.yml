@@ -35,8 +35,15 @@ jobs:
         run: |
           mkdir _site
           cp -R index.html styles.css app.js board-data.js assets _site/
+          for file in styles.css app.js; do
+            version=$(git hash-object "$file")
+            sed -i "s|\"$file\"|\"$file?v=$version\"|" _site/index.html
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: _site
       - uses: actions/deploy-pages@v5
         id: deployment
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
