@@ -374,7 +374,6 @@ html:has(.profile-dialog[open]) { background: #090b0a; }
 .fan-discussion [hidden] { display: none; }
 .discussion-opinion { padding: 14px; border: 1px solid var(--line); border-left: 3px solid var(--profile-accent); background: var(--soft); }
 .discussion-opinion > div, .discussion-actions, .discussion-comments header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; }
-.discussion-opinion strong { color: var(--profile-accent); font-size: .875rem; }
 .discussion-opinion time, .discussion-comments time, .discussion-actions small { color: var(--profile-muted); font-size: .75rem; }
 .discussion-opinion p, .discussion-comments p { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .875rem; line-height: 1.6; }
 .discussion-status { margin: 10px 0; font-size: .875rem; }

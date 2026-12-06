@@ -602,10 +602,11 @@
   function discussionPanel(player) {
     if (!discussionApi) return "";
     return `<section class="profile-section profile-wide fan-discussion" data-discussion-player="${esc(player.id)}">
-      <h3 id="profile-fan-discussion" tabindex="-1">팬 댓글</h3>
-      <div class="discussion-opinion" hidden><div><strong>운영자 전망</strong><time></time></div><p></p></div>
+      <h3 id="profile-fan-discussion" tabindex="-1">운영자 전망</h3>
+      <div class="discussion-opinion" hidden><div><time></time></div><p></p></div>
       <p class="discussion-status profile-muted" role="status">운영자 전망을 불러오는 중이에요.</p>
-      <form class="discussion-form" hidden>
+      <form class="discussion-form" aria-labelledby="discussion-comments-heading" hidden>
+        <h3 id="discussion-comments-heading">팬 댓글</h3>
         <fieldset class="discussion-teams"><legend>응원 구단</legend>
           ${data.teams.map(team => `<label aria-label="${esc(team.label)}"><input type="radio" name="fan-team" value="${esc(team.key)}" required><span>${teamLogo(team)}<small>${esc(teamShort[team.key] || team.label)}</small></span></label>`).join("")}
         </fieldset>
