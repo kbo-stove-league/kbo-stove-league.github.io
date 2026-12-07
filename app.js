@@ -583,20 +583,15 @@
     const hand = `<div class="profile-trait"><dt>${isPitcher ? "투구" : "투타"}</dt><dd>${esc(isPitcher ? detail.hand : detail.throw_bat || detail.hand)}</dd></div>`;
     if (!isPitcher) return `<dl class="profile-handedness">${hand}</dl>`;
 
-    const defaultSlot = detail.arm_slot_basis === "default" || !detail.arm_slot;
-    const slotNote = esc(detail.arm_slot_note || (defaultSlot ? "투구폼 표시 기본값" : "투구폼 출처"));
-    const qualifier = defaultSlot ? "기본값" : detail.arm_slot_note?.includes("추정") ? "추정"
-      : detail.arm_slot_note?.includes("자료 기준") ? "과거 자료" : "";
-    const note = qualifier ? `<span class="profile-trait-note" title="${slotNote}">${qualifier}</span>` : "";
-    const slot = `<dd>${esc(detail.arm_slot || "오버핸드")} ${note}</dd>`;
+    const slot = `<dd>${esc(detail.arm_slot || "오버핸드")}</dd>`;
     return `<dl class="profile-handedness">${hand}<div class="profile-trait"><dt>투구폼</dt>${slot}</div></dl>`;
   }
   function profileCloseButton() {
     return '<button type="button" class="profile-close" data-close aria-label="선수 상세 닫기" title="선수 상세 닫기 (Esc)"><span aria-hidden="true">×</span></button>';
   }
-  function profileSectionNav(sections, primary = sections[0]?.[0]) {
+  function profileSectionNav(sections) {
     return `<nav class="profile-section-nav" aria-label="상세 정보 바로가기">
-      ${sections.map(([id, label]) => `<button type="button" class="${id === primary ? "profile-jump-primary" : "profile-jump-secondary"}" data-profile-section="${id}" aria-controls="${id}"><span>${label}</span><svg class="profile-jump-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`).join("")}</nav>`;
+      ${sections.map(([id, label]) => `<button type="button" data-profile-section="${id}" aria-controls="${id}"><span>${label}</span><svg class="profile-jump-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`).join("")}</nav>`;
   }
   function renderOutlook(paragraph, text) {
     const highlights = /\*\*([^*\n]+)\*\*|(잔류 가능성(?:이|을)?(?: 매우 높(?:다고|게|다))?|잔류에 (?:근소하게 )?무게|근소하게 우세|이적 가능성|연평균 금액|AAV|보장 기간|보상선수 없이|보상 부담|출전 기회|[\d,.]+\s*억\s*원)/g;
@@ -629,7 +624,7 @@
         </fieldset>
         <label class="discussion-comment-label" for="discussion-comment">전망에 대한 내 의견</label>
         <textarea id="discussion-comment" maxlength="500" required rows="3" placeholder="이 전망을 어떻게 보나요?"></textarea>
-        <div class="discussion-actions"><small>이 선수에게 처음 댓글을 남긴 순서대로 번호가 붙어요.</small><button type="submit">댓글 등록</button></div>
+        <div class="discussion-actions"><small>이 선수에게 처음 댓글을 남긴 순서대로 팀마다 1번부터 번호가 붙어요.</small><button type="submit">댓글 등록</button></div>
       </form>
       <ul class="discussion-comments" aria-label="팬 댓글"></ul>
     </section>`;
@@ -779,6 +774,18 @@
   function profileContractList(contracts) {
     return `<dl class="profile-contracts">${contracts.map(contract => `<div><dt>${esc(contract.label)}</dt><dd><strong>${esc(contract.value)}</strong>${contract.breakdown ? `<small>${esc(contract.breakdown)}</small>` : ""}</dd></div>`).join("")}</dl>`;
   }
+  function faAnnouncement(player) {
+    if (!["retained", "moved"].includes(player.contract_status)) return "";
+    const announcement = data.fa_contract_announcements?.[player.id];
+    const source = safeUrl(announcement?.url || player.contract_source_url);
+    if (source === "#") return "";
+    return `<section class="profile-announcement" aria-label="FA 계약 확정">
+      ${announcement?.image ? `<figure><img src="${esc(announcement.image)}" alt="${esc(player.name)} FA 계약 기념 사진" decoding="async"><figcaption>${esc(announcement.credit)}</figcaption></figure>` : ""}
+      <div><p class="profile-announcement-label">FA 계약 확정</p>
+        <a href="${source}" target="_blank" rel="noopener noreferrer">${articleTitle(announcement?.headline || `${player.name} ${faStatus(player)} 발표`)}</a>
+      </div>
+    </section>`;
+  }
   function faRosterProfile(player) {
     const details = data.fa_details || {};
     const detail = details[player.id] || {};
@@ -787,9 +794,11 @@
     const candidates = (detail.comparisons || []).map(id => [id, details[id]]).filter(([, candidate]) => candidate?.kind === kind);
     const history = faContractHistory(detail, player);
     const contracts = history.length || !detail.salary ? history : [{label: "2026년 연봉", value: detail.salary}];
-    const [latest, ...articles] = (detail.articles || []).filter(article => safeUrl(article.url) !== "#" && article.publisher !== "KBO" && !["video", "community"].includes(article.tier))
+    const announcement = faAnnouncement(player);
+    const [latest, ...otherArticles] = (detail.articles || []).filter(article => safeUrl(article.url) !== "#" && article.publisher !== "KBO" && !["video", "community"].includes(article.tier)
+        && (!announcement || ![player.contract_source_url, data.fa_contract_announcements?.[player.id]?.url].includes(article.url)))
       .sort((a, b) => (b.published_at || b.date || "").localeCompare(a.published_at || a.date || "")).slice(0, 2);
-    const official = latest?.url === player.contract_source_url;
+    const articles = announcement && latest ? [latest, ...otherArticles] : otherArticles;
     return `<div class="profile-header">
       <div class="profile-heading">
       <div class="profile-identity">${photo(player)}<div>
@@ -799,13 +808,14 @@
       </div></div>
       ${profileCloseButton()}</div>
       ${profileSectionNav([
-        ...(discussionApi ? [["profile-fan-discussion", "운영자 전망"]] : []),
-        kind === "pitcher" ? ["profile-pitch-mix", "구종 구성"] : ["profile-season-records", "2026 타격 기록"],
+        ["profile-season-records", kind === "pitcher" ? "2026 투수 기록" : "2026 타격 기록"],
+        ...(kind === "pitcher" ? [["profile-pitch-mix", "구종 구성"]] : []),
         ["profile-comparison", "비교 선수"],
         ...(articles.length ? [["profile-related-articles", "관련 기사"]] : []),
+        ...(discussionApi ? [["profile-fan-discussion", "운영자 전망"]] : []),
       ])}
     </div>
-      ${latest ? `<div class="profile-latest">${evidenceChip(official ? "official" : latest.tier || "reported", official ? "구단 발표 인용" : undefined)}<small>최신 · ${esc(latest.publisher)} · ${esc(latest.date)}</small><a href="${safeUrl(latest.url)}" target="_blank" rel="noopener noreferrer">${articleTitle(latest.title)}</a></div>` : ""}
+      ${announcement || (latest ? `<div class="profile-latest">${evidenceChip(latest.tier || "reported")}<small>최신 · ${esc(latest.publisher)} · ${esc(latest.date)}</small><a href="${safeUrl(latest.url)}" target="_blank" rel="noopener noreferrer">${articleTitle(latest.title)}</a></div>` : "")}
     <div class="profile-grid">
       <div class="profile-stats">
         ${profileScouting(detail, "FA 시장 평가")}
@@ -852,9 +862,11 @@
       </div></div>
       ${profileCloseButton()}
     </div>
-      ${profileSectionNav(kind === "pitcher"
-        ? [["profile-pitch-mix", "구종 구성"], ["profile-videos", "투구 영상"]]
-        : [["profile-season-records", "타격 기록"], ...(videos.length ? [["profile-videos", "타격 영상"]] : [])])}
+      ${profileSectionNav([
+        ["profile-season-records", kind === "pitcher" ? "투수 기록" : "타격 기록"],
+        ...(kind === "pitcher" ? [["profile-pitch-mix", "구종 구성"]] : []),
+        ...(videos.length ? [["profile-videos", kind === "pitcher" ? "투구 영상" : "타격 영상"]] : []),
+      ])}
     </div>
     <div class="profile-grid">
       <div class="profile-stats">
@@ -952,6 +964,8 @@
     if (discussion) initDiscussion(discussion);
     if (!dialog.open) dialog.showModal();
     dialog.scrollTop = 0;
+    profileJumpTarget = null;
+    syncProfileSection();
   }
   tabs.addEventListener("click", event => {
     const target = event.target.closest("[data-tab]");
@@ -1031,6 +1045,29 @@
     return event.clientX < rect.left || event.clientX >= rect.right || event.clientY < rect.top || event.clientY >= rect.bottom;
   }
   let backdropPressed = false;
+  let profileJumpTarget = null;
+  function syncProfileSection() {
+    const nav = dialog.querySelector(".profile-section-nav");
+    if (!dialog.open || !nav) return;
+    const buttons = [...nav.querySelectorAll("[data-profile-section]")];
+    const boundary = nav.closest(".profile-header").getBoundingClientRect().bottom + 18;
+    const atBottom = dialog.scrollTop > 2 && dialog.scrollHeight - dialog.scrollTop - dialog.clientHeight <= 2;
+    const current = profileJumpTarget || buttons.findLast(button => {
+      const heading = document.getElementById(button.dataset.profileSection);
+      return heading && heading.getBoundingClientRect().top < (atBottom ? dialog.getBoundingClientRect().bottom : boundary);
+    })?.dataset.profileSection;
+    for (const button of buttons) {
+      if (button.dataset.profileSection === current) button.setAttribute("aria-current", "location");
+      else button.removeAttribute("aria-current");
+    }
+  }
+  dialog.addEventListener("scroll", syncProfileSection, {passive: true});
+  for (const event of ["wheel", "touchmove", "pointerdown"]) {
+    dialog.addEventListener(event, () => { profileJumpTarget = null; }, {passive: true});
+  }
+  dialog.addEventListener("keydown", event => {
+    if (["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " "].includes(event.key)) profileJumpTarget = null;
+  });
   function scrollToProfileSection(target) {
     const header = dialog.querySelector(".profile-header");
     dialog.scrollTo({
@@ -1048,6 +1085,8 @@
     if (sectionId) {
       const heading = dialog.querySelector(`#${sectionId}`);
       if (heading) {
+        profileJumpTarget = sectionId;
+        syncProfileSection();
         heading.focus({preventScroll: true});
         scrollToProfileSection(heading);
       }

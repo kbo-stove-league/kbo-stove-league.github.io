@@ -24,6 +24,44 @@ window.STOVE_DATA = {
   },
   "fa_year": 2027,
   "checked_on": "2026-12-02",
+  "fa_contract_announcements": {
+    "p-0001": {
+      "headline": "원태인 삼성 잔류 · 4년 최대 195억 원",
+      "url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017383",
+      "image": "assets/fa-announcements/p-0001.webp",
+      "credit": "삼성 라이온즈 공식 발표 사진"
+    },
+    "p-0003": {
+      "headline": "구자욱 SSG 이적 · 8년 최대 308억 원",
+      "url": "https://www.ssglanders.com/media/news/detail?idx=19964",
+      "image": "assets/fa-announcements/p-0003.webp",
+      "credit": "SSG 랜더스 공식 발표 사진"
+    },
+    "p-0015": {
+      "headline": "양의지 두산 잔류 · 2년 최대 55억 원",
+      "url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=559551",
+      "image": "assets/fa-announcements/p-0015.webp",
+      "credit": "계약 발표 사진 · KBO 게재"
+    },
+    "p-0017": {
+      "headline": "문승원 SSG 잔류 · 2+1년 최대 15억 원",
+      "url": "https://www.ssglanders.com/media/news/detail?idx=19956",
+      "image": "assets/fa-announcements/p-0017.webp",
+      "credit": "SSG 랜더스 공식 발표 사진"
+    },
+    "p-0018": {
+      "headline": "오태곤 SSG 잔류 · 3년 최대 11억 원",
+      "url": "https://www.ssglanders.com/media/news/detail?idx=19954&page=2",
+      "image": "assets/fa-announcements/p-0018.webp",
+      "credit": "SSG 랜더스 공식 발표 사진"
+    },
+    "p-0019": {
+      "headline": "최지훈 SSG 잔류 · 4년 최대 67억 원",
+      "url": "https://www.ssglanders.com/media/news/detail?idx=19955&page=2",
+      "image": "assets/fa-announcements/p-0019.webp",
+      "credit": "SSG 랜더스 공식 발표 사진"
+    }
+  },
   "fa_source": {
     "url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
     "announced_on": "2026-11-16"
