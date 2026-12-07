@@ -60,6 +60,12 @@ window.STOVE_DATA = {
       "url": "https://www.ssglanders.com/media/news/detail?idx=19955&page=2",
       "image": "assets/fa-announcements/p-0019.webp",
       "credit": "SSG 랜더스 공식 발표 사진"
+    },
+    "p-0010": {
+      "headline": "김태군 KIA 잔류 · 3년 총액 25억 원",
+      "url": "https://sports.khan.co.kr/article/202612071630003",
+      "image": "assets/fa-announcements/p-0010.webp",
+      "credit": "KIA 타이거즈 제공 · 스포츠경향 게재"
     }
   },
   "fa_source": {
@@ -133,19 +139,31 @@ window.STOVE_DATA = {
     }
   ],
   "fa_status": {
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "grade_source_url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
-    "updated_at": "2026-12-06T12:19:23.380829Z"
+    "updated_at": "2026-12-07T08:21:25.163052Z"
   },
   "fa_watch": {
-    "checked_on": "2026-12-06",
-    "as_of": "2026-12-06T01:26:01+09:00",
-    "updated_at": "2026-12-05T16:26:01.896Z",
-    "recent_since": "2026-12-04T15:00:00+09:00",
+    "checked_on": "2026-12-07",
+    "as_of": "2026-12-07T17:21:25.163052+09:00",
+    "updated_at": "2026-12-07T08:21:25.163052Z",
+    "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "title": "김태군 계약 뒤 KIA 내부 FA는 김호령만 남아",
+            "source_name": "스포츠경향",
+            "reporter": "김은진",
+            "published_on": "2026-12-07",
+            "summary": "김태군의 잔류 계약으로 KIA 내부 FA 중 김호령만 남았다. 김호령의 새 조건이나 계약 체결은 확인되지 않았다.",
+            "url": "https://sports.khan.co.kr/article/202612071630003",
+            "team_key": "kia",
+            "team_context": "잔류 과제",
+            "published_at": "2026-12-07T16:30:00+09:00"
+          },
           {
             "tier": "reported",
             "title": "김호령, FA 시장 개장 이후 KIA와 협상 진전 없다고 보도",
@@ -181,7 +199,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kia": "협상 답보 보도"
+          "kia": "잔류 과제"
         },
         "contact_team_keys": [
           "kia"
@@ -190,6 +208,40 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0013",
         "sources": [
+          {
+            "tier": "reported",
+            "title": "두산, 홍창기에게 관심 인정",
+            "source_name": "OSEN",
+            "reporter": "한용섭",
+            "published_on": "2026-12-07",
+            "summary": "두산 측이 홍창기에게 관심을 인정했다고 보도했다. 선수 측 접촉이나 조건 제시는 확인되지 않았다.",
+            "url": "https://www5.osen.co.kr/article/G1112920131",
+            "team_key": "doosan",
+            "team_context": "관심 인정",
+            "published_at": "2026-12-07T09:42:00+09:00"
+          },
+          {
+            "tier": "reported",
+            "title": "홍창기, LG·두산·KIA 등 복수 구단 관심",
+            "source_name": "스포츠동아",
+            "reporter": "장은상",
+            "published_on": "2026-12-07",
+            "summary": "스포츠동아는 원소속 LG를 홍창기에 관심을 둔 구단 중 하나로 전했다. 새로운 계약 조건은 기사에서 확인되지 않았다.",
+            "url": "https://sports.donga.com/sports/article/all/20261206/135150724/1",
+            "team_key": "lg",
+            "team_context": "원소속팀 관심"
+          },
+          {
+            "tier": "reported",
+            "title": "홍창기, LG·두산·KIA 등 복수 구단 관심",
+            "source_name": "스포츠동아",
+            "reporter": "장은상",
+            "published_on": "2026-12-07",
+            "summary": "원태인과 구자욱의 계약 이후 KIA가 홍창기에 관심을 보이는 구단 중 하나로 거론됐다. 구체적인 제안은 확인되지 않았다.",
+            "url": "https://sports.donga.com/sports/article/all/20261206/135150724/1",
+            "team_key": "kia",
+            "team_context": "관심 보도"
+          },
           {
             "tier": "reported",
             "title": "LG, 홍창기·박동원과 본격적인 계약 협상은 아직이라는 보도",
@@ -275,9 +327,9 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "협상 지연 보도",
-          "doosan": "관심 공개",
-          "kia": "영입 전망"
+          "lg": "원소속팀 관심",
+          "doosan": "관심 인정",
+          "kia": "관심 보도"
         },
         "contact_team_keys": [
           "lg"
@@ -334,49 +386,6 @@ window.STOVE_DATA = {
         },
         "contact_team_keys": [
           "lg"
-        ]
-      },
-      {
-        "player_id": "p-0010",
-        "sources": [
-          {
-            "tier": "reported",
-            "title": "김태군, KIA와 계약 조건 놓고 대화 이어간다고 보도",
-            "source_name": "남도비즈",
-            "reporter": "양우철",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T07:00:00+09:00",
-            "summary": "남도비즈는 김태군과 KIA가 계약 조건을 놓고 지속적으로 대화하고 있다고 전했다. 계약 조건이나 합의 시점은 밝히지 않았다.",
-            "url": "https://www.namdobiz.com/news/articleView.html?idxno=102251",
-            "team_key": "kia",
-            "team_context": "잔류 협상"
-          },
-          {
-            "tier": "reported",
-            "title": "KIA, 김태군에게 계약 조건 전달 보도",
-            "source_name": "무등일보",
-            "published_on": "2026-12-02",
-            "summary": "KIA가 내부 FA인 김태군에게 조건을 전하고 답을 기다리는 것으로 알려졌다고 보도했다.",
-            "url": "https://m.mdilbo.com/detail/0TThzL/761076",
-            "team_key": "kia",
-            "team_context": "조건 전달 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "김태군, KIA와 협상 이어가고 타 구단 관심도 보도",
-            "source_name": "엑스포츠뉴스",
-            "published_on": "2026-12-02",
-            "summary": "KIA와 잔류 협상이 이어지고 있으며 포수 보강을 원하는 다른 구단도 나섰다고 전했다. 외부 구단 이름은 공개되지 않았다.",
-            "url": "https://www.xportsnews.com/article/2224899",
-            "team_key": "kia",
-            "team_context": "잔류 협상 보도"
-          }
-        ],
-        "team_labels": {
-          "kia": "잔류 협상"
-        },
-        "contact_team_keys": [
-          "kia"
         ]
       },
       {
@@ -561,6 +570,17 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0002",
         "sources": [
+          {
+            "tier": "reported",
+            "title": "삼성 단장, 전병우와 협상 이어왔다고 밝혀",
+            "source_name": "뉴시스",
+            "reporter": "김희준",
+            "published_on": "2026-12-07",
+            "summary": "이종열 단장은 전병우와 계속 협상해 왔으며 남은 내부 FA 계약에 집중하겠다고 말했다.",
+            "url": "https://www.newsis.com/view/NISX20261207_0003898150",
+            "team_key": "samsung",
+            "team_context": "잔류 협상"
+          },
           {
             "tier": "reported",
             "source_name": "스포티비뉴스",
@@ -877,10 +897,14 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0010.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=78122",
       "grade": "B",
-      "contract_status": "pending",
+      "contract_status": "retained",
       "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_source_url": "https://sports.khan.co.kr/article/202612071630003",
+      "current_contract": {
+        "term": "3년",
+        "total_won": 2500000000,
+        "signing_bonus_won": 1000000000
+      },
       "position": "포수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
       "position_detail": "2026 KBO 정규시즌 KIA 포수 80경기, 선발 64경기, 수비 554 2/3이닝"
@@ -1404,6 +1428,14 @@ window.STOVE_DATA = {
         "c-69737"
       ],
       "articles": [
+        {
+          "title": "삼성 단장, 전병우와 협상 이어왔다고 밝혀",
+          "publisher": "뉴시스",
+          "reporter": "김희준",
+          "date": "2026-12-07",
+          "url": "https://www.newsis.com/view/NISX20261207_0003898150",
+          "tier": "reported"
+        },
         {
           "title": "삼성 단장, 전병우와 연락하고 직접 만났다고 밝혀",
           "publisher": "스포티비뉴스",
@@ -2646,6 +2678,14 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "김태군, KIA와 3년 총액 25억 원 FA 계약",
+          "publisher": "스포츠경향 · KIA 발표 인용",
+          "reporter": "김은진",
+          "date": "2026-12-07",
+          "url": "https://sports.khan.co.kr/article/202612071630003",
+          "tier": "official"
+        },
+        {
           "title": "김태군, KIA와 계약 조건 놓고 대화 이어간다고 보도",
           "publisher": "남도비즈",
           "reporter": "양우철",
@@ -2800,6 +2840,14 @@ window.STOVE_DATA = {
         "c-62415"
       ],
       "articles": [
+        {
+          "title": "김태군 계약 뒤 KIA 내부 FA는 김호령만 남아",
+          "publisher": "스포츠경향",
+          "reporter": "김은진",
+          "date": "2026-12-07",
+          "url": "https://sports.khan.co.kr/article/202612071630003",
+          "tier": "reported"
+        },
         {
           "title": "김호령, FA 시장 개장 이후 KIA와 협상 진전 없다고 보도",
           "publisher": "남도비즈",
@@ -3102,6 +3150,22 @@ window.STOVE_DATA = {
         "c-68119"
       ],
       "articles": [
+        {
+          "title": "두산, 홍창기에게 관심 인정",
+          "publisher": "OSEN",
+          "reporter": "한용섭",
+          "date": "2026-12-07",
+          "url": "https://www5.osen.co.kr/article/G1112920131",
+          "tier": "reported"
+        },
+        {
+          "title": "홍창기, LG·두산·KIA 등 복수 구단 관심",
+          "publisher": "스포츠동아",
+          "reporter": "장은상",
+          "date": "2026-12-07",
+          "url": "https://sports.donga.com/sports/article/all/20261206/135150724/1",
+          "tier": "reported"
+        },
         {
           "title": "LG, 홍창기·박동원과 본격적인 계약 협상은 아직이라는 보도",
           "publisher": "OSEN",
@@ -7013,7 +7077,7 @@ window.STOVE_DATA = {
   "foreign": {
     "season": 2027,
     "checked_on": "2026-12-07",
-    "updated_at": "2026-12-07T06:02:23.292Z",
+    "updated_at": "2026-12-07T08:21:25.163052Z",
     "details": {
       "f-lg-01": {
         "native_name": "Tristan Robert Beck",
@@ -10482,6 +10546,67 @@ window.STOVE_DATA = {
             }
           ]
         }
+      },
+      "f-samsung-01": {
+        "native_name": "Jack O’Loughlin",
+        "headline": "삼성에서 선발로 뛰며 타자를 잡아낼 구위를 보여준 호주 출신 좌완",
+        "size": "196cm · 101kg",
+        "schools": [
+          "호주 Seaton(고)"
+        ],
+        "career": [
+          "호주 애들레이드",
+          "디트로이트 산하 마이너리그",
+          "오클랜드 애슬레틱스(MLB)"
+        ],
+        "kbo_teams": [
+          "삼성 (2026)",
+          "2027 계약 · 삼성"
+        ],
+        "awards": [],
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "삼성",
+            "stats": {
+              "G": "17",
+              "IP": "83 1/3",
+              "ERA": "4.86",
+              "W": "5",
+              "L": "5",
+              "SO": "81",
+              "BB": "38",
+              "WHIP": "1.39",
+              "SV": "0",
+              "HLD": "0"
+            }
+          }
+        ],
+        "videos": [
+          {
+            "id": "0QtetYhNSyU",
+            "title": "삼성 구단 영상 · KT전 6이닝 무실점"
+          },
+          {
+            "id": "XUUdMojN0To",
+            "title": "LG전 현장 투구 영상"
+          }
+        ],
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
+        "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
+        "sources": [
+          "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017384",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
+          "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560013"
+        ],
+        "hand": "좌완",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
+        "scouting": {
+          "strength": "2026년 83⅓이닝 동안 81탈삼진을 기록했고 퀄리티스타트 7회를 달성",
+          "risk": "2026년 83⅓이닝에서 볼넷 38개를 내줘 제구 안정이 과제",
+          "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464"
+        }
       }
     },
     "players": [
@@ -11159,6 +11284,38 @@ window.STOVE_DATA = {
         "announcement_photo": {
           "image": "assets/players/tolhurst-announcement.jpg",
           "credit": "LG 트윈스 공식 발표 사진"
+        }
+      },
+      {
+        "id": "f-samsung-01",
+        "team_key": "samsung",
+        "name": "오러클린",
+        "full_name": "잭 오러클린",
+        "slot_group": "asia",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 200000,
+          "signing_bonus": 50000,
+          "salary": 150000,
+          "source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017384"
+        },
+        "announcement_date": "2026-12-07",
+        "source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017384",
+        "source_title": "삼성, 아시아쿼터 오러클린과 계약",
+        "source_type": "club_announcement",
+        "photo": "assets/players/foreign-f-samsung-01.jpg",
+        "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
+        "photo_kind": null,
+        "photo_display": null,
+        "position": "투수",
+        "new_signing": true,
+        "country": "호주",
+        "flag": "assets/flags/au.png",
+        "announcement_photo": {
+          "image": "assets/players/oloughlin-announcement.jpg",
+          "credit": "OSEN 사진 · KBO 게재"
         }
       }
     ]
