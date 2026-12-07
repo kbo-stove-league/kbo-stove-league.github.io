@@ -739,6 +739,8 @@
         <dt>계약 기간</dt><dd>${esc(contract.term || data.foreign.season + "시즌")}</dd>
         <dt>${contract.total == null && contract.salary != null ? "연봉" : contract.max_total || contract.options > 0 ? "최대 총액" : "총액"}</dt><dd>${esc(usd(contract.total ?? contract.salary))}</dd>
         <dt>계약금</dt><dd>${esc(usd(contract.signing_bonus))}</dd>
+        ${contract.salary != null && contract.total != null ? `<dt>연봉</dt><dd>${esc(usd(contract.salary))}</dd>` : ""}
+        ${contract.options != null ? `<dt>인센티브</dt><dd>${esc(usd(contract.options))}</dd>` : ""}
       </dl>
     </section>`;
   }
@@ -779,10 +781,13 @@
     const announcement = data.fa_contract_announcements?.[player.id];
     const source = safeUrl(announcement?.url || player.contract_source_url);
     if (source === "#") return "";
-    return `<section class="profile-announcement" aria-label="FA 계약 확정">
-      ${announcement?.image ? `<figure><img src="${esc(announcement.image)}" alt="${esc(player.name)} FA 계약 기념 사진" decoding="async"><figcaption>${esc(announcement.credit)}</figcaption></figure>` : ""}
-      <div><p class="profile-announcement-label">FA 계약 확정</p>
-        <a href="${source}" target="_blank" rel="noopener noreferrer">${articleTitle(announcement?.headline || `${player.name} ${faStatus(player)} 발표`)}</a>
+    return profileAnnouncement(player, "FA 계약 확정", source, announcement?.headline || `${player.name} ${faStatus(player)} 발표`, announcement);
+  }
+  function profileAnnouncement(player, label, source, headline, announcement) {
+    return `<section class="profile-announcement" aria-label="${label}">
+      ${announcement?.image ? `<figure><img src="${esc(announcement.image)}" alt="${esc(player.name)} 계약 발표 사진" decoding="async"><figcaption>${esc(announcement.credit)}</figcaption></figure>` : ""}
+      <div><p class="profile-announcement-label">${label}</p>
+        <a href="${source}" target="_blank" rel="noopener noreferrer">${articleTitle(headline)}</a>
       </div>
     </section>`;
   }
@@ -850,6 +855,10 @@
     const scope = rows[0]?.league === "KBO" ? "KBO 정규시즌 기록" : "해외 정규시즌 기록";
     const metrics = metricsFor(kind, rows.map(row => row.stats));
     const videos = (detail.videos || []).filter(video => /^[\w-]{11}$/.test(video.id)).slice(0, 3);
+    const source = safeUrl(player.contract?.source_url || player.source_url);
+    const announcement = player.contract_status === "confirmed" && source !== "#"
+      ? profileAnnouncement(player, "계약 확정", source, player.source_title || `${player.full_name} 계약 발표`, player.announcement_photo)
+      : "";
     const list = items => items?.length
       ? `<ul class="profile-list">${items.map(item => `<li>${esc(item)}</li>`).join("")}</ul>`
       : '<p class="profile-muted">확인된 자료 없음</p>';
@@ -868,6 +877,7 @@
         ...(videos.length ? [["profile-videos", kind === "pitcher" ? "투구 영상" : "타격 영상"]] : []),
       ])}
     </div>
+    ${announcement}
     <div class="profile-grid">
       <div class="profile-stats">
         ${profileScouting(detail, "선수 유형")}

@@ -7012,8 +7012,8 @@ window.STOVE_DATA = {
   },
   "foreign": {
     "season": 2027,
-    "checked_on": "2026-12-05",
-    "updated_at": "2026-12-05T12:55:51+09:00",
+    "checked_on": "2026-12-07",
+    "updated_at": "2026-12-07T06:02:23.292Z",
     "details": {
       "f-lg-01": {
         "native_name": "Tristan Robert Beck",
@@ -10346,6 +10346,142 @@ window.STOVE_DATA = {
             "channel": "야구함보까"
           }
         ]
+      },
+      "f-lg-04": {
+        "native_name": "Anders Tolhurst",
+        "headline": "빠른 포심과 커터로 타이밍을 바꾸고 포크로 좌타자의 방망이를 끌어내는 우완",
+        "size": "193cm · 86kg",
+        "schools": [
+          "Grossmont(대)"
+        ],
+        "career": [
+          "토론토 산하 마이너리그"
+        ],
+        "kbo_teams": [
+          "LG (2025, 2026)",
+          "2027 계약 · LG"
+        ],
+        "awards": [
+          "2025 한국시리즈 5차전 데일리 MVP"
+        ],
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "LG",
+            "stats": {
+              "G": "30",
+              "IP": "163 1/3",
+              "ERA": "4.24",
+              "W": "12",
+              "L": "11",
+              "SO": "126",
+              "BB": "36",
+              "WHIP": "1.26",
+              "SV": "0",
+              "HLD": "0"
+            }
+          },
+          {
+            "season": "2025",
+            "league": "KBO",
+            "team": "LG",
+            "stats": {
+              "G": "8",
+              "IP": "44",
+              "ERA": "2.86",
+              "W": "6",
+              "L": "2",
+              "SO": "45",
+              "BB": "16",
+              "WHIP": "1.25",
+              "SV": "0",
+              "HLD": "0"
+            }
+          }
+        ],
+        "videos": [
+          {
+            "id": "nF18v8BR5tE",
+            "title": "2025 한국시리즈 1차전 톨허스트 투구 분석"
+          },
+          {
+            "id": "McODqZR_stA",
+            "title": "2025 한국시리즈 5차전 현장 하이라이트"
+          }
+        ],
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55130",
+        "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55130",
+        "sources": [
+          "https://www.lg.co.kr/media/release/30867",
+          "https://www.yna.co.kr/view/AKR20251031176851007"
+        ],
+        "hand": "우완",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55130",
+        "arm_slot": "쓰리쿼터",
+        "arm_slot_source": "https://bomdelab.com/players/55130/",
+        "scouting": {
+          "strength": "볼넷을 줄이며 2026년 규정이닝을 채웠고, 포크의 피OPS가 .507로 주력 구종 중 가장 낮았음",
+          "risk": "2026년 우타자 상대 피OPS .802로 좌타자(.615)보다 장타를 억제하는 데 어려움을 겪었음",
+          "source": "https://bomdelab.com/players/55130/"
+        },
+        "advanced": {
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/55130/"
+          },
+          "rows": [
+            {
+              "season": "2026",
+              "league": "KBO",
+              "fip": "4.19",
+              "k": "18.0%",
+              "bb": "5.2%",
+              "war": "3.30"
+            },
+            {
+              "season": "2025",
+              "league": "KBO",
+              "fip": "3.21",
+              "k": "24.5%",
+              "bb": "8.7%",
+              "war": "1.36"
+            }
+          ]
+        },
+        "pitch_mix": {
+          "scope": "2026 KBO 정규시즌 · 전체 타자 상대",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/55130/"
+          },
+          "rows": [
+            {
+              "pitch": "포심",
+              "usage": "44.1%",
+              "velocity": "149.3",
+              "value": "+0.68"
+            },
+            {
+              "pitch": "커터",
+              "usage": "24.0%",
+              "velocity": "138.8",
+              "value": "+0.48"
+            },
+            {
+              "pitch": "커브",
+              "usage": "16.1%",
+              "velocity": "125.9",
+              "value": "+0.13"
+            },
+            {
+              "pitch": "포크",
+              "usage": "15.6%",
+              "velocity": "133.4",
+              "value": "+0.62"
+            }
+          ]
+        }
       }
     },
     "players": [
@@ -10991,6 +11127,39 @@ window.STOVE_DATA = {
         "country": "미국",
         "flag": "assets/flags/us.png",
         "photo_reference_year": 2026
+      },
+      {
+        "id": "f-lg-04",
+        "team_key": "lg",
+        "name": "톨허스트",
+        "full_name": "앤더스 톨허스트",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "1년",
+          "currency": "USD",
+          "source_url": "https://www.lg.co.kr/media/release/30867",
+          "total": 1200000,
+          "signing_bonus": 300000,
+          "salary": 700000,
+          "options": 200000
+        },
+        "announcement_date": "2026-12-07",
+        "source_url": "https://www.lg.co.kr/media/release/30867",
+        "source_title": "LG 트윈스, 앤더스 톨허스트와 1년 최대 120만 달러 재계약",
+        "source_type": "club_announcement",
+        "photo": "assets/players/foreign-f-lg-04.jpg",
+        "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55130",
+        "photo_kind": null,
+        "photo_display": null,
+        "position": "투수",
+        "new_signing": false,
+        "country": "미국",
+        "flag": "assets/flags/us.png",
+        "announcement_photo": {
+          "image": "assets/players/tolhurst-announcement.jpg",
+          "credit": "LG 트윈스 공식 발표 사진"
+        }
       }
     ]
   },
