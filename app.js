@@ -221,8 +221,12 @@
     const groups = new Map(Object.keys(item.team_labels || {}).map(key => [key, []]));
     const sources = item.sources.filter(source => safeUrl(source.url) !== "#" && source.tier in watchTierPriority);
     const storyTime = source => source.published_at || source.verified_public_at || source.published_on;
+    const cutoff = data.fa_watch?.recent_since;
     const isRecentReport = source => watchTierPriority[source.tier] >= watchTierPriority.reported
-      && storyTime(source) >= (data.fa_watch?.recent_since || "9999");
+      && (!cutoff || storyTime(source) >= cutoff);
+    const freshReports = sources.filter(isRecentReport);
+    if (!freshReports.length) return null;
+    const latestReport = freshReports.map(storyTime).sort().at(-1);
     sources.sort((a, b) => Number(isRecentReport(b)) - Number(isRecentReport(a))
       || watchTierPriority[b.tier] - watchTierPriority[a.tier]
       || storyTime(b).localeCompare(storyTime(a)));
@@ -236,8 +240,10 @@
     const links = [...groups].filter(([, stories]) => stories.length).map(([key, stories]) => ({
       team: data.teams.find(team => team.key === key),
       id: `watch-${player.id}-${key}`,
-      label: item.team_labels?.[key] || stories[0].team_context || evidenceLabels[stories[0].tier],
-      stories,
+      label: isRecentReport(stories[0])
+        ? (item.team_labels?.[key] || stories[0].team_context || evidenceLabels[stories[0].tier])
+        : "이전 보도",
+      stories: stories.some(isRecentReport) ? stories.filter(isRecentReport) : stories.slice(0, 1),
     }));
     if (!links.length) return null;
     const contactCount = links.filter(({team}) => item.contact_team_keys?.includes(team.key)).length;
@@ -253,7 +259,7 @@
           ${story.summary ? `<p>${esc(story.summary)}</p>` : ""}
         </li>`).join("")}</ul>`).join("")}
       </div></article>`;
-    return {contactCount, teamCount: links.length, html};
+    return {contactCount, teamCount: links.length, latestReport, html};
   }
   function showWatchTeam(card, active, selected = false) {
     for (const button of card.querySelectorAll(".watch-team")) {
@@ -297,11 +303,37 @@
     return `<button type="button" class="confirmed-player" data-player="${esc(player.id)}" data-status="${esc(player.contract_status)}" aria-label="${esc(player.name)} · ${esc(faStatus(player))} · 상세 확인">${photo(player)}<span><strong>${esc(player.name)}</strong><small>${moved ? esc(player.original_team) + " → " + esc(teamShort[player.destination_team_key]) : esc(player.original_team)}</small></span>
       <span class="status-chip" data-status="${esc(player.contract_status)}">${moved ? "이적" : "잔류"}</span></button>`;
   }
+  const nonFaLabels = {extension: "비FA 다년계약", signing: "영입"};
+  function nonFaContracts() {
+    return data.events.filter(event => event.category === "non_fa" && event.status === "confirmed")
+      .sort((a, b) => b.announced_on.localeCompare(a.announced_on) || collator.compare(a.name, b.name));
+  }
+  function nonFaCards(events, compact = false) {
+    return `<ul class="non-fa-list${compact ? " non-fa-list-compact" : ""}">${events.map(event => {
+      const team = data.teams.find(item => item.key === event.team_key);
+      const previous = teamShort[event.previous_team_key];
+      const club = previous && previous !== team.label ? `${previous} → ${team.label}` : team.label;
+      return `<li class="non-fa-card" data-team="${esc(team.key)}"><a href="${safeUrl(event.source_url)}" target="_blank" rel="noopener noreferrer">
+        ${teamLogo(team)}<span class="non-fa-card-text"><span class="non-fa-card-meta">${esc(nonFaLabels[event.type])} · <time datetime="${esc(event.announced_on)}">${esc(event.announced_on.slice(5).replace("-", "."))}</time></span>
+        <strong>${esc(event.name)} <small>${esc(club)}</small></strong>
+        ${!compact && event.summary ? `<span>${esc(event.summary)}</span>` : ""}
+        ${event.amount ? `<span class="non-fa-amount">${esc(event.amount)}</span>` : !compact ? '<span>계약 조건 미공개</span>' : ""}
+        ${!compact ? `<span class="non-fa-source">${esc(event.source_title)}</span>` : ""}
+        </span><span class="non-fa-arrow" aria-hidden="true">↗</span></a></li>`;
+    }).join("")}</ul>`;
+  }
+  function nonFaBoard() {
+    const contracts = nonFaContracts();
+    return `<section class="non-fa-board" aria-labelledby="non-fa-heading"><header><h1 id="non-fa-heading">비FA 계약</h1>
+      <p>구단이 발표한 국내 선수 다년계약과 영입</p></header>
+      ${contracts.length ? nonFaCards(contracts) : '<p class="board-empty-message">확인된 계약이 없습니다.</p>'}</section>`;
+  }
   function movementBoard() {
     const confirmed = data.players.filter(player => ["retained", "moved"].includes(player.contract_status));
     const pending = data.players.length - confirmed.length;
+    const nonFa = nonFaContracts();
     const watched = (data.fa_watch?.players || []).map(watchCard).filter(Boolean)
-      .sort((a, b) => b.contactCount - a.contactCount || b.teamCount - a.teamCount)
+      .sort((a, b) => b.contactCount - a.contactCount || b.teamCount - a.teamCount || b.latestReport.localeCompare(a.latestReport))
       .slice(0, 10);
     const asOf = data.fa_watch?.as_of;
     const snapshot = asOf ? `<time class="fa-snapshot" datetime="${esc(asOf)}">${esc(asOf.slice(5, 10).replace("-", "."))} ${esc(asOf.slice(11, 16))} 기준</time>` : "";
@@ -309,13 +341,16 @@
       <div class="movement-grid"><section class="movement-panel" aria-labelledby="watch-heading"><header><h2 id="watch-heading">계약 전 소식</h2>${snapshot}</header>
       ${watched.length ? '<div class="watch-column-labels"><span>FA 선수</span><span>팀별 협상·관심</span></div>' : ""}
       <div class="watch-list">${watched.map(item => item.html).join("") || '<p class="watch-empty">관련 소식 확인 중</p>'}</div>${pending > watched.length ? '<a class="watch-roster-link" href="#fa-roster">승인선수 전체 보기</a>' : ""}</section>
-      <section class="movement-panel confirmed-panel" aria-labelledby="confirmed-heading" tabindex="0"><header><h2 id="confirmed-heading">확정 <span class="confirmed-count"><strong>${confirmed.length}</strong>명</span></h2></header>
+      <section class="movement-panel confirmed-panel" aria-labelledby="confirmed-heading" tabindex="0"><header><h2 id="confirmed-heading">FA 확정 <span class="confirmed-count"><strong>${confirmed.length}</strong>명</span></h2></header>
+      ${nonFa.length ? `<section class="non-fa-preview" aria-labelledby="non-fa-preview-heading"><header><h3 id="non-fa-preview-heading">비FA 확정 <span>${nonFa.length}건</span></h3><a href="#non-fa">전체 보기 <span aria-hidden="true">→</span></a></header>${nonFaCards(nonFa, true)}</section>` : ""}
       <ol class="confirmed-list" aria-label="2026 시즌 최종 순위 · 계약 구단 기준">${data.teams.map((team, index) => {
         const players = confirmed.filter(player => (player.contract_status === "moved" ? player.destination_team_key : player.team_key) === team.key)
           .sort((a, b) => collator.compare(a.name, b.name));
         return `<li class="confirmed-team${players.length ? " has-contracts" : ""}" data-team="${esc(team.key)}"><div class="confirmed-team-label"><span>${index + 1}</span>${teamLogo(team)}</div>
           <div class="confirmed-players">${players.length ? players.map(confirmedPlayer).join("") : '<span class="no-confirmed" aria-label="확정 선수 없음">—</span>'}</div></li>`;
-      }).join("")}</ol></section></div></div>`;
+      }).join("")}</ol>
+
+      </section></div></div>`;
   }
   function showTabOverflow() {
     tabs.parentElement.classList.toggle("has-more", tabs.scrollWidth - tabs.clientWidth - tabs.scrollLeft > 2);
@@ -350,6 +385,7 @@
         ...data.foreign.players.map(player => [`${player.name} · ${player.source_title || "계약 근거"}`, player.source_url]),
         ...data.events.filter(event => event.category === "trade").map(event => [event.source_title, event.source_url]),
       ]),
+      sourceGroup("비FA 계약과 영입", nonFaContracts().map(event => [`${event.name} · ${event.source_title}`, event.source_url])),
       sourceGroup("선수 사진과 구단 로고", [
         ...data.teams.flatMap(team => [[`${team.label} · 로고`, team.source_url], [`${team.label} · 워드마크`, team.wordmark_source_url]]),
         ...data.players.map(player => [`${player.name} · 프로필 사진`, player.profile_url]),
@@ -397,6 +433,8 @@
         renderedForeign = data.foreign;
         cutOutBoardPortraits();
       }
+    } else if (state.tab === "non-fa") {
+      panel.innerHTML = nonFaBoard();
     } else {
       panel.innerHTML = tradeBoard();
       cutOutBoardPortraits();
@@ -404,7 +442,7 @@
     document.getElementById("board-summary").textContent = faTabs.has(state.tab)
       ? `${data.fa_year} FA 승인 명단 · ${data.fa_status?.checked_on || data.checked_on} 확인`
       : state.tab === "foreign" ? `${data.foreign.season} 계약 발표 · ${data.foreign.checked_on} 확인`
-      : "구단 발표로 확인된 트레이드";
+      : state.tab === "non-fa" ? "구단 발표로 확인된 비FA 다년계약과 영입" : "구단 발표로 확인된 트레이드";
     document.getElementById("fa-grade-guide").hidden = state.tab !== "fa-roster";
     document.getElementById("foreign-source-guide").hidden = state.tab !== "foreign";
     const foreignUpdate = document.getElementById("foreign-update");
@@ -857,7 +895,7 @@
     const videos = (detail.videos || []).filter(video => /^[\w-]{11}$/.test(video.id)).slice(0, 3);
     const source = safeUrl(player.contract?.source_url || player.source_url);
     const announcement = player.contract_status === "confirmed" && source !== "#"
-      ? profileAnnouncement(player, "계약 확정", source, player.source_title || `${player.full_name} 계약 발표`, player.announcement_photo)
+      ? profileAnnouncement(player, "계약 확정", source, player.source_title || `${player.full_name} 계약 발표`)
       : "";
     const list = items => items?.length
       ? `<ul class="profile-list">${items.map(item => `<li>${esc(item)}</li>`).join("")}</ul>`

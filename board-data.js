@@ -16,6 +16,10 @@ window.STOVE_DATA = {
     {
       "id": "trade",
       "label": "트레이드"
+    },
+    {
+      "id": "non-fa",
+      "label": "비FA 계약"
     }
   ],
   "instagram": {
@@ -145,13 +149,25 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-07",
-    "as_of": "2026-12-07T17:21:25.163052+09:00",
-    "updated_at": "2026-12-07T08:21:25.163052Z",
+    "as_of": "2026-12-07T21:50:46+09:00",
+    "updated_at": "2026-12-07T21:50:46+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "title": "김호령, KIA 잔류 쪽으로 무게",
+            "source_name": "스포츠조선",
+            "reporter": "김민경",
+            "published_on": "2026-12-07",
+            "summary": "김태군 계약 뒤 KIA에 남은 내부 FA는 김호령이다. 스포츠조선은 잔류 가능성이 높다고 보도했다.",
+            "url": "https://www.sportschosun.com/baseball/2026-12-07/202612070100045820003421",
+            "team_key": "kia",
+            "team_context": "잔류 전망",
+            "verified_public_at": "2026-12-07T21:50:46+09:00"
+          },
           {
             "tier": "reported",
             "title": "김태군 계약 뒤 KIA 내부 FA는 김호령만 남아",
@@ -199,7 +215,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kia": "잔류 과제"
+          "kia": "잔류 전망"
         },
         "contact_team_keys": [
           "kia"
@@ -208,6 +224,30 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0013",
         "sources": [
+          {
+            "tier": "reported",
+            "title": "NC도 홍창기에 관심, 적극적으로 나선 단계는 아냐",
+            "source_name": "스포츠조선",
+            "reporter": "김민경",
+            "published_on": "2026-12-07",
+            "summary": "매체는 NC도 관심은 있지만 적극적으로 움직이는 상황은 아니라고 전했다.",
+            "url": "https://www.sportschosun.com/baseball/2026-12-07/202612070100045820003421",
+            "team_key": "nc",
+            "team_context": "관심 보도",
+            "verified_public_at": "2026-12-07T21:50:46+09:00"
+          },
+          {
+            "tier": "reported",
+            "title": "KIA, 홍창기에게 관심 있다고 밝혀",
+            "source_name": "스포츠조선",
+            "reporter": "김민경",
+            "published_on": "2026-12-07",
+            "summary": "KIA가 홍창기 측을 주시하고 있다고 취재됐다. 계약이나 구체적인 제안은 발표되지 않았다.",
+            "url": "https://www.sportschosun.com/baseball/2026-12-07/202612070100045820003421",
+            "team_key": "kia",
+            "team_context": "관심 인정",
+            "verified_public_at": "2026-12-07T21:50:46+09:00"
+          },
           {
             "tier": "reported",
             "title": "두산, 홍창기에게 관심 인정",
@@ -229,7 +269,8 @@ window.STOVE_DATA = {
             "summary": "스포츠동아는 원소속 LG를 홍창기에 관심을 둔 구단 중 하나로 전했다. 새로운 계약 조건은 기사에서 확인되지 않았다.",
             "url": "https://sports.donga.com/sports/article/all/20261206/135150724/1",
             "team_key": "lg",
-            "team_context": "원소속팀 관심"
+            "team_context": "원소속팀 관심",
+            "verified_public_at": "2026-12-07T21:50:46+09:00"
           },
           {
             "tier": "reported",
@@ -240,7 +281,8 @@ window.STOVE_DATA = {
             "summary": "원태인과 구자욱의 계약 이후 KIA가 홍창기에 관심을 보이는 구단 중 하나로 거론됐다. 구체적인 제안은 확인되지 않았다.",
             "url": "https://sports.donga.com/sports/article/all/20261206/135150724/1",
             "team_key": "kia",
-            "team_context": "관심 보도"
+            "team_context": "관심 보도",
+            "verified_public_at": "2026-12-07T21:50:46+09:00"
           },
           {
             "tier": "reported",
@@ -329,7 +371,8 @@ window.STOVE_DATA = {
         "team_labels": {
           "lg": "원소속팀 관심",
           "doosan": "관심 인정",
-          "kia": "관심 보도"
+          "kia": "관심 인정",
+          "nc": "관심 보도"
         },
         "contact_team_keys": [
           "lg"
@@ -338,6 +381,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0012",
         "sources": [
+          {
+            "tier": "reported",
+            "title": "박동원, LG 안방 보강의 변수로 남아",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김지수",
+            "published_on": "2026-12-07",
+            "summary": "박동원이 떠나면 LG의 주전 포수 자리에 공백이 생길 수 있다고 분석했다. 새 제안이나 협상 진전은 확인되지 않았다.",
+            "url": "https://www.xportsnews.com/article/2226654/",
+            "team_key": "lg",
+            "team_context": "거취 미정",
+            "published_at": "2026-12-07T00:28:00+09:00"
+          },
           {
             "tier": "reported",
             "title": "LG, 홍창기·박동원과 본격적인 계약 협상은 아직이라는 보도",
@@ -381,7 +436,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "협상 지연 보도",
+          "lg": "거취 미정",
           "kt": "관심설 · 미확인"
         },
         "contact_team_keys": [
@@ -467,6 +522,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "한화, 박상원 잔류 여부에 관심",
+            "source_name": "대전MBC",
+            "reporter": "이교선",
+            "published_on": "2026-12-07",
+            "summary": "대전MBC는 원태인·구자욱 계약 뒤 한화 불펜을 맡아 온 박상원의 잔류 여부를 주목했다. 계약 조건과 체결 발표는 확인되지 않았다.",
+            "url": "https://tjmbc.co.kr/NewsArticle/877338",
+            "team_key": "hanwha",
+            "team_context": "잔류 여부 주목",
+            "verified_public_at": "2026-12-07T21:50:46+09:00"
+          },
+          {
+            "tier": "reported",
             "title": "한화, 박상원과 최재훈의 잔류 협상 진행",
             "source_name": "엑스포츠뉴스",
             "published_on": "2026-11-26",
@@ -487,7 +554,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "hanwha": "잔류 협상"
+          "hanwha": "잔류 여부 주목"
         },
         "contact_team_keys": [
           "hanwha"
@@ -496,6 +563,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0022",
         "sources": [
+          {
+            "tier": "reported",
+            "title": "한화, 최재훈 잔류 여부에 관심",
+            "source_name": "대전MBC",
+            "reporter": "이교선",
+            "published_on": "2026-12-07",
+            "summary": "대전MBC는 원태인·구자욱 계약 뒤 한화 안방을 맡아 온 최재훈의 잔류 여부를 주목했다. 계약 조건과 체결 발표는 확인되지 않았다.",
+            "url": "https://tjmbc.co.kr/NewsArticle/877338",
+            "team_key": "hanwha",
+            "team_context": "잔류 여부 주목",
+            "verified_public_at": "2026-12-07T21:50:46+09:00"
+          },
           {
             "tier": "reported",
             "title": "한화, 최재훈과 박상원의 잔류 협상 진행",
@@ -518,7 +597,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "hanwha": "잔류 협상"
+          "hanwha": "잔류 여부 주목"
         },
         "contact_team_keys": [
           "hanwha"
@@ -579,7 +658,8 @@ window.STOVE_DATA = {
             "summary": "이종열 단장은 전병우와 계속 협상해 왔으며 남은 내부 FA 계약에 집중하겠다고 말했다.",
             "url": "https://www.newsis.com/view/NISX20261207_0003898150",
             "team_key": "samsung",
-            "team_context": "잔류 협상"
+            "team_context": "잔류 협상",
+            "verified_public_at": "2026-12-07T21:50:46+09:00"
           },
           {
             "tier": "reported",
@@ -2841,6 +2921,14 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "김호령, KIA 잔류 쪽으로 무게",
+          "publisher": "스포츠조선",
+          "reporter": "김민경",
+          "date": "2026-12-07",
+          "url": "https://www.sportschosun.com/baseball/2026-12-07/202612070100045820003421",
+          "tier": "reported"
+        },
+        {
           "title": "김태군 계약 뒤 KIA 내부 FA는 김호령만 남아",
           "publisher": "스포츠경향",
           "reporter": "김은진",
@@ -2994,6 +3082,14 @@ window.STOVE_DATA = {
         "p-0010"
       ],
       "articles": [
+        {
+          "title": "박동원, LG 안방 보강의 변수로 남아",
+          "publisher": "엑스포츠뉴스",
+          "reporter": "김지수",
+          "date": "2026-12-07",
+          "url": "https://www.xportsnews.com/article/2226654/",
+          "tier": "reported"
+        },
         {
           "title": "LG, 홍창기·박동원과 본격적인 계약 협상은 아직이라는 보도",
           "publisher": "OSEN",
@@ -3150,6 +3246,14 @@ window.STOVE_DATA = {
         "c-68119"
       ],
       "articles": [
+        {
+          "title": "KIA, 홍창기에게 관심 있다고 밝혀",
+          "publisher": "스포츠조선",
+          "reporter": "김민경",
+          "date": "2026-12-07",
+          "url": "https://www.sportschosun.com/baseball/2026-12-07/202612070100045820003421",
+          "tier": "reported"
+        },
         {
           "title": "두산, 홍창기에게 관심 인정",
           "publisher": "OSEN",
@@ -4470,6 +4574,14 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "한화, 박상원 잔류 여부에 관심",
+          "publisher": "대전MBC",
+          "reporter": "이교선",
+          "date": "2026-12-07",
+          "url": "https://tjmbc.co.kr/NewsArticle/877338",
+          "tier": "reported"
+        },
+        {
           "title": "한화, 박상원과 최재훈의 잔류 협상 진행",
           "publisher": "엑스포츠뉴스",
           "date": "2026-11-26",
@@ -4663,6 +4775,14 @@ window.STOVE_DATA = {
         "c-63722"
       ],
       "articles": [
+        {
+          "title": "한화, 최재훈 잔류 여부에 관심",
+          "publisher": "대전MBC",
+          "reporter": "이교선",
+          "date": "2026-12-07",
+          "url": "https://tjmbc.co.kr/NewsArticle/877338",
+          "tier": "reported"
+        },
         {
           "title": "한화, 최재훈과 박상원의 잔류 협상 진행",
           "publisher": "엑스포츠뉴스",
@@ -11310,7 +11430,7 @@ window.STOVE_DATA = {
         "photo_kind": null,
         "photo_display": null,
         "position": "투수",
-        "new_signing": true,
+        "new_signing": false,
         "country": "호주",
         "flag": "assets/flags/au.png",
         "announcement_photo": {
@@ -11598,6 +11718,62 @@ window.STOVE_DATA = {
           ]
         }
       ]
+    },
+    {
+      "id": "non-fa-jeon-sang-hyun",
+      "category": "non_fa",
+      "type": "extension",
+      "status": "confirmed",
+      "name": "전상현",
+      "team_key": "kia",
+      "previous_team_key": "kia",
+      "announced_on": "2026-12-07",
+      "amount": "4년 최대 56억 원",
+      "summary": "연봉 합계 52억 원과 인센티브 4억 원으로 KIA와 계약 연장.",
+      "source_title": "KBO 게재 · KIA 구단 발표 인용",
+      "source_url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560014"
+    },
+    {
+      "id": "non-fa-kim-myeong-sin",
+      "category": "non_fa",
+      "type": "signing",
+      "status": "confirmed",
+      "name": "김명신",
+      "team_key": "ssg",
+      "previous_team_key": "doosan",
+      "announced_on": "2026-12-01",
+      "amount": null,
+      "summary": "두산에서 방출된 우완 투수를 SSG가 영입.",
+      "source_title": "KBO 게재 · SSG 구단 발표 인용",
+      "source_url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=559802"
+    },
+    {
+      "id": "non-fa-ko-jong-wook",
+      "category": "non_fa",
+      "type": "signing",
+      "status": "confirmed",
+      "name": "고종욱",
+      "team_key": "kiwoom",
+      "previous_team_key": "kia",
+      "announced_on": "2026-12-01",
+      "amount": "2027시즌 연봉 1억 원",
+      "summary": "KIA를 떠난 외야수가 8년 만에 히어로즈로 복귀.",
+      "source_title": "연합뉴스 · 키움 구단 발표 인용",
+      "source_url": "https://www.yna.co.kr/view/AKR20261201120300007"
+    },
+    {
+      "id": "non-fa-kim-min-sik",
+      "category": "non_fa",
+      "type": "signing",
+      "status": "confirmed",
+      "name": "김민식",
+      "team_key": "lg",
+      "previous_team_key": "ssg",
+      "announced_on": "2026-11-26",
+      "amount": null,
+      "summary": "SSG에서 재계약 불가 통보를 받은 포수를 LG가 영입.",
+      "source_title": "LG 공식 보도자료",
+      "source_url": "https://lg.co.kr/media/release/30837"
     }
   ]
 };
