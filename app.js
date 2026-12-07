@@ -314,7 +314,10 @@
       const previous = teamShort[event.previous_team_key];
       const club = previous && previous !== team.label ? `${previous} → ${team.label}` : team.label;
       return `<li class="non-fa-card" data-team="${esc(team.key)}"><a href="${safeUrl(event.source_url)}" target="_blank" rel="noopener noreferrer">
-        ${teamLogo(team)}<span class="non-fa-card-text"><span class="non-fa-card-meta">${esc(nonFaLabels[event.type])} · <time datetime="${esc(event.announced_on)}">${esc(event.announced_on.slice(5).replace("-", "."))}</time></span>
+        <span class="non-fa-portrait">${event.photo
+          ? `<img src="${esc(event.photo)}" alt="${esc(event.name)} ${esc(event.photo_club)} 시절 KBO 프로필" width="94" height="118" decoding="async">`
+          : `<span aria-hidden="true">${teamLogo(team)}</span>`}</span>
+        <span class="non-fa-card-text"><span class="non-fa-card-meta">${compact ? `${esc(nonFaLabels[event.type])} · ` : ""}<time datetime="${esc(event.announced_on)}">${esc(event.announced_on.slice(5).replace("-", "."))}</time></span>
         <strong>${esc(event.name)} <small>${esc(club)}</small></strong>
         ${!compact && event.summary ? `<span>${esc(event.summary)}</span>` : ""}
         ${event.amount ? `<span class="non-fa-amount">${esc(event.amount)}</span>` : !compact ? '<span>계약 조건 미공개</span>' : ""}
@@ -325,8 +328,12 @@
   function nonFaBoard() {
     const contracts = nonFaContracts();
     return `<section class="non-fa-board" aria-labelledby="non-fa-heading"><header><h1 id="non-fa-heading">비FA 계약</h1>
-      <p>구단이 발표한 국내 선수 다년계약과 영입</p></header>
-      ${contracts.length ? nonFaCards(contracts) : '<p class="board-empty-message">확인된 계약이 없습니다.</p>'}</section>`;
+      </header><div class="non-fa-columns">${Object.entries(nonFaLabels).map(([kind, label]) => {
+        const events = contracts.filter(event => event.type === kind);
+        return `<section class="non-fa-column" aria-labelledby="non-fa-${kind}-heading">
+          <h2 id="non-fa-${kind}-heading">${esc(label)}</h2>
+          ${events.length ? nonFaCards(events) : '<p class="non-fa-empty">확인된 계약이 없습니다.</p>'}</section>`;
+      }).join("")}</div></section>`;
   }
   function movementBoard() {
     const confirmed = data.players.filter(player => ["retained", "moved"].includes(player.contract_status));
@@ -388,6 +395,7 @@
       sourceGroup("비FA 계약과 영입", nonFaContracts().map(event => [`${event.name} · ${event.source_title}`, event.source_url])),
       sourceGroup("선수 사진과 구단 로고", [
         ...data.teams.flatMap(team => [[`${team.label} · 로고`, team.source_url], [`${team.label} · 워드마크`, team.wordmark_source_url]]),
+        ...nonFaContracts().map(event => [`${event.name} · KBO 프로필 사진`, event.photo_source_url]),
         ...data.players.map(player => [`${player.name} · 프로필 사진`, player.profile_url]),
         ...data.foreign.players.map(player => [`${player.name} · ${player.photo_kind === "ai_uniform_composite" ? "AI 합성에 사용한 프로필 원본" : "프로필 사진"}`, player.photo_source_url]),
       ]),

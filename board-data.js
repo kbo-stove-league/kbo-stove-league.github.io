@@ -11731,7 +11731,10 @@ window.STOVE_DATA = {
       "amount": "4년 최대 56억 원",
       "summary": "연봉 합계 52억 원과 인센티브 4억 원으로 KIA와 계약 연장.",
       "source_title": "KBO 게재 · KIA 구단 발표 인용",
-      "source_url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560014"
+      "source_url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560014",
+      "photo": "assets/players/non-fa-66609.jpg",
+      "photo_club": "KIA",
+      "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=66609"
     },
     {
       "id": "non-fa-kim-myeong-sin",
@@ -11745,7 +11748,10 @@ window.STOVE_DATA = {
       "amount": null,
       "summary": "두산에서 방출된 우완 투수를 SSG가 영입.",
       "source_title": "KBO 게재 · SSG 구단 발표 인용",
-      "source_url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=559802"
+      "source_url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=559802",
+      "photo": "assets/players/non-fa-67246.jpg",
+      "photo_club": "두산",
+      "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=67246"
     },
     {
       "id": "non-fa-ko-jong-wook",
@@ -11759,7 +11765,10 @@ window.STOVE_DATA = {
       "amount": "2027시즌 연봉 1억 원",
       "summary": "KIA를 떠난 외야수가 8년 만에 히어로즈로 복귀.",
       "source_title": "연합뉴스 · 키움 구단 발표 인용",
-      "source_url": "https://www.yna.co.kr/view/AKR20261201120300007"
+      "source_url": "https://www.yna.co.kr/view/AKR20261201120300007",
+      "photo": "assets/players/non-fa-61353.jpg",
+      "photo_club": "KIA",
+      "photo_source_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=61353"
     },
     {
       "id": "non-fa-kim-min-sik",
@@ -11773,7 +11782,10 @@ window.STOVE_DATA = {
       "amount": null,
       "summary": "SSG에서 재계약 불가 통보를 받은 포수를 LG가 영입.",
       "source_title": "LG 공식 보도자료",
-      "source_url": "https://lg.co.kr/media/release/30837"
+      "source_url": "https://lg.co.kr/media/release/30837",
+      "photo": "assets/players/non-fa-62864.jpg",
+      "photo_club": "SSG",
+      "photo_source_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=62864"
     }
   ]
 };
