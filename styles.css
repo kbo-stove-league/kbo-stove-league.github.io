@@ -496,9 +496,8 @@ html:has(.profile-dialog[open]) { background: #080809; }
 .watch-column-labels {
   display: grid; grid-template-columns: var(--watch-profile-width) minmax(0, 1fr);
   gap: 8px; align-items: center; margin: 0 9px 8px; color: var(--navy);
-  font-size: .9375rem; font-weight: 750; line-height: 1.35;
+  font-size: .9375rem; font-weight: 750; line-height: 1.35; text-align: center;
 }
-.watch-column-labels :first-child { text-align: center; }
 .fa-snapshot { color: #536275; font-size: .875rem; font-variant-numeric: tabular-nums; }
 .watch-list { display: grid; gap: 9px; }
 .watch-empty { margin: 0; padding: 20px; border: 1px solid var(--line); color: #5b6b7d; }
@@ -848,7 +847,12 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
 .non-fa-card-meta, .non-fa-source { font-weight: 500; }
 .non-fa-identity { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
 .non-fa-clubs { display: inline-flex; align-items: center; gap: 4px; font-size: .875rem; }
-.non-fa-clubs b { font-weight: 800; }
+.non-fa-clubs b { font-weight: 600; }
+.non-fa-clubs b:lang(ko) {
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-weight: 800;
+  -webkit-text-stroke: .15px currentColor;
+}
 .non-fa-card-meta, .non-fa-source { font-size: 12px; }
 .non-fa-card-text .non-fa-amount { font-weight: 750; }
 .non-fa-arrow { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid color-mix(in srgb, var(--team-color) 26%, #fff); border-radius: 50%; background: #fff; color: color-mix(in srgb, var(--team-color) 72%, #111827); }

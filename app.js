@@ -313,19 +313,20 @@
       .sort((a, b) => b.announced_on.localeCompare(a.announced_on) || collator.compare(a.name, b.name));
   }
   function nonFaCards(events) {
+    const clubName = name => `<b lang="${/[가-힣]/u.test(name) ? "ko" : "en"}">${esc(name)}</b>`;
     return `<ul class="non-fa-list">${events.map(event => {
       const team = data.teams.find(item => item.key === event.team_key);
       const club = teamShort[event.team_key];
       const previous = teamShort[event.previous_team_key];
       const clubRoute = previous && previous !== club
-        ? `<b>${esc(previous)}</b><span class="non-fa-route-arrow">→</span>`
+        ? `${clubName(previous)}<span class="non-fa-route-arrow">→</span>`
         : "";
       return `<li class="non-fa-card" data-team="${esc(team.key)}"><a href="${safeUrl(event.source_url)}" target="_blank" rel="noopener noreferrer">
         <span class="non-fa-portrait">${event.photo
           ? `<img src="${esc(event.photo)}" alt="${esc(event.name)} ${esc(event.photo_club)} 시절 KBO 프로필" width="94" height="118" decoding="async">`
           : `<span aria-hidden="true">${teamLogo(team)}</span>`}</span>
         <span class="non-fa-card-text"><span class="non-fa-card-meta"><time datetime="${esc(event.announced_on)}">${esc(event.announced_on.slice(5).replace("-", "."))}</time></span>
-        <span class="non-fa-identity"><strong>${esc(event.name)}</strong><small class="non-fa-clubs">${clubRoute}<b>${esc(club)}</b></small></span>
+        <span class="non-fa-identity"><strong>${esc(event.name)}</strong><small class="non-fa-clubs">${clubRoute}${clubName(club)}</small></span>
         ${event.summary ? `<span>${esc(event.summary)}</span>` : ""}
         ${event.amount ? `<span class="non-fa-amount">${esc(event.amount)}</span>` : '<span>계약 조건 미공개</span>'}
         <span class="non-fa-source">${esc(event.source_title)}</span>
@@ -352,7 +353,7 @@
     const snapshot = asOf ? `<time class="fa-snapshot" datetime="${esc(asOf)}">${esc(asOf.slice(5, 10).replace("-", "."))} ${esc(asOf.slice(11, 16))} 기준</time>` : "";
     return `<div class="fa-screen"><h1 class="sr-only">${data.fa_year} FA 이적 현황</h1>
       <div class="movement-grid"><section class="movement-panel" aria-labelledby="watch-heading"><header><h2 id="watch-heading">계약 전 소식</h2>${snapshot}</header>
-      ${watched.length ? '<div class="watch-column-labels"><span>FA 선수</span><span>팀별 협상·관심</span></div>' : ""}
+      ${watched.length ? '<div class="watch-column-labels"><span>FA 선수</span><span>관심 팀</span></div>' : ""}
       <div class="watch-list">${watched.map(item => item.html).join("") || '<p class="watch-empty">관련 소식 확인 중</p>'}</div>${pending > watched.length ? '<a class="watch-roster-link" href="#fa-roster">승인선수 전체 보기</a>' : ""}</section>
       <section class="movement-panel confirmed-panel" aria-labelledby="confirmed-heading" tabindex="0"><header><h2 id="confirmed-heading">FA 확정 <span class="confirmed-count"><strong>${confirmed.length}</strong>명</span></h2></header>
       <ol class="confirmed-list" aria-label="2026 시즌 최종 순위 · 계약 구단 기준">${data.teams.map((team, index) => {
