@@ -312,31 +312,24 @@
     return data.events.filter(event => event.category === "non_fa" && event.status === "confirmed")
       .sort((a, b) => b.announced_on.localeCompare(a.announced_on) || collator.compare(a.name, b.name));
   }
-  function nonFaClub(event) {
-    const club = teamShort[event.team_key];
-    const previous = teamShort[event.previous_team_key];
-    return previous && previous !== club ? `${previous} → ${club}` : club;
-  }
-  function confirmedNonFaPlayer(event) {
-    const signing = event.type === "signing";
-    const status = signing ? "moved" : "retained";
-    const kind = nonFaLabels[event.type];
-    return `<a class="confirmed-player" data-team="${esc(event.team_key)}" data-status="${status}" href="${safeUrl(event.source_url)}"
-      target="_blank" rel="noopener noreferrer" aria-label="${esc(event.name)} · ${esc(kind)} · 발표 보기">${confirmedCardContent(event, nonFaClub(event), status, signing ? "영입" : "다년")}</a>`;
-  }
   function nonFaCards(events) {
     return `<ul class="non-fa-list">${events.map(event => {
       const team = data.teams.find(item => item.key === event.team_key);
+      const club = teamShort[event.team_key];
+      const previous = teamShort[event.previous_team_key];
+      const clubRoute = previous && previous !== club
+        ? `<b>${esc(previous)}</b><span class="non-fa-route-arrow">→</span>`
+        : "";
       return `<li class="non-fa-card" data-team="${esc(team.key)}"><a href="${safeUrl(event.source_url)}" target="_blank" rel="noopener noreferrer">
         <span class="non-fa-portrait">${event.photo
           ? `<img src="${esc(event.photo)}" alt="${esc(event.name)} ${esc(event.photo_club)} 시절 KBO 프로필" width="94" height="118" decoding="async">`
           : `<span aria-hidden="true">${teamLogo(team)}</span>`}</span>
         <span class="non-fa-card-text"><span class="non-fa-card-meta"><time datetime="${esc(event.announced_on)}">${esc(event.announced_on.slice(5).replace("-", "."))}</time></span>
-        <strong>${esc(event.name)} <small>${esc(nonFaClub(event))}</small></strong>
+        <span class="non-fa-identity"><strong>${esc(event.name)}</strong><small class="non-fa-clubs">${clubRoute}<b>${esc(club)}</b></small></span>
         ${event.summary ? `<span>${esc(event.summary)}</span>` : ""}
         ${event.amount ? `<span class="non-fa-amount">${esc(event.amount)}</span>` : '<span>계약 조건 미공개</span>'}
         <span class="non-fa-source">${esc(event.source_title)}</span>
-        </span><span class="non-fa-arrow" aria-hidden="true">↗</span></a></li>`;
+        </span><span class="non-fa-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>`;
     }).join("")}</ul>`;
   }
   function nonFaBoard() {
@@ -352,7 +345,6 @@
   function movementBoard() {
     const confirmed = data.players.filter(player => ["retained", "moved"].includes(player.contract_status));
     const pending = data.players.length - confirmed.length;
-    const nonFa = nonFaContracts();
     const watched = (data.fa_watch?.players || []).map(watchCard).filter(Boolean)
       .sort((a, b) => b.contactCount - a.contactCount || b.teamCount - a.teamCount || b.latestReport.localeCompare(a.latestReport))
       .slice(0, 10);
@@ -368,12 +360,7 @@
           .sort((a, b) => collator.compare(a.name, b.name));
         return `<li class="confirmed-team${players.length ? " has-contracts" : ""}" data-team="${esc(team.key)}"><div class="confirmed-team-label"><span>${index + 1}</span>${teamLogo(team)}</div>
           <div class="confirmed-players">${players.length ? players.map(confirmedPlayer).join("") : '<span class="no-confirmed" aria-label="확정 선수 없음">—</span>'}</div></li>`;
-      }).join("")}</ol></section></div>
-      ${nonFa.length ? `<section class="movement-panel non-fa-confirmed" aria-labelledby="non-fa-confirmed-heading">
-        <header><h2 id="non-fa-confirmed-heading">비FA 확정 <span class="confirmed-count"><strong>${nonFa.length}</strong>건</span></h2>
-        <a class="watch-roster-link" href="#non-fa">전체 보기 <span aria-hidden="true">→</span></a></header>
-        <div class="confirmed-players">${nonFa.map(confirmedNonFaPlayer).join("")}</div>
-      </section>` : ""}</div>`;
+      }).join("")}</ol></section></div></div>`;
   }
   function showTabOverflow() {
     tabs.parentElement.classList.toggle("has-more", tabs.scrollWidth - tabs.clientWidth - tabs.scrollLeft > 2);
