@@ -151,7 +151,7 @@ main { min-width: 0; flex: 1; }
 .foreign-slot .player-card:is(:hover, :focus-visible) .foreign-flag { opacity: .82; mask-image: none; }
 .foreign-slot .player-card:is(:hover, :focus-visible) .player-profile-arrow { background: #000; color: #fff; }
 .unknown-slot { border: 1px dashed #dce4ee; display: grid; place-items: center; font-size: .75rem; font-weight: 650; color: #697b92; background: #fafbfd; }
-.foreign-board .unknown-slot { border-color: #a4b2c4; background: #ffffffdb; color: var(--navy); }
+.foreign-board .unknown-slot { border-color: #a4b2c4; background: #ffffffdb; color: var(--navy); font-size: .875rem; }
 .new-signing { position: absolute; right: 0; top: 0; padding: 3px 5px; border-radius: 3px; background: #c91e32; color: #fff; font: 800 9px/1 Arial, sans-serif; letter-spacing: .04em; }
 .asia-group { position: relative; margin-top: calc(var(--foreign-spacing) + var(--quota-band-height) / 2); padding-top: calc(var(--foreign-spacing) + var(--quota-band-height) / 2); }
 .asia-group::after { content: ""; position: absolute; top: 0; inset-inline: 0; height: 1px; background: #ffffff73; pointer-events: none; }
@@ -264,10 +264,10 @@ body:has(#player-dialog[open]) { overflow: hidden; }
 .scouting-pair > .scouting-strength { background: #222c23; }
 .scouting-pair > .scouting-risk { background: #2c2522; }
 .scouting-pair > div:last-child { border-bottom: 1px solid var(--line); }
-.scouting-pair dt { color: var(--profile-muted); font-size: .8125rem; font-weight: 700; }
+.scouting-pair dt { color: var(--profile-muted); font-size: .875rem; font-weight: 700; }
 .scouting-strength dt { color: var(--profile-accent); }
 .scouting-risk dt { color: #f1bfaa; }
-.scouting-pair dd { margin: 0; color: var(--ink); font-size: .875rem; line-height: 1.65; word-break: keep-all; overflow-wrap: break-word; }
+.scouting-pair dd { margin: 0; color: var(--ink); font-size: .9375rem; line-height: 1.65; word-break: keep-all; overflow-wrap: break-word; }
 .article-title { display: inline-flex; align-items: baseline; gap: .4em; min-width: 0; }
 .article-title .article-icon { display: inline-grid; flex: 0 0 1.25em; width: 1.25em; height: 1.25em; place-items: center; align-self: start; color: #fff; background: #2b405b; border-radius: 2px; font-size: inherit; }
 .article-icon svg { width: 1em; height: 1em; }
@@ -282,7 +282,7 @@ body:has(#player-dialog[open]) { overflow: hidden; }
 .profile-section-heading a { flex-shrink: 0; color: #354d6c; font-size: .75rem; }
 .profile-section a:hover { text-decoration: underline; }
 .profile-table-scroll { overflow-x: auto; }
-.profile-table { width: 100%; border-collapse: collapse; font-size: .8125rem; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.profile-table { width: 100%; border-collapse: collapse; font-size: .875rem; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
 .profile-table :is(th, td) { padding: 9px 8px; border-bottom: 1px solid var(--line); }
 .profile-table thead { background: #edf2f8; color: var(--navy); }
 .profile-table abbr[title] { text-decoration: none; }
@@ -290,7 +290,7 @@ body:has(#player-dialog[open]) { overflow: hidden; }
 .profile-background { display: grid; gap: 17px; margin-bottom: 27px; padding-inline-start: 22px; border-inline-start: 1px solid var(--line); }
 .profile-background .profile-side-card { margin: 0; padding: 0; background: transparent; }
 .profile-background .profile-side-card + .profile-side-card { padding-block-start: 16px; border-top: 1px solid var(--line); }
-.profile-background .profile-side-card h3 { font-size: .95rem; }
+.profile-background .profile-side-card h3 { font-size: 1rem; }
 .profile-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 7px 12px; margin: 0; }
 .profile-facts dt, .profile-muted { color: #596b82; }
 .profile-facts dd, .profile-muted { margin: 0; }
@@ -488,32 +488,33 @@ html:has(.profile-dialog[open]) { background: #090b0a; }
 .fa-screen { --watch-profile-width: 112px; --watch-team-width: 104px; --watch-tile-height: 128px; --watch-logo-size: 58px; --watch-portrait-size: 74px; max-width: 1510px; margin-inline: auto; padding: 8px clamp(14px, 2vw, 32px) 24px; }
 .movement-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: clamp(15px, 2.5vw, 38px); align-items: start; }
 .movement-panel > header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 9px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
-.movement-panel h2 { margin: 0; font-size: 1.1875rem; }
+.movement-panel h2 { margin: 0; font-size: clamp(1.375rem, 1.75vw, 1.75rem); line-height: 1.25; letter-spacing: -.025em; }
 .confirmed-count { margin-inline-start: .2em; color: #2d507b; font-variant-numeric: tabular-nums; }
 .confirmed-count strong { font-size: 1.3em; font-weight: 850; }
 .watch-column-labels {
   display: grid; grid-template-columns: var(--watch-profile-width) minmax(0, 1fr);
-  gap: 8px; margin: 0 9px 6px; color: #52657e; font-size: .75rem; font-weight: 650;
+  gap: 8px; align-items: center; margin: 0 9px 8px; color: var(--navy);
+  font-size: .9375rem; font-weight: 750; line-height: 1.35;
 }
 .watch-column-labels :first-child { text-align: center; }
-.fa-snapshot { color: #536275; font-size: .8125rem; font-variant-numeric: tabular-nums; }
+.fa-snapshot { color: #536275; font-size: .875rem; font-variant-numeric: tabular-nums; }
 .watch-list { display: grid; gap: 9px; }
 .watch-empty { margin: 0; padding: 20px; border: 1px solid var(--line); color: #5b6b7d; }
 .watch-card { display: grid; grid-template-columns: var(--watch-profile-width) minmax(0, 1fr); gap: 8px; padding: 9px; border-radius: 5px; background: color-mix(in srgb, var(--team-color, var(--navy)) 77%, #000); }
 .watch-card[data-team="lg"] { background: linear-gradient(#0000002e, #0000002e), var(--lg-pinstripes); }
-.watch-profile.approval-card.player-card { --portrait-size: var(--watch-portrait-size); --approval-name-size: .875rem; --approval-card-fill: #fff; --approval-card-border: #dce4ed; --approval-ink: var(--navy); align-self: start; justify-content: center; gap: 0; width: 100%; min-height: var(--watch-tile-height); padding-block: 22px 8px; }
+.watch-profile.approval-card.player-card { --portrait-size: var(--watch-portrait-size); --approval-name-size: 1rem; --approval-card-fill: #fff; --approval-card-border: #dce4ed; --approval-ink: var(--navy); align-self: start; justify-content: center; gap: 0; width: 100%; min-height: var(--watch-tile-height); padding-block: 22px 8px; }
 .watch-profile.approval-card .fa-grade { top: 3px; left: 3px; width: 18px; height: 18px; }
 .watch-profile:hover .player-name, .watch-evidence a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .watch-profile .watch-original-team { z-index: 1; top: 3px; right: 3px; padding-inline: 3px; border-color: #dce4ed; background: #fff; color: #465971; font-size: .6875rem; }
 .watch-profile:not(:hover, :focus-visible) .player-profile-arrow { background: #edf0f3; }
 .watch-evidence small { margin-inline-start: 6px; color: #51637b; font-size: .75rem; }
-.watch-evidence a { display: block; margin: 4px 0 2px; font-size: .875rem; font-weight: 750; line-height: 1.35; overflow-wrap: anywhere; }
-.watch-evidence p { margin: 4px 0 0; font-size: .8125rem; line-height: 1.45; color: #465971; }
+.watch-evidence a { display: block; margin: 4px 0 2px; font-size: 1rem; font-weight: 750; line-height: 1.4; overflow-wrap: anywhere; }
+.watch-evidence p { margin: 4px 0 0; font-size: .9375rem; line-height: 1.5; color: #465971; }
 .watch-team-content { display: flex; flex-direction: column; min-width: 0; }
 .watch-team-list { display: flex; flex-wrap: wrap; gap: 6px; }
 .watch-team { display: grid; grid-template-rows: var(--watch-logo-size) auto; justify-items: center; align-content: center; gap: 5px; flex: 0 0 var(--watch-team-width); min-height: var(--watch-tile-height); width: var(--watch-team-width); padding: 4px 5px; border: 1px solid #dce4ed; border-radius: 5px; background: #fff; color: var(--navy); line-height: 1.2; }
 .watch-team .team-logo { width: var(--watch-logo-size); height: var(--watch-logo-size); }
-.watch-team strong { max-width: 100%; font-size: .8125rem; font-weight: 800; word-break: keep-all; overflow-wrap: anywhere; }
+.watch-team strong { max-width: 100%; font-size: .875rem; font-weight: 800; line-height: 1.3; word-break: keep-all; overflow-wrap: anywhere; }
 @media (min-width: 601px) {
   .watch-team-list { display: grid; grid-template-columns: repeat(5, minmax(0, 124px)); }
   .watch-team { width: 100%; }
@@ -523,7 +524,7 @@ html:has(.profile-dialog[open]) { background: #090b0a; }
 .watch-team-stories { margin: 7px 0 0; padding: 8px 10px; border: 1px solid color-mix(in srgb, var(--team-color, var(--navy)) 33%, #fff); border-radius: 4px; background: color-mix(in srgb, var(--team-color, var(--navy)) 14%, #fff); color: var(--navy); list-style: none; }
 .watch-team-stories[data-team="lg"] { border-color: #d5d7da; background: #fafafa; }
 .watch-team-stories .watch-evidence + .watch-evidence { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
-.watch-roster-link { display: inline-block; padding: 10px 0; color: #354d6c; font-size: .8125rem; font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
+.watch-roster-link { display: inline-block; padding: 10px 0; color: #354d6c; font-size: .9375rem; font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
 .status-chip, .evidence-kind { display: inline-block; padding: 2px 5px; border: 1px solid transparent; border-radius: 4px; font-size: .75rem; font-weight: 750; line-height: 1.25; white-space: nowrap; }
 .status-chip { color: #4b5c72; }
 .status-chip[data-status="retained"] { border-color: currentColor; background: #dbf3e4; color: #175c3c; }
@@ -545,10 +546,10 @@ html:has(.profile-dialog[open]) { background: #090b0a; }
 .confirmed-player .player-photo { width: 50px; flex: none; }
 .confirmed-player strong, .confirmed-player small { display: block; }
 .confirmed-player strong { font-size: 1rem; }
-.confirmed-player small { margin-top: 1px; color: #5b6b7d; font-size: .8125rem; }
+.confirmed-player small { margin-top: 1px; color: #5b6b7d; font-size: .875rem; }
 .confirmed-player[data-status="moved"]:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--team-color) 15%, #fff); }
 .confirmed-player[data-status="retained"]:is(:hover, :focus-visible) { background: #eff9f2; }
-.confirmed-player .status-chip { border: 0; background: transparent; }
+.confirmed-player .status-chip { border: 0; background: transparent; font-size: .8125rem; }
 .no-confirmed { font-size: .75rem; color: #576980; }
 @media (min-width: 1200px) {
   .confirmed-panel { position: sticky; top: 12px; max-height: calc(100dvh - 24px); overflow-y: auto; scrollbar-width: thin; }
@@ -576,7 +577,7 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
 .foreign-board .team-column { --team-gradient-direction: to bottom; }
 .approval-team {
   --portrait-size: clamp(87.4px, 13.8dvh, 108.1px);
-  --approval-name-size: clamp(.75rem, 1.05vw, .9375rem);
+  --approval-name-size: clamp(.8125rem, 1.12vw, 1.0625rem);
   min-width: 0; min-height: 108px;
   display: grid;
   grid-template-columns: minmax(62px, 17%) minmax(0, 1fr);
@@ -612,7 +613,7 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
 }
 .approval-team h2 { margin: 0; text-align: center; }
 .approval-team .team-logo { width: min(92px, 100%); filter: drop-shadow(0 0 1px #fff); }
-.approval-team[data-count="6"] { --portrait-size: clamp(54px, 9dvh, 84px); --approval-name-size: .75rem; }
+.approval-team[data-count="6"] { --portrait-size: clamp(54px, 9dvh, 84px); --approval-name-size: .8125rem; }
 .approval-players { display: grid; grid-template-columns: repeat(var(--approval-count), minmax(0, 1fr)); align-items: center; justify-items: center; gap: 5px; min-width: 0; }
 .approval-team[data-count="2"] .approval-players { grid-template-columns: repeat(2, minmax(0, calc(var(--portrait-size) + 16px))); justify-content: center; gap: clamp(40px, 5.1vw + 10px, 90px); }
 .approval-card.player-card { position: relative; width: min(100%, calc(var(--portrait-size) + 16px)); height: auto; padding: 5px 2px 11px; border-color: var(--approval-card-border, #ffffff1a); border-radius: 6px; background: var(--approval-card-fill, color-mix(in srgb, color-mix(in srgb, var(--team-color) 66%, #fff) 16%, transparent)); color: var(--approval-ink, #fff); }
@@ -718,7 +719,7 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
   .approval-card .player-card-meta .fa-grade { flex: 0 0 15px; width: 15px; height: 15px; font-size: .625rem; }
   .approval-card .player-card-meta .approval-status { padding: 1px 2px; font-size: .625rem; }
   .watch-profile.approval-card.player-card { padding: 3px 3px 6px; }
-  .watch-profile.approval-card .player-name { font-size: .75rem; }
+  .watch-profile.approval-card .player-name { font-size: .8125rem; }
   .approval-team .approval-card { container-type: inline-size; padding: 3px 2px 6px; }
   .approval-team .approval-card .fa-photo { width: min(var(--portrait-size), 84cqw); }
   .approval-team .approval-card .player-name { font-size: clamp(.625rem, 16cqw, .8125rem); }
@@ -793,7 +794,6 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
     max-width: 1920px;
     padding-inline: clamp(32px, 3.4vw, 64px);
   }
-  .fa-screen .movement-panel h2 { font-size: clamp(1.25rem, 1.45vw, 1.625rem); }
   .fa-screen .confirmed-list { min-height: calc(5 * (var(--overview-tile-height) + 20px) + 36px); }
   .fa-screen .confirmed-team { grid-template-columns: clamp(96px, 8vw, 118px) minmax(0, 1fr); }
   .fa-screen .confirmed-team-label { font-size: clamp(1.0625rem, 1.15vw, 1.375rem); }
@@ -804,7 +804,6 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
 }
 @media (min-width: 1050px) and (max-height: 860px) {
   .fa-screen { --overview-tile-height: clamp(78px, calc((100dvh - 330px) / 5), 96px); }
-  .fa-screen .movement-panel h2 { font-size: 1.25rem; }
   .fa-screen .watch-card { padding-block: 7px; }
   .fa-screen .watch-list { gap: 7px; }
   .fa-screen .watch-roster-link { padding-block: 6px; }
