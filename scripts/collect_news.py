@@ -3,6 +3,7 @@
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 import json
+import os
 from pathlib import Path
 from time import sleep
 import urllib.error
@@ -71,16 +72,18 @@ def collect_query(query, cutoff, name):
 def main():
     now = datetime.now(KOREA)
     cutoff = now.replace(hour=15, minute=0, second=0, microsecond=0) - timedelta(days=1)
-    queries = [
-        ("fa", f'{player["name"]} 프로야구 FA', player["name"])
-        for player in board_players()
-        if player["contract_status"] == "pending"
-    ]
-    queries.extend([
-        ("foreign", "KBO 외국인선수 계약", None),
-        ("foreign", "KBO 아시아쿼터 계약", None),
-        ("trade", "KBO 트레이드", None),
-    ])
+    queries = [("trade", "KBO 트레이드", None)]
+    if os.getenv("CHECK_FA", "true") == "true":
+        queries.extend(
+            ("fa", f'{player["name"]} 프로야구 FA', player["name"])
+            for player in board_players()
+            if player["contract_status"] == "pending"
+        )
+    if os.getenv("CHECK_FOREIGN", "true") == "true":
+        queries.extend([
+            ("foreign", "KBO 외국인선수 계약", None),
+            ("foreign", "KBO 아시아쿼터 계약", None),
+        ])
     candidates = {}
     failures = []
     for category, query, name in queries:

@@ -2,12 +2,18 @@ name: Collect KBO news candidates
 
 on:
   schedule:
-    # Korean time 00:17, 02:17, …, 22:17.
-    - cron: '17 1-23/2 * * *'
+    - cron: '17 3,15 * * *' # KST 00:17, 12:17 · FA + foreign
+    - cron: '17 7,11,19,23 * * *' # KST 04:17, 08:17, 16:17, 20:17 · FA
+    - cron: '17 9,21 * * *' # KST 06:17, 18:17 · foreign
+    - cron: '17 1,5,13,17 * * *' # KST 02:17, 10:17, 14:17, 22:17 · trade only
   workflow_dispatch:
 
 permissions:
   contents: read
+
+env:
+  CHECK_FA: ${{ github.event_name != 'schedule' || github.event.schedule == '17 3,15 * * *' || github.event.schedule == '17 7,11,19,23 * * *' }}
+  CHECK_FOREIGN: ${{ github.event_name != 'schedule' || github.event.schedule == '17 3,15 * * *' || github.event.schedule == '17 9,21 * * *' }}
 
 concurrency:
   group: news-intake
@@ -30,7 +36,8 @@ jobs:
           path: news-review.json
           retention-days: 7
           if-no-files-found: error
-  verify-and-update-fa:
+  verify-and-update-contracts:
+    if: github.event.schedule != '17 1,5,13,17 * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
@@ -42,8 +49,10 @@ jobs:
         with:
           ref: main
       - name: Verify current KBO FA announcements
+        if: env.CHECK_FA == 'true'
         run: python3 scripts/update_fa.py
       - name: Verify foreign-player contract announcements
+        if: env.CHECK_FOREIGN == 'true'
         run: python3 scripts/update_foreign.py
       - name: Save verified contract data
         id: save
@@ -61,12 +70,12 @@ jobs:
           fi
           echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   publish-updated-site:
-    needs: verify-and-update-fa
-    if: needs.verify-and-update-fa.outputs.revision != ''
+    needs: verify-and-update-contracts
+    if: needs.verify-and-update-contracts.outputs.revision != ''
     permissions:
       contents: read
       pages: write
       id-token: write
     uses: ./.github/workflows/pages.yml
     with:
-      revision: ${{ needs.verify-and-update-fa.outputs.revision }}
+      revision: ${{ needs.verify-and-update-contracts.outputs.revision }}
