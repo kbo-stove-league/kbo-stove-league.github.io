@@ -44,6 +44,7 @@ jobs:
       contents: write
     outputs:
       revision: ${{ steps.save.outputs.revision }}
+      previous: ${{ steps.save.outputs.previous }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -59,6 +60,7 @@ jobs:
         run: |
           set -e
           if ! git diff --quiet -- board-data.js; then
+            echo "previous=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git add -- board-data.js
@@ -79,3 +81,31 @@ jobs:
     uses: ./.github/workflows/pages.yml
     with:
       revision: ${{ needs.verify-and-update-contracts.outputs.revision }}
+  prepare-instagram-drafts:
+    needs: verify-and-update-contracts
+    if: needs.verify-and-update-contracts.outputs.previous != '' && needs.verify-and-update-contracts.outputs.revision != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.verify-and-update-contracts.outputs.revision }}
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Generate review images and captions
+        env:
+          PREVIOUS_REVISION: ${{ needs.verify-and-update-contracts.outputs.previous }}
+        run: |
+          git show "$PREVIOUS_REVISION:board-data.js" > "$RUNNER_TEMP/board-before.js"
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk python3-pil
+          /usr/bin/python3 scripts/make_instagram_drafts.py \
+            --before "$RUNNER_TEMP/board-before.js" \
+            --font /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc \
+            --output "$RUNNER_TEMP/instagram-drafts"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: instagram-drafts-review
+          path: ${{ runner.temp }}/instagram-drafts
+          retention-days: 14
+          if-no-files-found: ignore
