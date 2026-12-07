@@ -1,4 +1,4 @@
-"""Turn newly verified domestic FA contracts into Instagram review drafts."""
+"""Turn newly verified domestic FA and non-FA extensions into review drafts."""
 
 import argparse
 import json
@@ -12,6 +12,8 @@ from collect_news import DATA_PREFIX, ROOT
 
 LINK = "https://kbo-stove-league.github.io/?utm_source=instagram&utm_medium=social&utm_campaign=stove_league#fa"
 KINDS = {"retained": "잔류", "moved": "이적"}
+PROFILE_CTA = ("⚾ 프로필 링크에서 관심 있는 FA 선수의 시즌별 스탯과 시장 평가, "
+               "운영자 전망을 확인하고 팬 댓글에 내 의견을 남겨보세요.")
 
 
 def read_board(path):
@@ -30,8 +32,7 @@ def won(value):
     return f"{value:,}원"
 
 
-def make_draft(folder, player, teams, source, publisher, day, terms, font_path):
-    folder.mkdir(parents=True, exist_ok=True)
+def make_draft(folder, player, teams, source, publisher, day, terms, font_path, evaluation):
     origin = teams[player["team_key"]]
     status = KINDS[player["contract_status"]]
     destination = teams[player.get("destination_team_key") or player["team_key"]]
@@ -47,14 +48,45 @@ def make_draft(folder, player, teams, source, publisher, day, terms, font_path):
         if key in terms
     ]
     byline = " · ".join(filter(None, (publisher, day)))
-    lines = [f"⚾ {headline}", "", f"2027 FA | {route}"]
+    lines = [f"⚾ {headline}"]
+    if evaluation:
+        lines.extend(("", evaluation.rstrip(".") + "."))
+    lines.append("")
     if key_terms:
-        lines.append(key_terms)
+        lines.append(f"💰 계약 규모는 {key_terms.replace(' · ', ' ')}입니다.")
     if breakdown:
         lines.append(" · ".join(breakdown))
-    lines += ["", "구단별 계약 현황과 선수 기록 비교는 프로필 링크에서 ↓", "", f"출처: {byline}", source,
-              "", "#KBO #스토브리그 #FA"]
+    lines += ["", PROFILE_CTA, "", f"📄 계약 발표 | {byline}", source,
+              "", f"#{player['name']} #{destination.replace(' ', '')} #KBO #프로야구 #스토브리그 #FA"]
+    write_draft(folder, player["name"], f"{destination} {status}", "2027 FA  /  계약 확정",
+                key_terms or route, route if key_terms else "", byline, "#fa", lines, font_path)
+
+
+def make_extension_draft(folder, event, team, font_path):
+    source = event["source_url"]
+    if urlsplit(source).scheme != "https":
+        raise ValueError(f"Missing verified HTTPS source for {event['id']}")
+    byline = " · ".join(filter(None, (event.get("source_title"), event.get("announced_on"))))
+    name = event["name"]
+    amount = event.get("amount", "")
+    summary = event.get("summary", "")
+    lines = [f"⚾ {name}, {team}와 비FA 다년계약", "",
+             f"💰 계약 규모는 {amount}입니다." if amount else "💰 비FA 다년계약이 확정됐습니다.",
+             summary, "", "⚾ 프로필 링크의 ‘비FA 계약’ 탭에서 다년계약과 영입을 모아볼 수 있습니다.",
+             "", f"📄 계약 발표 | {byline}", source, "",
+             f"#{name} #{team.replace(' ', '')} #비FA #다년계약 #KBO #프로야구 #스토브리그"]
+    write_draft(folder, name, f"{team} 잔류", "비FA 다년계약", amount, "", byline, "#non-fa", lines, font_path)
+
+
+def write_draft(folder, name, outcome, label, amount, note, byline, tab, lines, font_path):
+    folder.mkdir(parents=True, exist_ok=True)
     (folder / "caption.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (folder / "review.txt").write_text(
+        "검토용 초안입니다. 사진 출처와 원본 윤곽을 검수한 4:5 카드로 교체하세요.\n"
+        "사이트의 시장 평가, 확인된 경기 기록과 실제 운영자 전망으로 문안을 검수하고, "
+        "최종 카드와 캡션을 함께 보여 준 뒤 사용자 승인 시에만 게시하세요.\n",
+        encoding="utf-8",
+    )
 
     image = Image.new("RGB", (1080, 1350), "#202222")
     draw = ImageDraw.Draw(image)
@@ -71,16 +103,16 @@ def make_draft(folder, player, teams, source, publisher, day, terms, font_path):
     draw.rectangle((82, 104, 134, 116), fill="#F14046")
     line("KBO STOVE LEAGUE", 146, 44, bold=True)
     draw.line((82, 248, 998, 248), fill="#747777", width=2)
-    line("2027 FA  /  계약 확정", 312, 42, muted)
-    line(player["name"], 405, 149, bold=True)
-    line(f"{destination} {status}", 606, 85, "#FF6366", bold=True)
-    line(key_terms or route, 790, 67, bold=True)
-    line(route if key_terms else "", 900, 37, muted)
+    line(label, 312, 42, muted)
+    line(name, 405, 149, bold=True)
+    line(outcome, 606, 85, "#FF6366", bold=True)
+    line(amount, 790, 67, bold=True)
+    line(note, 900, 37, muted)
     draw.line((82, 1061, 998, 1061), fill="#747777", width=2)
     line(f"출처  {byline}", 1090, 29, muted)
     line("구단별 계약과 선수 비교는 프로필 링크에서", 1182, 36)
     image.save(folder / "card.jpg", quality=94, subsampling=0)
-    (folder / "bio-link.txt").write_text(LINK + "\n", encoding="utf-8")
+    (folder / "bio-link.txt").write_text(LINK.replace("#fa", tab) + "\n", encoding="utf-8")
 
 
 def main():
@@ -94,7 +126,10 @@ def main():
     args = parser.parse_args()
     board = read_board(args.board)
     if args.before:
-        before = {player["id"]: player["contract_status"] for player in read_board(args.before)["players"]}
+        previous_board = read_board(args.before)
+        before = {player["id"]: player["contract_status"] for player in previous_board["players"]}
+        previous_extensions = {event["id"] for event in previous_board.get("events", [])
+                               if event.get("status") == "confirmed"}
         samples = {}
     else:
         before = {}
@@ -111,15 +146,24 @@ def main():
         source = sample.get("url", player.get("contract_source_url"))
         if not source or urlsplit(source).scheme != "https":
             raise ValueError(f"Missing verified HTTPS source for {player_id}")
+        detail = board.get("fa_details", {}).get(player_id, {})
         evidence = next(
-            (item for item in board["fa_details"][player_id].get("articles", []) if item["url"] == source),
+            (item for item in detail.get("articles", []) if item["url"] == source),
             {},
         )
         publisher = sample.get("publisher") or evidence.get("publisher") or urlsplit(source).netloc
         day = sample.get("date") or evidence.get("date") or ""
         terms = sample.get("terms") or player.get("current_contract") or {}
-        make_draft(args.output / player_id, player, teams, source, publisher, day, terms, args.font)
+        make_draft(args.output / player_id, player, teams, source, publisher, day, terms, args.font,
+                   detail.get("headline"))
         count += 1
+    if args.before:
+        for event in board.get("events", []):
+            if (event.get("category"), event.get("type"), event.get("status")) != ("non_fa", "extension", "confirmed"):
+                continue
+            if event["id"] not in previous_extensions:
+                make_extension_draft(args.output / event["id"], event, teams[event["team_key"]], args.font)
+                count += 1
     print(f"Generated {count} Instagram drafts.")
 
 

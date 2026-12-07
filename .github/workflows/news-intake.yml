@@ -7,6 +7,9 @@ on:
     - cron: '17 9,21 * * *' # KST 06:17, 18:17 · foreign
     - cron: '17 1,5,13,17 * * *' # KST 02:17, 10:17, 14:17, 22:17 · trade only
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [board-data.js]
 
 permissions:
   contents: read
@@ -16,11 +19,12 @@ env:
   CHECK_FOREIGN: ${{ github.event_name != 'schedule' || github.event.schedule == '17 3,15 * * *' || github.event.schedule == '17 9,21 * * *' }}
 
 concurrency:
-  group: news-intake
+  group: news-intake-${{ github.event_name == 'push' && github.sha || 'sources' }}
   cancel-in-progress: false
 
 jobs:
   collect:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -37,7 +41,7 @@ jobs:
           retention-days: 7
           if-no-files-found: error
   verify-and-update-contracts:
-    if: github.event.schedule != '17 1,5,13,17 * * *'
+    if: github.event_name != 'push' && github.event.schedule != '17 1,5,13,17 * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
@@ -83,18 +87,22 @@ jobs:
       revision: ${{ needs.verify-and-update-contracts.outputs.revision }}
   prepare-instagram-drafts:
     needs: verify-and-update-contracts
-    if: needs.verify-and-update-contracts.outputs.previous != '' && needs.verify-and-update-contracts.outputs.revision != ''
+    if: >-
+      !cancelled() &&
+      (github.event_name == 'push' ||
+       (needs.verify-and-update-contracts.outputs.previous != '' &&
+        needs.verify-and-update-contracts.outputs.revision != ''))
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ needs.verify-and-update-contracts.outputs.revision }}
-          fetch-depth: 2
+          ref: ${{ needs.verify-and-update-contracts.outputs.revision || github.sha }}
+          fetch-depth: 0
           persist-credentials: false
       - name: Generate review images and captions
         env:
-          PREVIOUS_REVISION: ${{ needs.verify-and-update-contracts.outputs.previous }}
+          PREVIOUS_REVISION: ${{ needs.verify-and-update-contracts.outputs.previous || github.event.before }}
         run: |
           git show "$PREVIOUS_REVISION:board-data.js" > "$RUNNER_TEMP/board-before.js"
           sudo apt-get update
