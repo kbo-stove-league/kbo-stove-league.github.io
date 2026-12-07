@@ -43,7 +43,9 @@ jobs:
           ref: main
       - name: Verify current KBO FA announcements
         run: python3 scripts/update_fa.py
-      - name: Save verified FA data
+      - name: Verify foreign-player contract announcements
+        run: python3 scripts/update_foreign.py
+      - name: Save verified contract data
         id: save
         run: |
           set -e
@@ -51,7 +53,7 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git add -- board-data.js
-            git commit -m 'Update verified KBO FA contracts'
+            git commit -m 'Update verified KBO contracts'
             git push origin HEAD:main
           elif curl --fail --silent --show-error --max-time 15 \
             "https://kbo-stove-league.github.io/board-data.js?revision=$(git rev-parse HEAD)" | cmp -s board-data.js -; then
