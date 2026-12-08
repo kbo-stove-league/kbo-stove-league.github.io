@@ -154,14 +154,26 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-08T05:54:35.088650Z"
   },
   "fa_watch": {
-    "checked_on": "2026-12-07",
-    "as_of": "2026-12-07T21:50:46+09:00",
+    "checked_on": "2026-12-08",
+    "as_of": "2026-12-08T15:03:38+09:00",
     "updated_at": "2026-12-07T21:50:46+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kia",
+            "published_on": "2026-12-08",
+            "published_at": "2026-12-08T01:10:00+09:00",
+            "team_context": "대면 협상 전",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "title": "KIA, 김호령과 아직 대면 협상 전",
+            "summary": "KIA 관계자는 유선으로 몇 차례 연락했으나 대면 협상은 아직 없고, 기존 제안 기준을 바탕으로 다시 논의가 필요하다고 밝혔다.",
+            "url": "https://www.xportsnews.com/article/2226907"
+          },
           {
             "tier": "reported",
             "title": "김호령, KIA 잔류 쪽으로 무게",
@@ -221,7 +233,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kia": "잔류 전망"
+          "kia": "대면 협상 전"
         },
         "contact_team_keys": [
           "kia"
@@ -230,6 +242,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0013",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kia",
+            "published_on": "2026-12-08",
+            "published_at": "2026-12-08T13:39:00+09:00",
+            "team_context": "영입 관심",
+            "source_name": "OSEN · 조선비즈 게재",
+            "reporter": "조형래",
+            "title": "KIA, 외부 보강 후보로 홍창기 주시",
+            "summary": "OSEN은 KIA가 상위 타선의 출루를 보강할 카드로 홍창기에게 관심을 두고 있다고 보도했다. 구체적인 제안이나 합의는 기사에서 확인되지 않았다.",
+            "url": "https://biz.chosun.com/sports/baseball/2026/12/08/MFSDQNDGMM3TEMDGMZQTQYTBMQ/"
+          },
           {
             "tier": "reported",
             "title": "NC도 홍창기에 관심, 적극적으로 나선 단계는 아냐",
@@ -377,7 +401,7 @@ window.STOVE_DATA = {
         "team_labels": {
           "lg": "원소속팀 관심",
           "doosan": "관심 인정",
-          "kia": "관심 인정",
+          "kia": "영입 관심",
           "nc": "관심 보도"
         },
         "contact_team_keys": [
@@ -7181,8 +7205,8 @@ window.STOVE_DATA = {
   },
   "foreign": {
     "season": 2027,
-    "checked_on": "2026-12-07",
-    "updated_at": "2026-12-07T08:21:25.163052Z",
+    "checked_on": "2026-12-08",
+    "updated_at": "2026-12-08T06:03:38.380214Z",
     "details": {
       "f-lg-01": {
         "native_name": "Tristan Robert Beck",
@@ -10712,6 +10736,72 @@ window.STOVE_DATA = {
           "risk": "2026년 83⅓이닝에서 볼넷 38개를 내줘 제구 안정이 과제",
           "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464"
         }
+      },
+      "f-kia-01": {
+        "native_name": "白川 恵翔 · Keisho Shirakawa",
+        "headline": "2026년 KIA 선발진에 합류해 준플레이오프 3차전 승리를 맡은 우완",
+        "size": "180cm · 88kg",
+        "schools": [
+          "일본 이케다(고)"
+        ],
+        "career": [
+          "도쿠시마 인디고삭스"
+        ],
+        "kbo_teams": [
+          "SSG·두산 (2024)",
+          "KIA (2026)",
+          "2027 계약 · KIA"
+        ],
+        "awards": [
+          "2026 준플레이오프 3차전 데일리 MVP"
+        ],
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "KIA",
+            "stats": {
+              "G": "18",
+              "IP": "83 1/3",
+              "ERA": "4.75",
+              "W": "4",
+              "L": "5",
+              "SO": "69",
+              "BB": "45",
+              "WHIP": "1.38",
+              "SV": "0",
+              "HLD": "0"
+            }
+          },
+          {
+            "season": "2024",
+            "league": "KBO",
+            "team": "SSG·두산",
+            "stats": {
+              "G": "12",
+              "IP": "57 1/3",
+              "ERA": "5.65",
+              "W": "4",
+              "L": "5",
+              "SO": "46",
+              "BB": "33",
+              "WHIP": "1.60",
+              "SV": "0",
+              "HLD": "0"
+            }
+          }
+        ],
+        "videos": [
+          {
+            "id": "qWQDqQmsvB4",
+            "title": "2026 준플레이오프 3차전 시라카와 투구"
+          }
+        ],
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54843",
+        "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=54843",
+        "sources": [
+          "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560029"
+        ]
       }
     },
     "players": [
@@ -11422,6 +11512,34 @@ window.STOVE_DATA = {
           "image": "assets/players/oloughlin-announcement.jpg",
           "credit": "OSEN 사진 · KBO 게재"
         }
+      },
+      {
+        "id": "f-kia-01",
+        "team_key": "kia",
+        "name": "시라카와",
+        "full_name": "시라카와 케이쇼",
+        "slot_group": "asia",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "source_url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560029",
+          "total": 200000,
+          "signing_bonus": 30000,
+          "salary": 120000,
+          "options": 50000
+        },
+        "announcement_date": "2026-12-08",
+        "source_url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560029",
+        "source_title": "KIA, 아시아쿼터 시라카와와 20만 달러 재계약",
+        "source_type": "reported_club_announcement",
+        "photo": "assets/players/foreign-f-kia-01.jpg",
+        "photo_source_url": "https://6ptotvmi5753.edge.naverncp.com/KBO_IMAGE/person/middle/2026/54843.jpg",
+        "photo_kind": "official",
+        "position": "투수",
+        "new_signing": false,
+        "country": "일본",
+        "flag": "assets/flags/jp.png"
       }
     ]
   },
