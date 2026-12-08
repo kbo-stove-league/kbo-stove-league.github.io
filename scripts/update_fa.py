@@ -1,6 +1,7 @@
 """Publish FA status from recent club notices and verified announcement reports."""
 
 from datetime import datetime, timedelta, timezone
+from decimal import Decimal
 from html import unescape
 import json
 import re
@@ -34,6 +35,7 @@ ANNOUNCER = re.compile(
 )
 SIGNED = re.compile(r"(?:FA|자유계약선수(?:\(FA\))?)\s*계약(?:을)?\s*(?:체결했|맺었|마쳤|완료했)다", re.I)
 NON_CONFIRMATION = re.compile(r"비\s*FA|예정|보류|부인|철회|알려졌|계약설", re.I)
+AMOUNT = r"(\d{1,3}(?:\.\d+)?)\s*억\s*(?:(\d{1,4})\s*(?:만\s*원|천\s*만\s*원)|원)"
 
 
 def fetch(url):
@@ -54,18 +56,38 @@ def contract_terms(text):
     term = re.search(r"계약\s*기간\s*(\d{1,2}\s*년(?:\s*\+\s*\d{1,2}\s*년?)?)", text)
     if not term:
         term = re.search(r"(?<!\d)(\d{1,2}\s*년(?:\s*\+\s*\d{1,2}\s*년?)?)", text)
+    def amount(pattern):
+        match = re.search(pattern, text)
+        if not match:
+            return None
+        units = 10_000_000 if re.search(r"천\s*만", match[0]) else 10_000
+        return int(Decimal(match[1]) * 100_000_000) + int(match[2] or 0) * units
+
     amount_patterns = {
-        "total_won": r"총액\s*(\d{1,3})\s*억\s*원",
-        "signing_bonus_won": r"계약금(?:은|이)?\s*(\d{1,3})\s*억\s*원",
-        "salary_total_won": r"연봉(?:\s*(?:총액|합계))?\s*(\d{1,3})\s*억\s*원",
-        "options_won": r"(?:옵션|인센티브)(?:은|는)?\s*(\d{1,3})\s*억\s*원|총\s*(\d{1,3})\s*억\s*원\s*규모의\s*인센티브",
+        "total_won": r"총액\s*" + AMOUNT,
+        "signing_bonus_won": r"계약금(?:은|이)?\s*" + AMOUNT,
+        "salary_total_won": r"연봉\s*(?:총액|합계)\s*" + AMOUNT,
+        "options_won": r"(?:옵션|인센티브)(?:\s*(?:합계|총액))?(?:은|는)?\s*" + AMOUNT,
     }
     if term:
         terms["term"] = re.sub(r"\s+", "", term[1])
     for key, pattern in amount_patterns.items():
-        match = re.search(pattern, text)
-        if match:
-            terms[key] = int(next(value for value in match.groups() if value)) * 100_000_000
+        value = amount(pattern)
+        if value is not None:
+            terms[key] = value
+    if "options_won" not in terms:
+        value = amount(r"총\s*" + AMOUNT + r"\s*규모의\s*인센티브")
+        if value is not None:
+            terms["options_won"] = value
+    years = re.fullmatch(r"(\d+)년", terms.get("term", ""))
+    if years and "salary_total_won" not in terms:
+        annual = amount(r"연봉(?:은|이)?\s*(?:매년\s*)?" + AMOUNT)
+        if annual is not None:
+            remainder = terms.get("total_won", 0) - terms.get("signing_bonus_won", 0) - terms.get("options_won", 0)
+            if re.search(r"연봉(?:은|이)?\s*매년", text) or annual * int(years[1]) == remainder:
+                terms["salary_total_won"] = annual * int(years[1])
+            elif annual == remainder:
+                terms["salary_total_won"] = annual
     salary = re.search(r"연봉은\s*([^.]*)", text)
     if salary and "salary_total_won" not in terms:
         rates = re.findall(r"(20\d{2})(?:\s*[~∼]\s*(20\d{2}))?년\s*(?:각\s*)?(\d{1,3})\s*억\s*원", salary[1])
@@ -90,7 +112,7 @@ def samsung_notices(pending_names, now):
         names = [name for name in pending_names if name in title]
         if not cutoff <= date <= now.date().isoformat() or not idx.isdigit() or len(names) != 1:
             continue
-        if not re.search(r"\bFA\b.*계약\s*(?:완료|체결)", title) or NON_CONFIRMATION.search(title):
+        if not re.search(r"\bFA\b.*계약", title) or NON_CONFIRMATION.search(title):
             continue
         url = f"{SAMSUNG_NEWS}?act=view&idx={idx}"
         page = fetch(url)
@@ -100,9 +122,11 @@ def samsung_notices(pending_names, now):
         paragraphs = [plain(block) for block in re.findall(r"<p\b[^>]*>(.*?)</p>", body[1], re.S)]
         paragraphs = [text for text in paragraphs if text][:2]
         lead = paragraphs[0] if paragraphs else ""
-        signed = SIGNED.search(lead)
-        if signed and names[0] in lead[:signed.start()] and not NON_CONFIRMATION.search(lead):
-            yield names[0], (("samsung", date, contract_terms(" ".join(paragraphs))), url)
+        announcement = re.split(r"(?<=다)\.\s*", lead, maxsplit=3)
+        signed = SIGNED.search(announcement[0])
+        if signed and names[0] in announcement[0][:signed.start()] and not NON_CONFIRMATION.search(announcement[0]):
+            terms = " ".join(announcement[:3] + paragraphs[1:2])
+            yield names[0], (("samsung", date, contract_terms(terms)), url)
 
 
 def club_announcement(markup, name, roster_names, now):

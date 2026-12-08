@@ -35,6 +35,12 @@ window.STOVE_DATA = {
       "image": "assets/fa-announcements/p-0001.webp",
       "credit": "삼성 라이온즈 공식 발표 사진"
     },
+    "p-0002": {
+      "headline": "전병우 삼성 잔류 · 4년 최대 14억 원",
+      "url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017386",
+      "image": "assets/fa-announcements/p-0002.webp",
+      "credit": "삼성 라이온즈 공식 발표 사진"
+    },
     "p-0003": {
       "headline": "구자욱 SSG 이적 · 8년 최대 308억 원",
       "url": "https://www.ssglanders.com/media/news/detail?idx=19964",
@@ -143,9 +149,9 @@ window.STOVE_DATA = {
     }
   ],
   "fa_status": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "grade_source_url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
-    "updated_at": "2026-12-07T08:21:25.163052Z"
+    "updated_at": "2026-12-08T05:54:35.088650Z"
   },
   "fa_watch": {
     "checked_on": "2026-12-07",
@@ -647,41 +653,6 @@ window.STOVE_DATA = {
         ]
       },
       {
-        "player_id": "p-0002",
-        "sources": [
-          {
-            "tier": "reported",
-            "title": "삼성 단장, 전병우와 협상 이어왔다고 밝혀",
-            "source_name": "뉴시스",
-            "reporter": "김희준",
-            "published_on": "2026-12-07",
-            "summary": "이종열 단장은 전병우와 계속 협상해 왔으며 남은 내부 FA 계약에 집중하겠다고 말했다.",
-            "url": "https://www.newsis.com/view/NISX20261207_0003898150",
-            "team_key": "samsung",
-            "team_context": "잔류 협상",
-            "verified_public_at": "2026-12-07T21:50:46+09:00"
-          },
-          {
-            "tier": "reported",
-            "source_name": "스포티비뉴스",
-            "published_on": "2026-11-26",
-            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1021857",
-            "title": "삼성 단장, 전병우와 연락하고 직접 만났다고 밝혀",
-            "summary": "이종열 단장이 전병우를 필요한 선수로 꼽고 계속 만나고 있다고 전했다.",
-            "reporter": "최원영",
-            "published_at": "2026-11-26T00:11:00+09:00",
-            "team_context": "잔류 협상",
-            "team_key": "samsung"
-          }
-        ],
-        "team_labels": {
-          "samsung": "잔류 협상"
-        },
-        "contact_team_keys": [
-          "samsung"
-        ]
-      },
-      {
         "player_id": "p-0004",
         "sources": [
           {
@@ -843,10 +814,17 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0002.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=65586",
       "grade": "C",
-      "contract_status": "pending",
+      "contract_status": "retained",
       "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017386",
+      "current_contract": {
+        "term": "4년",
+        "total_won": 1400000000,
+        "signing_bonus_won": 600000000,
+        "options_won": 200000000,
+        "salary_total_won": 600000000,
+        "max_total": true
+      },
       "position": "3루수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
       "position_detail": "2026 KBO 정규시즌 삼성 3루수 102경기, 선발 90경기, 수비 772 1/3이닝"
@@ -1508,6 +1486,13 @@ window.STOVE_DATA = {
         "c-69737"
       ],
       "articles": [
+        {
+          "title": "전병우, 삼성 잔류 발표",
+          "publisher": "삼성 라이온즈",
+          "date": "2026-12-08",
+          "url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017386",
+          "tier": "official"
+        },
         {
           "title": "삼성 단장, 전병우와 협상 이어왔다고 밝혀",
           "publisher": "뉴시스",
