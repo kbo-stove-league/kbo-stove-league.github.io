@@ -155,7 +155,7 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-08",
-    "as_of": "2026-12-08T15:03:38+09:00",
+    "as_of": "2026-12-08T16:40:00+09:00",
     "updated_at": "2026-12-07T21:50:46+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
@@ -242,6 +242,30 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0013",
         "sources": [
+          {
+            "tier": "reported",
+            "title": "KIA 관계자, 홍창기 영입에 관심 있다고 밝혀",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "published_on": "2026-12-08",
+            "published_at": "2026-12-08T00:10:00+09:00",
+            "summary": "KIA 관계자는 홍창기에게 관심이 있다고 밝혔고, 외부에 알려진 일부 이야기는 과장됐다고 설명했다.",
+            "url": "https://www.xportsnews.com/article/2226885/",
+            "team_key": "kia",
+            "team_context": "구단 관심 확인"
+          },
+          {
+            "tier": "reported",
+            "title": "두산 관계자, 홍창기 측과 대화 이어가는 중",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "published_on": "2026-12-08",
+            "published_at": "2026-12-08T00:10:00+09:00",
+            "summary": "두산 관계자가 홍창기 측과 계속 대화하고 있다고 밝혔다. 제안 조건이나 계약 합의는 보도되지 않았다.",
+            "url": "https://www.xportsnews.com/article/2226885/",
+            "team_key": "doosan",
+            "team_context": "대화 지속"
+          },
           {
             "tier": "reported",
             "team_key": "kia",
@@ -400,8 +424,8 @@ window.STOVE_DATA = {
         ],
         "team_labels": {
           "lg": "원소속팀 관심",
-          "doosan": "관심 인정",
-          "kia": "영입 관심",
+          "doosan": "대화 지속",
+          "kia": "구단 관심 확인",
           "nc": "관심 보도"
         },
         "contact_team_keys": [
