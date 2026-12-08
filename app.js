@@ -225,8 +225,7 @@
     const isRecentReport = source => watchTierPriority[source.tier] >= watchTierPriority.reported
       && (!cutoff || storyTime(source) >= cutoff);
     const freshReports = sources.filter(isRecentReport);
-    if (!freshReports.length) return null;
-    const latestReport = freshReports.map(storyTime).sort().at(-1);
+    const latestReport = sources.map(storyTime).filter(Boolean).sort().at(-1) || "";
     sources.sort((a, b) => Number(isRecentReport(b)) - Number(isRecentReport(a))
       || watchTierPriority[b.tier] - watchTierPriority[a.tier]
       || storyTime(b).localeCompare(storyTime(a)));
@@ -259,7 +258,7 @@
           ${story.summary ? `<p>${esc(story.summary)}</p>` : ""}
         </li>`).join("")}</ul>`).join("")}
       </div></article>`;
-    return {contactCount, teamCount: links.length, latestReport, html};
+    return {contactCount, teamCount: links.length, hasRecentReport: freshReports.length > 0, latestReport, html};
   }
   function showWatchTeam(card, active, selected = false) {
     for (const button of card.querySelectorAll(".watch-team")) {
@@ -347,8 +346,9 @@
     const confirmed = data.players.filter(player => ["retained", "moved"].includes(player.contract_status));
     const pending = data.players.length - confirmed.length;
     const watched = (data.fa_watch?.players || []).map(watchCard).filter(Boolean)
-      .sort((a, b) => b.contactCount - a.contactCount || b.teamCount - a.teamCount || b.latestReport.localeCompare(a.latestReport))
-      .slice(0, 10);
+      .sort((a, b) => Number(b.hasRecentReport) - Number(a.hasRecentReport)
+        || b.contactCount - a.contactCount || b.teamCount - a.teamCount
+        || b.latestReport.localeCompare(a.latestReport));
     const asOf = data.fa_watch?.as_of;
     const snapshot = asOf ? `<time class="fa-snapshot" datetime="${esc(asOf)}">${esc(asOf.slice(5, 10).replace("-", "."))} ${esc(asOf.slice(11, 16))} 기준</time>` : "";
     return `<div class="fa-screen"><h1 class="sr-only">${data.fa_year} FA 이적 현황</h1>

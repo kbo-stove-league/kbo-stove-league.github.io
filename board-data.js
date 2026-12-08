@@ -520,6 +520,18 @@ window.STOVE_DATA = {
         "player_id": "p-0006",
         "sources": [
           {
+            "title": "KT, 내부 FA 6명과 순차 면담",
+            "source_name": "스포츠서울",
+            "reporter": "김동영",
+            "published_on": "2026-12-07",
+            "published_at": "2026-12-07T09:16:00+09:00",
+            "summary": "나도현 KT 단장은 내부 FA 선수들을 순차적으로 만나고 있다고 말했다. 선수별 제안 조건과 합의 여부는 공개되지 않았다.",
+            "url": "https://m.sports.naver.com/kbaseball/article/468/0001285830",
+            "tier": "reported",
+            "team_key": "kt",
+            "team_context": "구단 순차 면담"
+          },
+          {
             "tier": "reported",
             "title": "KT 단장, 김상수와 계약을 놓고 소통 중",
             "source_name": "스포티비뉴스",
@@ -541,7 +553,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "잔류 협상"
+          "kt": "구단 순차 면담"
         },
         "contact_team_keys": [
           "kt"
@@ -680,6 +692,18 @@ window.STOVE_DATA = {
         "player_id": "p-0004",
         "sources": [
           {
+            "title": "KT, 내부 FA 6명과 순차 면담",
+            "source_name": "스포츠서울",
+            "reporter": "김동영",
+            "published_on": "2026-12-07",
+            "published_at": "2026-12-07T09:16:00+09:00",
+            "summary": "나도현 KT 단장은 내부 FA 선수들을 순차적으로 만나고 있다고 말했다. 선수별 제안 조건과 합의 여부는 공개되지 않았다.",
+            "url": "https://m.sports.naver.com/kbaseball/article/468/0001285830",
+            "tier": "reported",
+            "team_key": "kt",
+            "team_context": "구단 순차 면담"
+          },
+          {
             "tier": "reported",
             "source_name": "스포티비뉴스",
             "published_on": "2026-11-26",
@@ -693,7 +717,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 협상"
+          "kt": "구단 순차 면담"
         },
         "contact_team_keys": []
       },
@@ -701,6 +725,18 @@ window.STOVE_DATA = {
         "player_id": "p-0005",
         "sources": [
           {
+            "title": "KT, 내부 FA 6명과 순차 면담",
+            "source_name": "스포츠서울",
+            "reporter": "김동영",
+            "published_on": "2026-12-07",
+            "published_at": "2026-12-07T09:16:00+09:00",
+            "summary": "나도현 KT 단장은 내부 FA 선수들을 순차적으로 만나고 있다고 말했다. 선수별 제안 조건과 합의 여부는 공개되지 않았다.",
+            "url": "https://m.sports.naver.com/kbaseball/article/468/0001285830",
+            "tier": "reported",
+            "team_key": "kt",
+            "team_context": "구단 순차 면담"
+          },
+          {
             "tier": "reported",
             "source_name": "스포티비뉴스",
             "published_on": "2026-11-26",
@@ -714,7 +750,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 협상"
+          "kt": "구단 순차 면담"
         },
         "contact_team_keys": []
       },
@@ -722,6 +758,18 @@ window.STOVE_DATA = {
         "player_id": "p-0007",
         "sources": [
           {
+            "title": "KT, 내부 FA 6명과 순차 면담",
+            "source_name": "스포츠서울",
+            "reporter": "김동영",
+            "published_on": "2026-12-07",
+            "published_at": "2026-12-07T09:16:00+09:00",
+            "summary": "나도현 KT 단장은 내부 FA 선수들을 순차적으로 만나고 있다고 말했다. 선수별 제안 조건과 합의 여부는 공개되지 않았다.",
+            "url": "https://m.sports.naver.com/kbaseball/article/468/0001285830",
+            "tier": "reported",
+            "team_key": "kt",
+            "team_context": "구단 순차 면담"
+          },
+          {
             "tier": "reported",
             "source_name": "스포티비뉴스",
             "published_on": "2026-11-26",
@@ -735,7 +783,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 협상"
+          "kt": "구단 순차 면담"
         },
         "contact_team_keys": []
       },
@@ -743,26 +791,17 @@ window.STOVE_DATA = {
         "player_id": "p-0008",
         "sources": [
           {
+            "title": "KT, 내부 FA 6명과 순차 면담",
+            "source_name": "스포츠서울",
+            "reporter": "김동영",
+            "published_on": "2026-12-07",
+            "published_at": "2026-12-07T09:16:00+09:00",
+            "summary": "나도현 KT 단장은 내부 FA 선수들을 순차적으로 만나고 있다고 말했다. 선수별 제안 조건과 합의 여부는 공개되지 않았다.",
+            "url": "https://m.sports.naver.com/kbaseball/article/468/0001285830",
             "tier": "reported",
-            "source_name": "스포티비뉴스",
-            "published_on": "2026-11-26",
-            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1021894",
-            "title": "KT 단장, 내부 FA 6명과 순차적으로 만나는 중",
-            "summary": "나도현 단장이 내부 FA 선수들을 순차적으로 만나고 있다고 설명했다. 선수별 만남 날짜와 계약 조건은 공개되지 않았다.",
-            "reporter": "최원영",
-            "published_at": "2026-11-26T07:20:00+09:00",
-            "team_context": "내부 FA 협상",
-            "team_key": "kt"
-          }
-        ],
-        "team_labels": {
-          "kt": "내부 FA 협상"
-        },
-        "contact_team_keys": []
-      },
-      {
-        "player_id": "p-0009",
-        "sources": [
+            "team_key": "kt",
+            "team_context": "구단 순차 면담"
+          },
           {
             "tier": "reported",
             "source_name": "스포티비뉴스",
@@ -777,7 +816,40 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 협상"
+          "kt": "구단 순차 면담"
+        },
+        "contact_team_keys": []
+      },
+      {
+        "player_id": "p-0009",
+        "sources": [
+          {
+            "title": "KT, 내부 FA 6명과 순차 면담",
+            "source_name": "스포츠서울",
+            "reporter": "김동영",
+            "published_on": "2026-12-07",
+            "published_at": "2026-12-07T09:16:00+09:00",
+            "summary": "나도현 KT 단장은 내부 FA 선수들을 순차적으로 만나고 있다고 말했다. 선수별 제안 조건과 합의 여부는 공개되지 않았다.",
+            "url": "https://m.sports.naver.com/kbaseball/article/468/0001285830",
+            "tier": "reported",
+            "team_key": "kt",
+            "team_context": "구단 순차 면담"
+          },
+          {
+            "tier": "reported",
+            "source_name": "스포티비뉴스",
+            "published_on": "2026-11-26",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1021894",
+            "title": "KT 단장, 내부 FA 6명과 순차적으로 만나는 중",
+            "summary": "나도현 단장이 내부 FA 선수들을 순차적으로 만나고 있다고 설명했다. 선수별 만남 날짜와 계약 조건은 공개되지 않았다.",
+            "reporter": "최원영",
+            "published_at": "2026-11-26T07:20:00+09:00",
+            "team_context": "내부 FA 협상",
+            "team_key": "kt"
+          }
+        ],
+        "team_labels": {
+          "kt": "구단 순차 면담"
         },
         "contact_team_keys": []
       },
