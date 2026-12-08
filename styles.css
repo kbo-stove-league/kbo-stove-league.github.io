@@ -501,10 +501,17 @@ html:has(.profile-dialog[open]) { background: #080809; }
   font-size: .9375rem; font-weight: 750; line-height: 1.35; text-align: center;
 }
 .fa-snapshot { color: #536275; font-size: .875rem; font-variant-numeric: tabular-nums; }
-.watch-list { display: grid; gap: 9px; }
+.watch-panel { container-type: inline-size; }
+.watch-list { display: grid; gap: 9px; align-items: start; }
 .watch-empty { margin: 0; padding: 20px; border: 1px solid var(--line); color: #5b6b7d; }
 .watch-card { display: grid; grid-template-columns: var(--watch-profile-width) minmax(0, 1fr); gap: 8px; padding: 9px; border-radius: 5px; background: color-mix(in srgb, var(--team-color, var(--navy)) 77%, #000); }
 .watch-card[data-team="lg"] { background: linear-gradient(#0000002e, #0000002e), var(--lg-pinstripes); }
+@container (min-width: 536px) {
+  .watch-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .watch-list > :not(.watch-card-compact) { grid-column: 1 / -1; }
+  .watch-card-compact { --watch-profile-width: 90px; --watch-logo-size: 48px; }
+  .watch-card-compact .watch-team-list { grid-template-columns: repeat(2, minmax(0, var(--watch-team-width))); }
+}
 .watch-profile.approval-card.player-card { --portrait-size: var(--watch-portrait-size); --approval-name-size: 1rem; --approval-card-fill: #fff; --approval-card-border: #dce4ed; --approval-ink: var(--navy); align-self: start; justify-content: center; gap: 0; width: 100%; min-height: var(--watch-tile-height); padding-block: 22px 8px; }
 .watch-profile.approval-card .fa-grade { top: 3px; left: 3px; width: 18px; height: 18px; }
 .watch-profile:hover .player-name, .watch-evidence a:hover { text-decoration: underline; text-underline-offset: 3px; }
