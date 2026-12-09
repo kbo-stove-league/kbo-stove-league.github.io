@@ -155,7 +155,7 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-08",
-    "as_of": "2026-12-08T16:40:00+09:00",
+    "as_of": "2026-12-09T21:03:00+09:00",
     "updated_at": "2026-12-07T21:50:46+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
@@ -437,6 +437,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "LG 차명석 단장, 박동원 협상 장기화 전망",
+            "source_name": "스포츠경향",
+            "reporter": "심진용",
+            "published_on": "2026-12-09",
+            "published_at": "2026-12-09T16:20:00+09:00",
+            "summary": "차명석 LG 단장은 박동원과의 협상이 길어질 수 있다고 말했다. 구체적인 계약 조건이나 합의는 공개되지 않았다.",
+            "url": "https://sports.khan.co.kr/article/202612091620003/amp",
+            "team_key": "lg",
+            "team_context": "협상 장기화 전망"
+          },
+          {
+            "tier": "reported",
             "title": "박동원, LG 안방 보강의 변수로 남아",
             "source_name": "엑스포츠뉴스",
             "reporter": "김지수",
@@ -490,7 +502,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "거취 미정",
+          "lg": "협상 장기화 전망",
           "kt": "관심설 · 미확인"
         },
         "contact_team_keys": [
