@@ -160,9 +160,9 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-10T14:40:41+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-10",
-    "as_of": "2026-12-10T20:44:23+09:00",
-    "updated_at": "2026-12-10T20:44:23+09:00",
+    "checked_on": "2026-12-11",
+    "as_of": "2026-12-11T00:40:39+09:00",
+    "updated_at": "2026-12-11T00:40:39+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
@@ -363,6 +363,18 @@ window.STOVE_DATA = {
           {
             "tier": "reported",
             "team_key": "doosan",
+            "published_on": "2026-12-10",
+            "published_at": "2026-12-10T12:44:00+09:00",
+            "team_context": "잔류 협상 지속",
+            "source_name": "OSEN",
+            "reporter": "이후광",
+            "title": "두산 관계자, 정수빈과 잔류 협상 이어간다고 밝혀",
+            "summary": "두산 관계자는 OSEN에 정수빈과 잔류를 목표로 계속 협상 중이라고 밝혔다. 구체적인 계약 조건이나 합의 여부는 공개되지 않았다.",
+            "url": "https://www5.osen.co.kr/article/G1112921694"
+          },
+          {
+            "tier": "reported",
+            "team_key": "doosan",
             "published_on": "2026-12-09",
             "published_at": "2026-12-09T20:44:00+09:00",
             "team_context": "협상 지연 보도",
@@ -406,7 +418,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "협상 지연 보도"
+          "doosan": "잔류 협상 지속"
         },
         "contact_team_keys": [
           "doosan"
@@ -546,6 +558,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "doosan",
+            "published_on": "2026-12-10",
+            "published_at": "2026-12-10T12:44:00+09:00",
+            "team_context": "잔류 협상 지속",
+            "source_name": "OSEN",
+            "reporter": "이후광",
+            "title": "두산 관계자, 박치국과 잔류 협상 이어간다고 밝혀",
+            "summary": "두산 관계자는 OSEN에 박치국과 잔류를 목표로 계속 협상 중이라고 밝혔다. 구체적인 계약 조건이나 합의 여부는 공개되지 않았다.",
+            "url": "https://www5.osen.co.kr/article/G1112921694"
+          },
+          {
+            "tier": "reported",
             "title": "두산 관계자, 박치국 등 내부 FA와 협상 지속",
             "source_name": "스타뉴스",
             "reporter": "김우종",
@@ -578,7 +602,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "잔류 협상"
+          "doosan": "잔류 협상 지속"
         },
         "contact_team_keys": [
           "doosan"
