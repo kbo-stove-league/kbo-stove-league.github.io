@@ -79,9 +79,9 @@ window.STOVE_DATA = {
     },
     "p-0013": {
       "headline": "홍창기 KIA 이적 · 4년 총액 100억 원",
-      "url": "https://www.chosun.com/sports/baseball/2026/12/10/WRPCJZMGDFELRB3XG5QAEKUNEI/",
+      "url": "https://tigers.co.kr/contents/press/1043166",
       "image": "assets/fa-announcements/p-0013.webp",
-      "credit": "KIA 타이거즈 제공 · 조선일보 게재"
+      "credit": "KIA 타이거즈 공식 발표 사진"
     }
   },
   "fa_source": {
@@ -954,7 +954,7 @@ window.STOVE_DATA = {
       "grade": "A",
       "contract_status": "moved",
       "destination_team_key": "kia",
-      "contract_source_url": "https://www.chosun.com/sports/baseball/2026/12/10/WRPCJZMGDFELRB3XG5QAEKUNEI/",
+      "contract_source_url": "https://tigers.co.kr/contents/press/1043166",
       "current_contract": {
         "term": "4년",
         "total_won": 10000000000,
@@ -3184,9 +3184,9 @@ window.STOVE_DATA = {
       "articles": [
         {
           "title": "홍창기, KIA와 4년 총액 100억 원 FA 계약",
-          "publisher": "조선일보 · KIA 구단 발표 인용",
+          "publisher": "KIA 타이거즈",
           "date": "2026-12-10",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/10/WRPCJZMGDFELRB3XG5QAEKUNEI/",
+          "url": "https://tigers.co.kr/contents/press/1043166",
           "tier": "official"
         },
         {

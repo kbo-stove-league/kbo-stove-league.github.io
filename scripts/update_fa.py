@@ -13,6 +13,8 @@ from collect_news import DATA_PREFIX, KOREA, ROOT
 
 KBO = "https://www.koreabaseball.com/MediaNews/News/"
 SAMSUNG_NEWS = "https://www.samsunglions.com/intro/intro02.asp"
+KIA_PRESS = "https://tigers.co.kr/contents/press/"
+KIA_PRESS_LIST = "https://tigers.co.kr/v1/article/getArticleList?article.boardCode=press_release&search.pos=0&search.max=10"
 LISTS = [f"{KBO}{section}/List.aspx" for section in ("KboPhoto", "BreakingNews")]
 TEAMS = {
     "samsung": r"삼성(?:\s*라이온즈)?",
@@ -129,6 +131,26 @@ def samsung_notices(pending_names, now):
             yield names[0], (("samsung", date, contract_terms(terms)), url)
 
 
+def kia_notices(pending_names, now):
+    rows = json.loads(fetch(KIA_PRESS_LIST))["data"]["list"]
+    for row in rows:
+        title = plain(row["artcTitle"])
+        if not re.search(r"(?:FA|자유계약선수)\s*계약\s*(?:체결|완료)", title) or NON_CONFIRMATION.search(title):
+            continue
+        names = [name for name in pending_names if name in title]
+        date = datetime.fromtimestamp(row["regDttm"] / 1000, KOREA).date()
+        if len(names) != 1 or not now.date() - timedelta(days=2) <= date <= now.date():
+            continue
+        name = names[0]
+        for paragraph in re.split(r"(?:\r?\n){2,}", row["artcContent"]):
+            claim = plain(paragraph)
+            signed = SIGNED.search(claim)
+            if not signed or name not in claim[:signed.start()] or NON_CONFIRMATION.search(claim):
+                continue
+            yield name, (("kia", date.isoformat(), contract_terms(claim)), f"{KIA_PRESS}{row['artcSeq']}")
+            break
+
+
 def club_announcement(markup, name, roster_names, now):
     body = re.search(r'<span id="[^"]*_lblContents">(.*?)</span>', markup, re.S)
     if not body:
@@ -158,11 +180,12 @@ def update(board, now):
     pending = {player["name"]: player for player in board["players"] if player["contract_status"] == "pending"}
     roster_names = {player["name"] for player in board["players"]}
     matches = {name: [] for name in pending}
-    try:
-        for name, evidence in samsung_notices(pending, now):
-            matches[name].append(evidence)
-    except (OSError, ValueError) as error:
-        print(f"Samsung club news unavailable: {error}")
+    for club, notices in (("Samsung", samsung_notices), ("KIA", kia_notices)):
+        try:
+            for name, evidence in notices(pending, now):
+                matches[name].append(evidence)
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            print(f"{club} club news unavailable: {error}")
     visited = set()
     for listing in LISTS:
         page = fetch(listing)
@@ -202,7 +225,8 @@ def update(board, now):
         articles = board["fa_details"][player["id"]].setdefault("articles", [])
         articles.insert(0, {
             "title": f"{name}, {labels[team]} {'잔류' if retained else '이적'} 발표",
-            "publisher": "삼성 라이온즈" if url.startswith(SAMSUNG_NEWS + "?") else "KBO 뉴스 · 구단 발표 인용",
+            "publisher": "KIA 타이거즈" if url.startswith(KIA_PRESS) else
+            "삼성 라이온즈" if url.startswith(SAMSUNG_NEWS + "?") else "KBO 뉴스 · 구단 발표 인용",
             "date": day,
             "url": url,
             "tier": "official",
