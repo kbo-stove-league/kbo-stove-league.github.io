@@ -34,8 +34,8 @@ jobs:
       - name: Stage public site
         run: |
           mkdir _site
-          cp -R index.html styles.css app.js board-data.js assets _site/
-          for file in styles.css app.js board-data.js; do
+          cp -R index.html styles.css app.js board-data.js analytics.js assets _site/
+          for file in styles.css app.js board-data.js analytics.js; do
             version=$(git hash-object "$file")
             sed -i "s|\"$file\"|\"$file?v=$version\"|" _site/index.html
           done
