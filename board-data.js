@@ -161,7 +161,7 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-08",
-    "as_of": "2026-12-10T14:40:41+09:00",
+    "as_of": "2026-12-10T16:49:25+09:00",
     "updated_at": "2026-12-07T21:50:46+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
@@ -250,6 +250,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "LG, 박동원에게 계약 금액 제시하고 답변 대기",
+            "source_name": "OSEN · 조선비즈 게재",
+            "reporter": "한용섭",
+            "published_on": "2026-12-10",
+            "published_at": "2026-12-10T12:11:00+09:00",
+            "summary": "LG 관계자는 12월 8일 박동원 측에 계약 금액을 제시했다고 밝혔다. 제시액은 공개되지 않았고 구단은 선수 측의 답을 기다리고 있다.",
+            "url": "https://biz.chosun.com/sports/baseball/2026/12/10/MNSTAOBVGI2GEMRWMUZDAOJRGE/?outputType=amp",
+            "team_key": "lg",
+            "team_context": "조건 제시 · 답변 대기"
+          },
+          {
+            "tier": "reported",
             "title": "LG 차명석 단장, 박동원 협상 장기화 전망",
             "source_name": "스포츠경향",
             "reporter": "심진용",
@@ -315,7 +327,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "협상 장기화 전망",
+          "lg": "조건 제시 · 답변 대기",
           "kt": "관심설 · 미확인"
         },
         "contact_team_keys": [
