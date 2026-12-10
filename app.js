@@ -1002,6 +1002,7 @@
       contractComparison.innerHTML = comparisonContracts(dialogPlayerId, player) + comparisonContracts(button.dataset.compare, candidate);
       contractComparison.dataset.candidate = button.dataset.compare;
     }
+    return true;
   }
   function syncDialog(state) {
     const pool = faTabs.has(state.tab) ? data.players : state.tab === "foreign" ? data.foreign.players : [];
@@ -1016,6 +1017,7 @@
       dialogPlayerId = null;
       return;
     }
+    const isNewProfile = !dialog.open || dialogPlayerId !== player?.id;
     dialogPlayerId = trade ? trade.id : player.id;
     const isForeign = state.tab === "foreign";
     if (isForeign) panel.querySelector(`[data-player="${player.id}"]`)?.closest(".team-column")?.classList.add("is-selected");
@@ -1023,6 +1025,7 @@
     const discussion = dialog.querySelector("[data-discussion-player]");
     if (discussion) initDiscussion(discussion);
     if (!dialog.open) dialog.showModal();
+    if (player && isNewProfile) window.trackStoveEvent?.("player_detail_open", {player_id: player.id, board_tab: state.tab});
     dialog.scrollTop = 0;
     profileJumpTarget = null;
     syncProfileSection();
@@ -1154,10 +1157,26 @@
     }
     const button = event.target.closest("[data-compare]");
     const year = event.target.closest("[data-compare-year]")?.dataset.compareYear;
-    if (button || year) compareProfiles(button || dialog.querySelector('[data-compare][aria-pressed="true"]'), Number(year || dialog.querySelector('[data-compare-year][aria-pressed="true"]')?.dataset.compareYear || 2026));
+    const comparisonYear = Number(year || dialog.querySelector('[data-compare-year][aria-pressed="true"]')?.dataset.compareYear || 2026);
+    if ((button || year) && compareProfiles(button || dialog.querySelector('[data-compare][aria-pressed="true"]'), comparisonYear) && button) {
+      window.trackStoveEvent?.("player_compare", {player_id: dialogPlayerId, compared_player_id: button.dataset.compare, season: comparisonYear});
+    }
     if (button) scrollToProfileSection(dialog.querySelector("#profile-comparison-result"));
   });
   dialog.addEventListener("cancel", event => { event.preventDefault(); setRoute({player: null, trade: null}); });
+  function trackArticleClick(event) {
+    const article = event.target.closest(".watch-evidence a, .profile-articles a, .profile-latest a, .profile-announcement a, .trade-profile-sources a");
+    if (!article || !/^https:\/\//.test(article.href)) return;
+    const playerId = article.closest(".watch-card")?.querySelector("[data-player]")?.dataset.player
+      || (dialog.contains(article) && route().player);
+    window.trackStoveEvent?.("article_click", {
+      board_tab: route().tab,
+      link_domain: article.hostname,
+      ...(playerId ? {player_id: playerId} : {})
+    });
+  }
+  document.addEventListener("click", trackArticleClick);
+  document.addEventListener("auxclick", event => { if (event.button === 1) trackArticleClick(event); });
   dialog.addEventListener("error", event => {
     if (event.target.matches(".profile-video-thumb img")) event.target.hidden = true;
   }, true);
