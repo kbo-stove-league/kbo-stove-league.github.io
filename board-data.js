@@ -76,6 +76,12 @@ window.STOVE_DATA = {
       "url": "https://sports.khan.co.kr/article/202612071630003",
       "image": "assets/fa-announcements/p-0010.webp",
       "credit": "KIA 타이거즈 제공 · 스포츠경향 게재"
+    },
+    "p-0013": {
+      "headline": "홍창기 KIA 이적 · 4년 총액 100억 원",
+      "url": "https://www.chosun.com/sports/baseball/2026/12/10/WRPCJZMGDFELRB3XG5QAEKUNEI/",
+      "image": "assets/fa-announcements/p-0013.webp",
+      "credit": "KIA 타이거즈 제공 · 조선일보 게재"
     }
   },
   "fa_source": {
@@ -149,13 +155,13 @@ window.STOVE_DATA = {
     }
   ],
   "fa_status": {
-    "checked_on": "2026-12-08",
+    "checked_on": "2026-12-10",
     "grade_source_url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
-    "updated_at": "2026-12-08T05:54:35.088650Z"
+    "updated_at": "2026-12-10T14:40:41+09:00"
   },
   "fa_watch": {
     "checked_on": "2026-12-08",
-    "as_of": "2026-12-09T21:03:00+09:00",
+    "as_of": "2026-12-10T14:40:41+09:00",
     "updated_at": "2026-12-07T21:50:46+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
@@ -237,199 +243,6 @@ window.STOVE_DATA = {
         },
         "contact_team_keys": [
           "kia"
-        ]
-      },
-      {
-        "player_id": "p-0013",
-        "sources": [
-          {
-            "tier": "reported",
-            "title": "KIA 관계자, 홍창기 영입에 관심 있다고 밝혀",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "김근한",
-            "published_on": "2026-12-08",
-            "published_at": "2026-12-08T00:10:00+09:00",
-            "summary": "KIA 관계자는 홍창기에게 관심이 있다고 밝혔고, 외부에 알려진 일부 이야기는 과장됐다고 설명했다.",
-            "url": "https://www.xportsnews.com/article/2226885/",
-            "team_key": "kia",
-            "team_context": "구단 관심 확인"
-          },
-          {
-            "tier": "reported",
-            "title": "두산 관계자, 홍창기 측과 대화 이어가는 중",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "김근한",
-            "published_on": "2026-12-08",
-            "published_at": "2026-12-08T00:10:00+09:00",
-            "summary": "두산 관계자가 홍창기 측과 계속 대화하고 있다고 밝혔다. 제안 조건이나 계약 합의는 보도되지 않았다.",
-            "url": "https://www.xportsnews.com/article/2226885/",
-            "team_key": "doosan",
-            "team_context": "대화 지속"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kia",
-            "published_on": "2026-12-08",
-            "published_at": "2026-12-08T13:39:00+09:00",
-            "team_context": "영입 관심",
-            "source_name": "OSEN · 조선비즈 게재",
-            "reporter": "조형래",
-            "title": "KIA, 외부 보강 후보로 홍창기 주시",
-            "summary": "OSEN은 KIA가 상위 타선의 출루를 보강할 카드로 홍창기에게 관심을 두고 있다고 보도했다. 구체적인 제안이나 합의는 기사에서 확인되지 않았다.",
-            "url": "https://biz.chosun.com/sports/baseball/2026/12/08/MFSDQNDGMM3TEMDGMZQTQYTBMQ/"
-          },
-          {
-            "tier": "reported",
-            "title": "NC도 홍창기에 관심, 적극적으로 나선 단계는 아냐",
-            "source_name": "스포츠조선",
-            "reporter": "김민경",
-            "published_on": "2026-12-07",
-            "summary": "매체는 NC도 관심은 있지만 적극적으로 움직이는 상황은 아니라고 전했다.",
-            "url": "https://www.sportschosun.com/baseball/2026-12-07/202612070100045820003421",
-            "team_key": "nc",
-            "team_context": "관심 보도",
-            "verified_public_at": "2026-12-07T21:50:46+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "KIA, 홍창기에게 관심 있다고 밝혀",
-            "source_name": "스포츠조선",
-            "reporter": "김민경",
-            "published_on": "2026-12-07",
-            "summary": "KIA가 홍창기 측을 주시하고 있다고 취재됐다. 계약이나 구체적인 제안은 발표되지 않았다.",
-            "url": "https://www.sportschosun.com/baseball/2026-12-07/202612070100045820003421",
-            "team_key": "kia",
-            "team_context": "관심 인정",
-            "verified_public_at": "2026-12-07T21:50:46+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "두산, 홍창기에게 관심 인정",
-            "source_name": "OSEN",
-            "reporter": "한용섭",
-            "published_on": "2026-12-07",
-            "summary": "두산 측이 홍창기에게 관심을 인정했다고 보도했다. 선수 측 접촉이나 조건 제시는 확인되지 않았다.",
-            "url": "https://www5.osen.co.kr/article/G1112920131",
-            "team_key": "doosan",
-            "team_context": "관심 인정",
-            "published_at": "2026-12-07T09:42:00+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "홍창기, LG·두산·KIA 등 복수 구단 관심",
-            "source_name": "스포츠동아",
-            "reporter": "장은상",
-            "published_on": "2026-12-07",
-            "summary": "스포츠동아는 원소속 LG를 홍창기에 관심을 둔 구단 중 하나로 전했다. 새로운 계약 조건은 기사에서 확인되지 않았다.",
-            "url": "https://sports.donga.com/sports/article/all/20261206/135150724/1",
-            "team_key": "lg",
-            "team_context": "원소속팀 관심",
-            "verified_public_at": "2026-12-07T21:50:46+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "홍창기, LG·두산·KIA 등 복수 구단 관심",
-            "source_name": "스포츠동아",
-            "reporter": "장은상",
-            "published_on": "2026-12-07",
-            "summary": "원태인과 구자욱의 계약 이후 KIA가 홍창기에 관심을 보이는 구단 중 하나로 거론됐다. 구체적인 제안은 확인되지 않았다.",
-            "url": "https://sports.donga.com/sports/article/all/20261206/135150724/1",
-            "team_key": "kia",
-            "team_context": "관심 보도",
-            "verified_public_at": "2026-12-07T21:50:46+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "LG, 홍창기·박동원과 본격적인 계약 협상은 아직이라는 보도",
-            "source_name": "OSEN",
-            "reporter": "한용섭",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T07:42:00+09:00",
-            "summary": "앞서 구단의 협상 추진이 보도됐으나, OSEN은 두 선수의 본격적인 협상이 아직 진행되지 않았다고 전했다.",
-            "url": "https://www.osen.co.kr/article/G1112919426",
-            "team_key": "lg",
-            "team_context": "협상 지연 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "두산, 외부 FA 가능성을 열어두고 내부 FA 협상도 진행",
-            "source_name": "스타뉴스",
-            "reporter": "김우종",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T04:09:00+09:00",
-            "summary": "두산 관계자는 외부 FA를 계속 지켜본다고 밝혔다. 매체는 홍창기를 영입 후보로 언급했지만 선수 측 접촉이나 제안을 확인하지 않았다.",
-            "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120415155815508",
-            "team_key": "doosan",
-            "team_context": "구단 인터뷰"
-          },
-          {
-            "tier": "reported",
-            "title": "원태인 영입 불발 시 KIA의 홍창기 영입 가능성 거론",
-            "source_name": "엑스포츠뉴스",
-            "published_on": "2026-12-04",
-            "summary": "KIA가 원태인 영입에 실패할 경우 홍창기를 검토할 가능성을 짚었다.",
-            "url": "https://www.xportsnews.com/article/2225704",
-            "team_key": "kia",
-            "team_context": "영입 전망"
-          },
-          {
-            "tier": "reported",
-            "title": "두산, 타선 보강 후보로 홍창기 주시",
-            "source_name": "스포츠동아",
-            "published_on": "2026-12-01",
-            "summary": "두산이 구자욱과 함께 외야 보강 후보로 홍창기를 지켜보고 있다고 보도했다.",
-            "url": "https://sports.donga.com/sports/article/all/20261201/135114195/1",
-            "team_key": "doosan",
-            "team_context": "관심 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "두산 관계자, 홍창기에 꾸준히 관심을 가져왔다고 밝혀",
-            "source_name": "OSEN",
-            "published_on": "2026-12-04",
-            "summary": "두산 관계자는 홍창기가 꾸준히 관심을 가져온 선수라고 말했다. 구체적인 제안은 기사에서 확인되지 않았다.",
-            "url": "https://www.mt.co.kr/sports/2026/12/04/202612040047772687O",
-            "team_key": "doosan",
-            "team_context": "관심 공개"
-          },
-          {
-            "tier": "reported",
-            "title": "LG, 홍창기와 잔류 협상 중",
-            "source_name": "OSEN",
-            "published_on": "2026-11-30",
-            "summary": "LG는 첫 만남을 가진 뒤 협상을 진행 중이라고 전했다.",
-            "url": "https://www.mt.co.kr/amp/sports/2026/11/30/202611292112778182O",
-            "team_key": "lg",
-            "team_context": "잔류 협상 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "집토끼 답 기다리는 KIA···내부 FA·외인 재계약까지 ‘긴 겨울’",
-            "source_name": "무등일보",
-            "published_on": "2026-12-02",
-            "summary": "무등일보가 KIA의 상위 타선 출루를 보완할 후보로 홍창기를 짚었다. 구단 접촉 여부는 확인되지 않았다.",
-            "url": "https://m.mdilbo.com/detail/0TThzL/761076",
-            "team": "KIA",
-            "team_key": "kia",
-            "team_context": "영입 전망"
-          },
-          {
-            "tier": "reported",
-            "title": "홍창기, LG 자선행사에 참석해 팬과 인사",
-            "source_name": "뉴시스",
-            "published_on": "2026-11-29",
-            "summary": "FA 신분인 홍창기가 잠실야구장에서 열린 LG 러브기빙데이에 참석했다. 행사에서 홍창기 등의 성적과 연계한 기부금 전달도 진행됐다.",
-            "url": "https://www.newsis.com/view/NISX20261129_0003887746"
-          }
-        ],
-        "team_labels": {
-          "lg": "원소속팀 관심",
-          "doosan": "대화 지속",
-          "kia": "구단 관심 확인",
-          "nc": "관심 보도"
-        },
-        "contact_team_keys": [
-          "lg"
         ]
       },
       {
@@ -1139,10 +952,16 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0013.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=66108",
       "grade": "A",
-      "contract_status": "pending",
-      "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_status": "moved",
+      "destination_team_key": "kia",
+      "contract_source_url": "https://www.chosun.com/sports/baseball/2026/12/10/WRPCJZMGDFELRB3XG5QAEKUNEI/",
+      "current_contract": {
+        "term": "4년",
+        "total_won": 10000000000,
+        "signing_bonus_won": 4000000000,
+        "salary_total_won": 4000000000,
+        "options_won": 2000000000
+      },
       "position": "우익수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
       "position_detail": "2026 KBO 정규시즌 LG 우익수 120경기, 선발 110경기, 수비 933 2/3이닝"
@@ -3363,6 +3182,13 @@ window.STOVE_DATA = {
         "c-68119"
       ],
       "articles": [
+        {
+          "title": "홍창기, KIA와 4년 총액 100억 원 FA 계약",
+          "publisher": "조선일보 · KIA 구단 발표 인용",
+          "date": "2026-12-10",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/10/WRPCJZMGDFELRB3XG5QAEKUNEI/",
+          "tier": "official"
+        },
         {
           "title": "KIA, 홍창기에게 관심 있다고 밝혀",
           "publisher": "스포츠조선",
