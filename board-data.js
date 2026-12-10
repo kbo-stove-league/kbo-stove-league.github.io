@@ -160,14 +160,37 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-10T14:40:41+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-08",
-    "as_of": "2026-12-10T16:49:25+09:00",
-    "updated_at": "2026-12-07T21:50:46+09:00",
+    "checked_on": "2026-12-10",
+    "as_of": "2026-12-10T20:44:23+09:00",
+    "updated_at": "2026-12-10T20:44:23+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kia",
+            "published_on": "2026-12-09",
+            "published_at": "2026-12-09T11:32:00+09:00",
+            "team_context": "대면 협상 전",
+            "source_name": "뉴스핌",
+            "reporter": "한지용",
+            "title": "김호령의 KIA 대면 협상이 아직 본격화되지 않았다는 보도",
+            "summary": "뉴스핌은 김호령이 별도의 에이전트 없이 직접 협상 중이며 개인 일정으로 KIA와 본격적인 대면 협상은 아직 이뤄지지 않았다고 전했다.",
+            "url": "https://np.newspim.com/news/view/20261209000570"
+          },
+          {
+            "tier": "video",
+            "team_key": "kia",
+            "published_on": "2026-12-10",
+            "verified_public_at": "2026-12-10T20:44:23+09:00",
+            "team_context": "다음 주 만남 거론",
+            "source_name": "야구부장",
+            "title": "야구부장, 김호령의 다음 주 만남 거론",
+            "summary": "12월 10일 라이브의 공개 설명에 23분 49초부터 김호령의 다음 주 만남을 다룬다고 표시됐다. 이 항목은 영상 전언이며 합의 발표는 확인되지 않았다.",
+            "url": "https://www.youtube.com/watch?v=tft6dqZ8sto&t=1429s"
+          },
           {
             "tier": "reported",
             "team_key": "kia",
@@ -339,6 +362,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "doosan",
+            "published_on": "2026-12-09",
+            "published_at": "2026-12-09T20:44:00+09:00",
+            "team_context": "협상 지연 보도",
+            "source_name": "세계일보",
+            "reporter": "송용준",
+            "title": "정수빈의 두산 잔류 협상 지연 보도",
+            "summary": "세계일보는 정수빈의 원소속팀 두산과의 협상이 속도를 내지 못하고 있으며 기간과 금액이 접점을 찾을 때의 관건이라고 전했다.",
+            "url": "https://web.segye.com/newsView/20261209515414"
+          },
+          {
+            "tier": "reported",
             "title": "두산 관계자, 정수빈 등 내부 FA와 협상 지속",
             "source_name": "스타뉴스",
             "reporter": "김우종",
@@ -371,7 +406,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "잔류 협상"
+          "doosan": "협상 지연 보도"
         },
         "contact_team_keys": [
           "doosan"
