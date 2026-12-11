@@ -161,8 +161,8 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-11",
-    "as_of": "2026-12-11T00:40:39+09:00",
-    "updated_at": "2026-12-11T00:40:39+09:00",
+    "as_of": "2026-12-11T16:30:05+09:00",
+    "updated_at": "2026-12-11T16:30:05+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
@@ -363,6 +363,18 @@ window.STOVE_DATA = {
           {
             "tier": "reported",
             "team_key": "doosan",
+            "published_on": "2026-12-11",
+            "published_at": "2026-12-11T07:21:00+09:00",
+            "team_context": "추가 협상 예정",
+            "source_name": "OSEN · 머니투데이 게재",
+            "reporter": "이후광",
+            "title": "두산과 정수빈, 다음 주 추가 협상 예정 보도",
+            "summary": "두산 관계자는 다시 협상에 나설 뜻을 밝혔다. OSEN은 양측이 다음 주 추가 협상에 나설 예정이라고 전했다. 계약 합의나 금액은 공개되지 않았다.",
+            "url": "https://www.mt.co.kr/amp/sports/2026/12/11/202612110633772549O"
+          },
+          {
+            "tier": "reported",
+            "team_key": "doosan",
             "published_on": "2026-12-10",
             "published_at": "2026-12-10T12:44:00+09:00",
             "team_context": "잔류 협상 지속",
@@ -418,7 +430,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "잔류 협상 지속"
+          "doosan": "추가 협상 예정"
         },
         "contact_team_keys": [
           "doosan"
@@ -7210,8 +7222,8 @@ window.STOVE_DATA = {
   },
   "foreign": {
     "season": 2027,
-    "checked_on": "2026-12-08",
-    "updated_at": "2026-12-08T06:03:38.380214Z",
+    "checked_on": "2026-12-11",
+    "updated_at": "2026-12-11T16:30:05+09:00",
     "details": {
       "f-lg-01": {
         "native_name": "Tristan Robert Beck",
@@ -10807,6 +10819,83 @@ window.STOVE_DATA = {
         "sources": [
           "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560029"
         ]
+      },
+      "f-lotte-03": {
+        "native_name": "Elvin Rodríguez",
+        "headline": "2026년 탈삼진 186개로 리그 2위에 오른 우완 선발",
+        "size": "193cm · 97kg",
+        "schools": [
+          "Cenapec Online(고)"
+        ],
+        "kbo_teams": [
+          "2026–2027 계약 · 롯데"
+        ],
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "롯데",
+            "stats": {
+              "G": "29",
+              "IP": "159 2/3",
+              "ERA": "4.28",
+              "WHIP": "1.33",
+              "W": "10",
+              "L": "11",
+              "SO": "186",
+              "BB": "56",
+              "SV": "0",
+              "HLD": "0"
+            }
+          }
+        ],
+        "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531",
+        "sources": [
+          "https://www5.osen.co.kr/article/G1112922176",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531"
+        ],
+        "hand": "우완",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531"
+      },
+      "f-lotte-04": {
+        "native_name": "Jeremy Beasley",
+        "headline": "첫 KBO 시즌 147이닝과 탈삼진 159개를 기록한 우완 선발",
+        "size": "188cm · 106kg",
+        "schools": [
+          "Toombs County(고)",
+          "Clemson(대)"
+        ],
+        "kbo_teams": [
+          "2026–2027 계약 · 롯데"
+        ],
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "롯데",
+            "stats": {
+              "G": "27",
+              "IP": "147",
+              "ERA": "4.96",
+              "WHIP": "1.41",
+              "W": "10",
+              "L": "8",
+              "SO": "159",
+              "BB": "44",
+              "SV": "0",
+              "HLD": "0"
+            }
+          }
+        ],
+        "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523",
+        "sources": [
+          "https://www5.osen.co.kr/article/G1112922176",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523"
+        ],
+        "hand": "우완",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523"
       }
     },
     "players": [
@@ -11545,6 +11634,58 @@ window.STOVE_DATA = {
         "new_signing": false,
         "country": "일본",
         "flag": "assets/flags/jp.png"
+      },
+      {
+        "id": "f-lotte-03",
+        "team_key": "lotte",
+        "name": "로드리게스",
+        "full_name": "엘빈 로드리게스",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "announcement_date": "2026-12-11",
+        "source_url": "https://www5.osen.co.kr/article/G1112922176",
+        "source_title": "롯데 구단 재계약 발표 인용 · OSEN",
+        "source_type": "announcement_report",
+        "photo": "assets/players/foreign-f-lotte-03.jpg",
+        "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 1300000,
+          "source_url": "https://www5.osen.co.kr/article/G1112922176"
+        },
+        "photo_kind": null,
+        "photo_display": null,
+        "position": "투수",
+        "new_signing": false,
+        "country": "도미니카공화국",
+        "flag": "assets/flags/do.png"
+      },
+      {
+        "id": "f-lotte-04",
+        "team_key": "lotte",
+        "name": "비슬리",
+        "full_name": "제레미 비슬리",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "announcement_date": "2026-12-11",
+        "source_url": "https://www5.osen.co.kr/article/G1112922176",
+        "source_title": "롯데 구단 재계약 발표 인용 · OSEN",
+        "source_type": "announcement_report",
+        "photo": "assets/players/foreign-f-lotte-04.jpg",
+        "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 1100000,
+          "source_url": "https://www5.osen.co.kr/article/G1112922176"
+        },
+        "photo_kind": null,
+        "photo_display": null,
+        "position": "투수",
+        "new_signing": false,
+        "country": "미국",
+        "flag": "assets/flags/us.png"
       }
     ]
   },
