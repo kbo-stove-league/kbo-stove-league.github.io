@@ -161,13 +161,25 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-11",
-    "as_of": "2026-12-11T16:30:05+09:00",
-    "updated_at": "2026-12-11T16:30:05+09:00",
+    "as_of": "2026-12-11T16:47:52+09:00",
+    "updated_at": "2026-12-11T16:47:52+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kia",
+            "published_on": "2026-12-11",
+            "published_at": "2026-12-11T12:47:00+09:00",
+            "team_context": "첫 제안 예정",
+            "source_name": "스포츠경향",
+            "reporter": "김은진",
+            "title": "KIA, 다음 주 초 김호령과 만나 FA 조건을 처음 제시할 예정",
+            "summary": "스포츠경향은 KIA가 김호령의 귀국 뒤 다음 주 초에 만나 FA 조건을 처음 제시할 계획이라고 전했다. 앞선 대화는 FA 시장 개장 전 다년계약 논의였다.",
+            "url": "https://sports.khan.co.kr/article/202612111247003"
+          },
           {
             "tier": "reported",
             "team_key": "kia",
@@ -262,7 +274,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kia": "대면 협상 전"
+          "kia": "첫 제안 예정"
         },
         "contact_team_keys": [
           "kia"
@@ -7223,7 +7235,7 @@ window.STOVE_DATA = {
   "foreign": {
     "season": 2027,
     "checked_on": "2026-12-11",
-    "updated_at": "2026-12-11T16:30:05+09:00",
+    "updated_at": "2026-12-11T16:47:52+09:00",
     "details": {
       "f-lg-01": {
         "native_name": "Tristan Robert Beck",
@@ -10896,6 +10908,203 @@ window.STOVE_DATA = {
         ],
         "hand": "우완",
         "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523"
+      },
+      "f-kia-02": {
+        "native_name": "James Naile",
+        "headline": "땅볼을 유도하는 싱커와 스위퍼로 긴 이닝을 맡는 우완 선발",
+        "size": "193cm · 83kg",
+        "schools": [
+          "Alabama at Birmingham(대)"
+        ],
+        "career": [
+          "오클랜드 산하 마이너리그",
+          "세인트루이스 카디널스"
+        ],
+        "hand": "우완",
+        "kbo_teams": [
+          "2024–2027 계약 · KIA"
+        ],
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=54640",
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "KIA",
+            "stats": {
+              "ERA": "3.49",
+              "G": "31",
+              "W": "13",
+              "L": "7",
+              "SV": "0",
+              "HLD": "0",
+              "IP": "183",
+              "H": "175",
+              "HR": "13",
+              "BB": "38",
+              "SO": "156",
+              "WHIP": "1.16"
+            }
+          },
+          {
+            "season": "2025",
+            "league": "KBO",
+            "team": "KIA",
+            "stats": {
+              "ERA": "2.25",
+              "G": "27",
+              "W": "8",
+              "L": "4",
+              "SV": "0",
+              "HLD": "0",
+              "IP": "164 1/3",
+              "H": "135",
+              "HR": "6",
+              "BB": "41",
+              "SO": "152",
+              "WHIP": "1.07"
+            }
+          },
+          {
+            "season": "2024",
+            "league": "KBO",
+            "team": "KIA",
+            "stats": {
+              "ERA": "2.53",
+              "G": "26",
+              "W": "12",
+              "L": "5",
+              "SV": "0",
+              "HLD": "0",
+              "IP": "149 1/3",
+              "H": "154",
+              "HR": "11",
+              "BB": "35",
+              "SO": "138",
+              "WHIP": "1.27"
+            }
+          }
+        ],
+        "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=54640",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54640",
+        "sources": [
+          "https://www.yna.co.kr/view/AKR20261211105400007",
+          "https://www.mt.co.kr/sports/2026/12/11/202612111403776945O",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=54640",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54640"
+        ]
+      },
+      "f-kia-03": {
+        "native_name": "Adam Oller",
+        "headline": "2026년 탈삼진 180개를 잡아낸 구위형 우완 선발",
+        "size": "193cm · 102kg",
+        "schools": [
+          "Northwestern State(대)"
+        ],
+        "career": [
+          "오클랜드 애슬레틱스",
+          "마이애미 말린스"
+        ],
+        "hand": "우완",
+        "kbo_teams": [
+          "2025–2027 계약 · KIA"
+        ],
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55633",
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "KIA",
+            "stats": {
+              "ERA": "3.13",
+              "G": "30",
+              "W": "11",
+              "L": "10",
+              "SV": "0",
+              "HLD": "0",
+              "IP": "178",
+              "H": "130",
+              "HR": "14",
+              "BB": "62",
+              "SO": "180",
+              "WHIP": "1.08"
+            }
+          },
+          {
+            "season": "2025",
+            "league": "KBO",
+            "team": "KIA",
+            "stats": {
+              "ERA": "3.62",
+              "G": "26",
+              "W": "11",
+              "L": "7",
+              "SV": "0",
+              "HLD": "0",
+              "IP": "149",
+              "H": "125",
+              "HR": "8",
+              "BB": "47",
+              "SO": "169",
+              "WHIP": "1.15"
+            }
+          }
+        ],
+        "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55633",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55633",
+        "sources": [
+          "https://www.yna.co.kr/view/AKR20261211105400007",
+          "https://www.mt.co.kr/sports/2026/12/11/202612111403776945O",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55633",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55633"
+        ]
+      },
+      "f-kia-04": {
+        "native_name": "Harold Castro",
+        "headline": "첫 KBO 시즌 타율 .327과 21홈런을 기록한 좌타 외야수",
+        "size": "183cm · 88kg",
+        "schools": [
+          "U.E.N. Luis Mariano Rivera(고)"
+        ],
+        "career": [
+          "디트로이트 타이거스",
+          "콜로라도 로키스"
+        ],
+        "hand": "우투좌타",
+        "kbo_teams": [
+          "2026–2027 계약 · KIA"
+        ],
+        "hand_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=56626",
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "KIA",
+            "stats": {
+              "AVG": "0.327",
+              "G": "99",
+              "PA": "431",
+              "AB": "401",
+              "H": "131",
+              "2B": "32",
+              "HR": "21",
+              "RBI": "88",
+              "BB": "20",
+              "SO": "63",
+              "SB": "1",
+              "OBP": "0.364",
+              "SLG": "0.564",
+              "OPS": "0.928"
+            }
+          }
+        ],
+        "profile_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=56626",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=56626",
+        "sources": [
+          "https://www.yna.co.kr/view/AKR20261211105400007",
+          "https://www.mt.co.kr/sports/2026/12/11/202612111403776945O",
+          "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=56626",
+          "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=56626"
+        ]
       }
     },
     "players": [
@@ -11686,6 +11895,93 @@ window.STOVE_DATA = {
         "new_signing": false,
         "country": "미국",
         "flag": "assets/flags/us.png"
+      },
+      {
+        "id": "f-kia-02",
+        "team_key": "kia",
+        "name": "네일",
+        "full_name": "제임스 네일",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 1800000,
+          "signing_bonus": 200000,
+          "salary": 1400000,
+          "options": 200000,
+          "source_url": "https://www.yna.co.kr/view/AKR20261211105400007"
+        },
+        "announcement_date": "2026-12-11",
+        "source_url": "https://www.yna.co.kr/view/AKR20261211105400007",
+        "source_title": "KIA 구단 재계약 발표 인용 · 연합뉴스",
+        "source_type": "announcement_report",
+        "photo": "assets/players/foreign-f-kia-02.jpg",
+        "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=54640",
+        "photo_kind": "official",
+        "photo_display": null,
+        "position": "투수",
+        "new_signing": false,
+        "country": "미국",
+        "flag": "assets/flags/us.png"
+      },
+      {
+        "id": "f-kia-03",
+        "team_key": "kia",
+        "name": "올러",
+        "full_name": "애덤 올러",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 1500000,
+          "signing_bonus": 200000,
+          "salary": 1200000,
+          "options": 100000,
+          "source_url": "https://www.yna.co.kr/view/AKR20261211105400007"
+        },
+        "announcement_date": "2026-12-11",
+        "source_url": "https://www.yna.co.kr/view/AKR20261211105400007",
+        "source_title": "KIA 구단 재계약 발표 인용 · 연합뉴스",
+        "source_type": "announcement_report",
+        "photo": "assets/players/foreign-f-kia-03.jpg",
+        "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55633",
+        "photo_kind": "official",
+        "photo_display": null,
+        "position": "투수",
+        "new_signing": false,
+        "country": "미국",
+        "flag": "assets/flags/us.png"
+      },
+      {
+        "id": "f-kia-04",
+        "team_key": "kia",
+        "name": "카스트로",
+        "full_name": "해럴드 카스트로",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 1300000,
+          "signing_bonus": 200000,
+          "salary": 1000000,
+          "options": 100000,
+          "source_url": "https://www.yna.co.kr/view/AKR20261211105400007"
+        },
+        "announcement_date": "2026-12-11",
+        "source_url": "https://www.yna.co.kr/view/AKR20261211105400007",
+        "source_title": "KIA 구단 재계약 발표 인용 · 연합뉴스",
+        "source_type": "announcement_report",
+        "photo": "assets/players/foreign-f-kia-04.jpg",
+        "photo_source_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=56626",
+        "photo_kind": "official",
+        "photo_display": null,
+        "position": "외야수",
+        "new_signing": false,
+        "country": "베네수엘라",
+        "flag": "assets/flags/ve.png"
       }
     ]
   },
