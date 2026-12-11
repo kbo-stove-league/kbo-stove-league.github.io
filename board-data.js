@@ -1660,6 +1660,13 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "삼성, 구자욱 FA 보상선수로 SSG 박시후 지명 · 보상금 10억 원",
+          "publisher": "엑스포츠뉴스",
+          "date": "2026-12-11",
+          "url": "https://www.xportsnews.com/article/2228186",
+          "tier": "official"
+        },
+        {
           "date": "2026-12-03",
           "publisher": "KBS",
           "title": "구자욱, SSG와 8년 총액 308억 원 FA 계약",
