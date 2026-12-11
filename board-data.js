@@ -10718,11 +10718,13 @@ window.STOVE_DATA = {
               "ERA": "4.86",
               "W": "5",
               "L": "5",
-              "SO": "81",
-              "BB": "38",
-              "WHIP": "1.39",
               "SV": "0",
-              "HLD": "0"
+              "HLD": "0",
+              "H": "78",
+              "HR": "7",
+              "BB": "38",
+              "SO": "81",
+              "WHIP": "1.39"
             }
           }
         ],
@@ -10736,19 +10738,86 @@ window.STOVE_DATA = {
             "title": "LG전 현장 투구 영상"
           }
         ],
-        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56464",
         "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
         "sources": [
           "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017384",
           "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
-          "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560013"
+          "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560013",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56464",
+          "https://bomdelab.com/players/56464/"
         ],
         "hand": "좌완",
-        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56464",
         "scouting": {
           "strength": "2026년 83⅓이닝 동안 81탈삼진을 기록했고 퀄리티스타트 7회를 달성",
           "risk": "2026년 83⅓이닝에서 볼넷 38개를 내줘 제구 안정이 과제",
           "source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464"
+        },
+        "advanced": {
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/56464/"
+          },
+          "rows": [
+            {
+              "season": 2026,
+              "league": "KBO",
+              "fip": "4.46",
+              "k": "22.1%",
+              "bb": "10.4%",
+              "war": "1.42"
+            }
+          ],
+          "note": "기본 성적은 KBO 공식 기록, FIP·K%·BB%·WAR·wRC+는 봄데연구소 집계입니다."
+        },
+        "arm_slot": "쓰리쿼터",
+        "arm_slot_source": "https://bomdelab.com/players/56464/",
+        "pitch_mix": {
+          "scope": "2026 KBO 정규시즌 · 전체 타자 상대",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/56464/"
+          },
+          "rows": [
+            {
+              "pitch": "포심",
+              "usage": "40.4%",
+              "velocity": "146.9",
+              "value": "-0.24"
+            },
+            {
+              "pitch": "슬라이더",
+              "usage": "14.2%",
+              "velocity": "135.9",
+              "value": "-0.09"
+            },
+            {
+              "pitch": "스위퍼",
+              "usage": "13.6%",
+              "velocity": "127.5",
+              "value": "-0.42"
+            },
+            {
+              "pitch": "커브",
+              "usage": "11.8%",
+              "velocity": "120.5",
+              "value": "+1.14"
+            },
+            {
+              "pitch": "체인지업",
+              "usage": "11.4%",
+              "velocity": "134.0",
+              "value": "+0.79"
+            },
+            {
+              "pitch": "커터",
+              "usage": "7.8%",
+              "velocity": "136.5",
+              "value": "-0.80"
+            }
+          ],
+          "note": "공개된 구종을 표시했습니다. 반올림이나 소수 구종으로 사용률 합이 100%와 다를 수 있습니다."
         }
       },
       "f-kia-01": {
@@ -10780,11 +10849,13 @@ window.STOVE_DATA = {
               "ERA": "4.75",
               "W": "4",
               "L": "5",
-              "SO": "69",
-              "BB": "45",
-              "WHIP": "1.38",
               "SV": "0",
-              "HLD": "0"
+              "HLD": "0",
+              "H": "70",
+              "HR": "9",
+              "BB": "45",
+              "SO": "69",
+              "WHIP": "1.38"
             }
           },
           {
@@ -10797,11 +10868,13 @@ window.STOVE_DATA = {
               "ERA": "5.65",
               "W": "4",
               "L": "5",
-              "SO": "46",
-              "BB": "33",
-              "WHIP": "1.60",
               "SV": "0",
-              "HLD": "0"
+              "HLD": "0",
+              "H": "59",
+              "HR": "6",
+              "BB": "33",
+              "SO": "46",
+              "WHIP": "1.60"
             }
           }
         ],
@@ -10814,8 +10887,90 @@ window.STOVE_DATA = {
         "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54843",
         "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=54843",
         "sources": [
-          "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560029"
-        ]
+          "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560029",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54843",
+          "https://bomdelab.com/players/54843/"
+        ],
+        "advanced": {
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/54843/"
+          },
+          "rows": [
+            {
+              "season": 2024,
+              "league": "KBO",
+              "fip": "5.46",
+              "k": "17.4%",
+              "bb": "12.5%",
+              "war": "0.04"
+            },
+            {
+              "season": 2026,
+              "league": "KBO",
+              "fip": "5.11",
+              "k": "19.1%",
+              "bb": "12.4%",
+              "war": "1.27"
+            }
+          ],
+          "note": "기본 성적은 KBO 공식 기록, FIP·K%·BB%·WAR·wRC+는 봄데연구소 집계입니다."
+        },
+        "hand": "우완",
+        "arm_slot": "오버핸드",
+        "arm_slot_source": "https://bomdelab.com/players/54843/",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54843",
+        "pitch_mix": {
+          "scope": "2026 KBO 정규시즌 · 전체 타자 상대",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/54843/"
+          },
+          "rows": [
+            {
+              "pitch": "포심",
+              "usage": "45.5%",
+              "velocity": "146.2",
+              "value": "+0.89"
+            },
+            {
+              "pitch": "포크",
+              "usage": "21.2%",
+              "velocity": "134.5",
+              "value": "+0.82"
+            },
+            {
+              "pitch": "슬라이더",
+              "usage": "19.3%",
+              "velocity": "130.0",
+              "value": "-0.78"
+            },
+            {
+              "pitch": "체인지업",
+              "usage": "5.6%",
+              "velocity": "123.3",
+              "value": "+3.00"
+            },
+            {
+              "pitch": "커브",
+              "usage": "5.1%",
+              "velocity": "112.5",
+              "value": "-3.24"
+            },
+            {
+              "pitch": "커터",
+              "usage": "3.2%",
+              "velocity": "140.4",
+              "value": "+1.58"
+            }
+          ],
+          "note": "공개된 구종을 표시했습니다. 반올림이나 소수 구종으로 사용률 합이 100%와 다를 수 있습니다."
+        },
+        "scouting": {
+          "strength": "포크로 헛스윙을 유도하고 좌타자 상대 피OPS .589를 기록",
+          "risk": "볼넷률 12.4%로 주자를 덜 내보내는 것이 과제",
+          "source": "https://bomdelab.com/players/54843/"
+        }
       },
       "f-lotte-03": {
         "native_name": "Elvin Rodríguez",
@@ -10825,7 +10980,8 @@ window.STOVE_DATA = {
           "Cenapec Online(고)"
         ],
         "kbo_teams": [
-          "2026–2027 계약 · 롯데"
+          "롯데 (2026)",
+          "2027 계약 · 롯데"
         ],
         "records": [
           {
@@ -10836,24 +10992,114 @@ window.STOVE_DATA = {
               "G": "29",
               "IP": "159 2/3",
               "ERA": "4.28",
-              "WHIP": "1.33",
               "W": "10",
               "L": "11",
-              "SO": "186",
-              "BB": "56",
               "SV": "0",
-              "HLD": "0"
+              "HLD": "0",
+              "H": "157",
+              "HR": "23",
+              "BB": "56",
+              "SO": "186",
+              "WHIP": "1.33"
             }
           }
         ],
         "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531",
-        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56531",
         "sources": [
           "https://www5.osen.co.kr/article/G1112922176",
-          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531"
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56531",
+          "https://bomdelab.com/players/56531/",
+          "https://www.mlb.com/player/elvin-rodriguez-660730",
+          "https://npb.jp/bis/eng/players/43245157.html"
         ],
         "hand": "우완",
-        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56531"
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56531",
+        "advanced": {
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/56531/"
+          },
+          "rows": [
+            {
+              "season": 2026,
+              "league": "KBO",
+              "fip": "4.18",
+              "k": "26.8%",
+              "bb": "8.1%",
+              "war": "3.96"
+            }
+          ],
+          "note": "기본 성적은 KBO 공식 기록, FIP·K%·BB%·WAR·wRC+는 봄데연구소 집계입니다."
+        },
+        "arm_slot": "쓰리쿼터",
+        "arm_slot_source": "https://bomdelab.com/players/56531/",
+        "pitch_mix": {
+          "scope": "2026 KBO 정규시즌 · 전체 타자 상대",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/56531/"
+          },
+          "rows": [
+            {
+              "pitch": "포심",
+              "usage": "43.9%",
+              "velocity": "152.3",
+              "value": "+0.07"
+            },
+            {
+              "pitch": "스위퍼",
+              "usage": "21.0%",
+              "velocity": "133.7",
+              "value": "+1.78"
+            },
+            {
+              "pitch": "커터",
+              "usage": "16.7%",
+              "velocity": "143.2",
+              "value": "-0.12"
+            },
+            {
+              "pitch": "커브",
+              "usage": "11.9%",
+              "velocity": "131.3",
+              "value": "-1.70"
+            },
+            {
+              "pitch": "체인지업",
+              "usage": "4.9%",
+              "velocity": "138.6",
+              "value": "-1.86"
+            },
+            {
+              "pitch": "투심",
+              "usage": "1.6%",
+              "velocity": "151.4",
+              "value": "-3.53"
+            }
+          ],
+          "note": "공개된 구종을 표시했습니다. 반올림이나 소수 구종으로 사용률 합이 100%와 다를 수 있습니다."
+        },
+        "scouting": {
+          "strength": "스위퍼 헛스윙률 44.5%를 앞세워 186탈삼진을 기록",
+          "risk": "좌타자 상대 피OPS .790으로 우타자 상대(.711)보다 높았음",
+          "source": "https://bomdelab.com/players/56531/"
+        },
+        "career": [
+          "디트로이트 타이거스",
+          "탬파베이 레이스",
+          "도쿄 야쿠르트 스왈로스",
+          "밀워키 브루어스"
+        ],
+        "videos": [
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000080499",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260328154708/thumbnail/SB0000080499.jpg",
+            "title": "로드리게스 KBO 데뷔전 5이닝 무실점",
+            "channel": "TVING"
+          }
+        ]
       },
       "f-lotte-04": {
         "native_name": "Jeremy Beasley",
@@ -10864,7 +11110,8 @@ window.STOVE_DATA = {
           "Clemson(대)"
         ],
         "kbo_teams": [
-          "2026–2027 계약 · 롯데"
+          "롯데 (2026)",
+          "2027 계약 · 롯데"
         ],
         "records": [
           {
@@ -10875,24 +11122,115 @@ window.STOVE_DATA = {
               "G": "27",
               "IP": "147",
               "ERA": "4.96",
-              "WHIP": "1.41",
               "W": "10",
               "L": "8",
-              "SO": "159",
-              "BB": "44",
               "SV": "0",
-              "HLD": "0"
+              "HLD": "0",
+              "H": "164",
+              "HR": "13",
+              "BB": "44",
+              "SO": "159",
+              "WHIP": "1.41"
             }
           }
         ],
         "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523",
-        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56523",
         "sources": [
           "https://www5.osen.co.kr/article/G1112922176",
-          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523"
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56523",
+          "https://bomdelab.com/players/56523/",
+          "https://www.mlb.com/player/jeremy-beasley-676886",
+          "https://npb.jp/bis/eng/players/03905157.html",
+          "https://www.mlb.com/press-release/pirates-acquire-pitcher-jeremy-beasley-from-toronto"
         ],
         "hand": "우완",
-        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56523"
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56523",
+        "advanced": {
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/56523/"
+          },
+          "rows": [
+            {
+              "season": 2026,
+              "league": "KBO",
+              "fip": "3.66",
+              "k": "24.1%",
+              "bb": "6.7%",
+              "war": "2.74"
+            }
+          ],
+          "note": "기본 성적은 KBO 공식 기록, FIP·K%·BB%·WAR·wRC+는 봄데연구소 집계입니다."
+        },
+        "arm_slot": "사이드암",
+        "arm_slot_source": "https://bomdelab.com/players/56523/",
+        "pitch_mix": {
+          "scope": "2026 KBO 정규시즌 · 전체 타자 상대",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/56523/"
+          },
+          "rows": [
+            {
+              "pitch": "포심",
+              "usage": "32.7%",
+              "velocity": "151.1",
+              "value": "-1.72"
+            },
+            {
+              "pitch": "스위퍼",
+              "usage": "29.7%",
+              "velocity": "134.5",
+              "value": "+1.31"
+            },
+            {
+              "pitch": "커터",
+              "usage": "19.4%",
+              "velocity": "143.6",
+              "value": "+2.02"
+            },
+            {
+              "pitch": "포크",
+              "usage": "11.7%",
+              "velocity": "140.5",
+              "value": "-1.17"
+            },
+            {
+              "pitch": "투심",
+              "usage": "3.6%",
+              "velocity": "149.7",
+              "value": "-1.86"
+            },
+            {
+              "pitch": "슬라이더",
+              "usage": "2.4%",
+              "velocity": "133.3",
+              "value": "+2.83"
+            }
+          ],
+          "note": "공개된 구종을 표시했습니다. 반올림이나 소수 구종으로 사용률 합이 100%와 다를 수 있습니다."
+        },
+        "scouting": {
+          "strength": "스위퍼와 커터로 우타자에게 피OPS .642를 기록",
+          "risk": "좌타자 상대 피OPS .819로 좌우 성적 차이가 큼",
+          "source": "https://bomdelab.com/players/56523/"
+        },
+        "career": [
+          "애리조나 다이아몬드백스",
+          "토론토 블루제이스",
+          "피츠버그 산하 마이너리그",
+          "한신 타이거스"
+        ],
+        "videos": [
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000106191",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260614174359/thumbnail/SB0000106191.jpg",
+            "title": "비슬리, LG전 탈삼진으로 무실점 이닝",
+            "channel": "TVING"
+          }
+        ]
       },
       "f-kia-02": {
         "native_name": "James Naile",
@@ -10909,20 +11247,20 @@ window.STOVE_DATA = {
         "kbo_teams": [
           "2024–2027 계약 · KIA"
         ],
-        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=54640",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54640",
         "records": [
           {
             "season": "2026",
             "league": "KBO",
             "team": "KIA",
             "stats": {
-              "ERA": "3.49",
               "G": "31",
+              "IP": "183",
+              "ERA": "3.49",
               "W": "13",
               "L": "7",
               "SV": "0",
               "HLD": "0",
-              "IP": "183",
               "H": "175",
               "HR": "13",
               "BB": "38",
@@ -10935,13 +11273,13 @@ window.STOVE_DATA = {
             "league": "KBO",
             "team": "KIA",
             "stats": {
-              "ERA": "2.25",
               "G": "27",
+              "IP": "164 1/3",
+              "ERA": "2.25",
               "W": "8",
               "L": "4",
               "SV": "0",
               "HLD": "0",
-              "IP": "164 1/3",
               "H": "135",
               "HR": "6",
               "BB": "41",
@@ -10954,13 +11292,13 @@ window.STOVE_DATA = {
             "league": "KBO",
             "team": "KIA",
             "stats": {
-              "ERA": "2.53",
               "G": "26",
+              "IP": "149 1/3",
+              "ERA": "2.53",
               "W": "12",
               "L": "5",
               "SV": "0",
               "HLD": "0",
-              "IP": "149 1/3",
               "H": "154",
               "HR": "11",
               "BB": "35",
@@ -10975,7 +11313,100 @@ window.STOVE_DATA = {
           "https://www.yna.co.kr/view/AKR20261211105400007",
           "https://www.mt.co.kr/sports/2026/12/11/202612111403776945O",
           "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=54640",
-          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54640"
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54640",
+          "https://bomdelab.com/players/54640/",
+          "https://www.fnnews.com/news/202411261540311858"
+        ],
+        "advanced": {
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/54640/"
+          },
+          "rows": [
+            {
+              "season": 2024,
+              "league": "KBO",
+              "fip": "3.71",
+              "k": "21.5%",
+              "bb": "5.5%",
+              "war": "4.08"
+            },
+            {
+              "season": 2025,
+              "league": "KBO",
+              "fip": "3.12",
+              "k": "22.9%",
+              "bb": "6.2%",
+              "war": "6.40"
+            },
+            {
+              "season": 2026,
+              "league": "KBO",
+              "fip": "3.72",
+              "k": "20.5%",
+              "bb": "5.0%",
+              "war": "5.42"
+            }
+          ],
+          "note": "기본 성적은 KBO 공식 기록, FIP·K%·BB%·WAR·wRC+는 봄데연구소 집계입니다."
+        },
+        "arm_slot": "사이드암",
+        "arm_slot_source": "https://bomdelab.com/players/54640/",
+        "pitch_mix": {
+          "scope": "2026 KBO 정규시즌 · 전체 타자 상대",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/54640/"
+          },
+          "rows": [
+            {
+              "pitch": "투심",
+              "usage": "32.9%",
+              "velocity": "146.6",
+              "value": "+0.77"
+            },
+            {
+              "pitch": "스위퍼",
+              "usage": "30.8%",
+              "velocity": "132.5",
+              "value": "+1.89"
+            },
+            {
+              "pitch": "커터",
+              "usage": "20.1%",
+              "velocity": "141.3",
+              "value": "+1.15"
+            },
+            {
+              "pitch": "체인지업",
+              "usage": "12.3%",
+              "velocity": "138.2",
+              "value": "-1.04"
+            },
+            {
+              "pitch": "포심",
+              "usage": "3.7%",
+              "velocity": "146.2",
+              "value": "-1.79"
+            }
+          ],
+          "note": "공개된 구종을 표시했습니다. 반올림이나 소수 구종으로 사용률 합이 100%와 다를 수 있습니다."
+        },
+        "scouting": {
+          "strength": "투심·스위퍼·커터로 183이닝을 소화하고 볼넷률 5.0%를 기록",
+          "risk": "체인지업은 피OPS .808로 주력 변화구보다 결과가 좋지 않았음",
+          "source": "https://bomdelab.com/players/54640/"
+        },
+        "videos": [
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000083823",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260410200652/thumbnail/SB0000083823.jpg",
+            "title": "네일의 한화전 2타자 연속 탈삼진",
+            "channel": "TVING"
+          }
+        ],
+        "awards": [
+          "2024 KBO 평균자책점상"
         ]
       },
       "f-kia-03": {
@@ -10993,20 +11424,20 @@ window.STOVE_DATA = {
         "kbo_teams": [
           "2025–2027 계약 · KIA"
         ],
-        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55633",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55633",
         "records": [
           {
             "season": "2026",
             "league": "KBO",
             "team": "KIA",
             "stats": {
-              "ERA": "3.13",
               "G": "30",
+              "IP": "178",
+              "ERA": "3.13",
               "W": "11",
               "L": "10",
               "SV": "0",
               "HLD": "0",
-              "IP": "178",
               "H": "130",
               "HR": "14",
               "BB": "62",
@@ -11019,13 +11450,13 @@ window.STOVE_DATA = {
             "league": "KBO",
             "team": "KIA",
             "stats": {
-              "ERA": "3.62",
               "G": "26",
+              "IP": "149",
+              "ERA": "3.62",
               "W": "11",
               "L": "7",
               "SV": "0",
               "HLD": "0",
-              "IP": "149",
               "H": "125",
               "HR": "8",
               "BB": "47",
@@ -11040,7 +11471,100 @@ window.STOVE_DATA = {
           "https://www.yna.co.kr/view/AKR20261211105400007",
           "https://www.mt.co.kr/sports/2026/12/11/202612111403776945O",
           "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55633",
-          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55633"
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55633",
+          "https://bomdelab.com/players/55633/"
+        ],
+        "advanced": {
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/55633/"
+          },
+          "rows": [
+            {
+              "season": 2025,
+              "league": "KBO",
+              "fip": "2.90",
+              "k": "27.3%",
+              "bb": "7.6%",
+              "war": "3.57"
+            },
+            {
+              "season": 2026,
+              "league": "KBO",
+              "fip": "3.71",
+              "k": "25.1%",
+              "bb": "8.6%",
+              "war": "5.76"
+            }
+          ],
+          "note": "기본 성적은 KBO 공식 기록, FIP·K%·BB%·WAR·wRC+는 봄데연구소 집계입니다."
+        },
+        "arm_slot": "사이드암",
+        "arm_slot_source": "https://bomdelab.com/players/55633/",
+        "pitch_mix": {
+          "scope": "2026 KBO 정규시즌 · 전체 타자 상대",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/55633/"
+          },
+          "rows": [
+            {
+              "pitch": "포심",
+              "usage": "45.2%",
+              "velocity": "149.4",
+              "value": "+2.22"
+            },
+            {
+              "pitch": "슬라이더",
+              "usage": "28.8%",
+              "velocity": "134.3",
+              "value": "+0.89"
+            },
+            {
+              "pitch": "체인지업",
+              "usage": "11.3%",
+              "velocity": "138.4",
+              "value": "+0.66"
+            },
+            {
+              "pitch": "커브",
+              "usage": "5.9%",
+              "velocity": "129.3",
+              "value": "+0.72"
+            },
+            {
+              "pitch": "투심",
+              "usage": "4.5%",
+              "velocity": "149.7",
+              "value": "-1.02"
+            },
+            {
+              "pitch": "커터",
+              "usage": "3.1%",
+              "velocity": "144.7",
+              "value": "+1.28"
+            },
+            {
+              "pitch": "스위퍼",
+              "usage": "1.2%",
+              "velocity": "134.1",
+              "value": "+1.16"
+            }
+          ],
+          "note": "공개된 구종을 표시했습니다. 반올림이나 소수 구종으로 사용률 합이 100%와 다를 수 있습니다."
+        },
+        "scouting": {
+          "strength": "포심과 슬라이더를 앞세워 2026년 180탈삼진을 기록",
+          "risk": "좌타자 상대 볼넷률 10.6%로 우타자 상대(6.2%)보다 높았음",
+          "source": "https://bomdelab.com/players/55633/"
+        },
+        "videos": [
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000161852",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261101164256/thumbnail/SB0000161852.jpg",
+            "title": "올러 선발 · KIA-삼성 플레이오프 5차전 하이라이트",
+            "channel": "TVING"
+          }
         ]
       },
       "f-kia-04": {
@@ -11065,19 +11589,17 @@ window.STOVE_DATA = {
             "league": "KBO",
             "team": "KIA",
             "stats": {
-              "AVG": "0.327",
               "G": "99",
               "PA": "431",
-              "AB": "401",
-              "H": "131",
-              "2B": "32",
-              "HR": "21",
-              "RBI": "88",
-              "BB": "20",
-              "SO": "63",
-              "SB": "1",
+              "AVG": "0.327",
               "OBP": "0.364",
               "SLG": "0.564",
+              "H": "131",
+              "HR": "21",
+              "RBI": "88",
+              "SB": "1",
+              "BB": "20",
+              "SO": "63",
               "OPS": "0.928"
             }
           }
@@ -11088,7 +11610,42 @@ window.STOVE_DATA = {
           "https://www.yna.co.kr/view/AKR20261211105400007",
           "https://www.mt.co.kr/sports/2026/12/11/202612111403776945O",
           "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=56626",
-          "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=56626"
+          "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=56626",
+          "https://bomdelab.com/players/56626/"
+        ],
+        "advanced": {
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/56626/"
+          },
+          "rows": [
+            {
+              "season": 2026,
+              "league": "KBO",
+              "wrc": "143",
+              "war": "3.05"
+            }
+          ],
+          "note": "기본 성적은 KBO 공식 기록, FIP·K%·BB%·WAR·wRC+는 봄데연구소 집계입니다."
+        },
+        "throw_bat": "우투좌타",
+        "scouting": {
+          "strength": "KBO 첫해 타율 .327과 21홈런으로 컨택과 장타를 함께 보여줌",
+          "risk": "볼넷 20개로, 안타가 줄어들 때 출루를 유지할 수 있을지가 관건",
+          "source": "https://bomdelab.com/players/56626/"
+        },
+        "videos": [
+          {
+            "id": "lK8w3ztvS0A",
+            "title": "카스트로의 시즌 19호 3점 홈런",
+            "channel": "KBO"
+          },
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000132768",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260826202530/thumbnail/SB0000132768.jpg",
+            "title": "카스트로의 롯데전 투런 홈런",
+            "channel": "TVING"
+          }
         ]
       }
     },

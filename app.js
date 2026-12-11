@@ -559,6 +559,10 @@
     k: "상대 타석당 탈삼진 비율",
     bb: "상대 타석당 볼넷 비율",
   };
+  const foreignMetrics = {
+    hitter: [["G", "경기"], ["PA", "타석"], ["AVG", "타율"], ["OBP", "출루율"], ["SLG", "장타율"], ["OPS", "OPS"], ["HR", "홈런"], ["RBI", "타점"], ["SB", "도루"], ["wrc", "wRC+"], ["war", "WAR"]],
+    pitcher: [["G", "등판"], ["IP", "이닝"], ["ERA", "평균자책"], ["WHIP", "WHIP"], ["W", "승"], ["L", "패"], ["SO", "탈삼진"], ["BB", "볼넷"], ["SV", "세이브"], ["HLD", "홀드"], ["fip", "FIP"], ["k", "K%"], ["bb", "BB%"], ["war", "WAR"]],
+  };
   function metricHeading([key, label]) {
     return `<th scope="col">${metricDescriptions[key] ? `<abbr title="${metricDescriptions[key]}">${esc(label)}</abbr>` : esc(label)}</th>`;
   }
@@ -896,14 +900,26 @@
     ${articles.length ? `<section class="profile-section profile-wide"><h3 id="profile-related-articles" tabindex="-1">관련 기사</h3><ul class="profile-articles">${articles.map(article => `<li><a href="${safeUrl(article.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(article.publisher)} · ${esc(article.date)}</span><strong>${articleTitle(article.title)}</strong></a></li>`).join("")}</ul></section>` : ""}
     ${discussionPanel(player)}`;
   }
+  function foreignVideo(video) {
+    const id = video.id;
+    if (typeof id === "string" && /^[\w-]{11}$/.test(id)) {
+      return {...video, href: `https://www.youtube.com/watch?v=${id}`, thumbnail: `https://i.ytimg.com/vi/${id}/mqdefault.jpg`};
+    }
+    if (/^https:\/\/www\.tving\.com\/(?:sports\/contents|contents\/sports)\/SB\d+$/.test(video.url)
+        && /^https:\/\/image\.tving\.com\/ntgs\/sports\/kbo\/clip\/\d+\/thumbnail\/SB\d+\.jpg$/.test(video.thumbnail)) {
+      return {...video, href: video.url};
+    }
+    return null;
+  }
   function foreignProfile(player) {
     const team = data.teams.find(team => team.key === player.team_key);
     const detail = data.foreign.details?.[player.id] || {};
     const kind = player.position === "투수" ? "pitcher" : "hitter";
     const rows = foreignSeasons(detail);
     const scope = rows[0]?.league === "KBO" ? "KBO 정규시즌 기록" : "해외 정규시즌 기록";
-    const metrics = metricsFor(kind, rows.map(row => row.stats));
-    const videos = (detail.videos || []).filter(video => /^[\w-]{11}$/.test(video.id)).slice(0, 3);
+    const metrics = foreignMetrics[kind].filter(([key]) => rows.some(({stats}) =>
+      stats[key] != null && stats[key] !== "" && stats[key] !== "—"));
+    const videos = (detail.videos || []).map(foreignVideo).filter(Boolean).slice(0, 3);
     const source = safeUrl(player.contract?.source_url || player.source_url);
     const announcement = player.contract_status === "confirmed" && source !== "#"
       ? profileAnnouncement(player, "계약 확정", source, player.source_title || `${player.full_name} 계약 발표`)
@@ -925,7 +941,6 @@
         ...(kind === "pitcher" ? [["profile-pitch-mix", "구종 구성"]] : []),
         ...(videos.length ? [["profile-videos", kind === "pitcher" ? "투구 영상" : "타격 영상"]] : []),
       ])}
-    </div>
     ${announcement}
     <div class="profile-grid">
       <div class="profile-stats">
@@ -938,10 +953,11 @@
             <tbody>${rows.map(row => `<tr><th scope="row">${esc(row.season)}</th><td>${esc([row.league, row.team].filter(Boolean).join(" · "))}</td>${metrics.map(([key]) => `<td>${esc(row.stats[key] ?? "—")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
             : '<p class="profile-muted">확인된 시즌별 기록 없음</p>'}
           ${detail.coverage_note ? `<p class="profile-muted profile-coverage">${esc(detail.coverage_note)}</p>` : ""}
+          ${detail.advanced?.note ? `<p class="profile-muted profile-coverage">${esc(detail.advanced.note)}</p>` : ""}
         </section>
         ${kind === "pitcher" ? profilePitchMix(detail) : ""}
         <section class="profile-section"><h3 id="profile-videos" tabindex="-1">${kind === "pitcher" ? "투구 영상" : "타격 영상"}</h3>
-          ${videos.length ? `<ul class="profile-videos">${videos.map(video => `<li><a href="https://www.youtube.com/watch?v=${video.id}" target="_blank" rel="noopener noreferrer"><span class="profile-video-thumb"><img src="https://i.ytimg.com/vi/${video.id}/mqdefault.jpg" loading="lazy" alt=""><span aria-hidden="true">▶</span></span><strong>${esc(video.title)}</strong><small>${esc(video.channel || "YouTube")}</small></a></li>`).join("")}</ul>`
+          ${videos.length ? `<ul class="profile-videos">${videos.map(video => `<li><a href="${esc(video.href)}" target="_blank" rel="noopener noreferrer"><span class="profile-video-thumb"><img src="${esc(video.thumbnail)}" loading="lazy" alt=""><span aria-hidden="true">▶</span></span><strong>${esc(video.title)}</strong><small>${esc(video.channel || "YouTube")}</small></a></li>`).join("")}</ul>`
             : '<p class="profile-muted">확인된 하이라이트 영상 없음</p>'}
         </section>
       </div>
