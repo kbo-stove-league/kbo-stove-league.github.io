@@ -82,6 +82,12 @@ window.STOVE_DATA = {
       "url": "https://tigers.co.kr/contents/press/1043166",
       "image": "assets/fa-announcements/p-0013.webp",
       "credit": "KIA 타이거즈 공식 발표 사진"
+    },
+    "p-0021": {
+      "headline": "박상원 한화 잔류 · 2+2년 최대 27억 원",
+      "url": "https://www.yna.co.kr/view/AKR20261211151200007",
+      "image": "assets/fa-announcements/p-0021.webp",
+      "credit": "한화 이글스 제공 · 연합뉴스 게재"
     }
   },
   "fa_source": {
@@ -155,14 +161,14 @@ window.STOVE_DATA = {
     }
   ],
   "fa_status": {
-    "checked_on": "2026-12-10",
+    "checked_on": "2026-12-11",
     "grade_source_url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
-    "updated_at": "2026-12-10T14:40:41+09:00"
+    "updated_at": "2026-12-11T21:01:20+09:00"
   },
   "fa_watch": {
     "checked_on": "2026-12-11",
-    "as_of": "2026-12-11T16:47:52+09:00",
-    "updated_at": "2026-12-11T16:47:52+09:00",
+    "as_of": "2026-12-11T21:01:20+09:00",
+    "updated_at": "2026-12-11T21:01:20+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
@@ -489,49 +495,6 @@ window.STOVE_DATA = {
         },
         "contact_team_keys": [
           "kt"
-        ]
-      },
-      {
-        "player_id": "p-0021",
-        "sources": [
-          {
-            "tier": "reported",
-            "title": "한화, 박상원 잔류 여부에 관심",
-            "source_name": "대전MBC",
-            "reporter": "이교선",
-            "published_on": "2026-12-07",
-            "summary": "대전MBC는 원태인·구자욱 계약 뒤 한화 불펜을 맡아 온 박상원의 잔류 여부를 주목했다. 계약 조건과 체결 발표는 확인되지 않았다.",
-            "url": "https://tjmbc.co.kr/NewsArticle/877338",
-            "team_key": "hanwha",
-            "team_context": "잔류 여부 주목",
-            "verified_public_at": "2026-12-07T21:50:46+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "한화, 박상원과 최재훈의 잔류 협상 진행",
-            "source_name": "엑스포츠뉴스",
-            "published_on": "2026-11-26",
-            "summary": "한화가 외부 영입보다 내부 FA 협상을 우선하고 있다고 보도했다.",
-            "url": "https://www.xportsnews.com/article/2223026",
-            "team_key": "hanwha",
-            "team_context": "잔류 협상"
-          },
-          {
-            "tier": "reported",
-            "title": "한화 단장, 박상원 등 내부 FA 우선",
-            "source_name": "스포츠동아",
-            "published_on": "2026-11-19",
-            "summary": "석장현 단장이 내부 자원의 잔류를 우선 고려한다는 방침을 밝혔다.",
-            "url": "https://sports.donga.com/sports/article/all/20261119/135051214/1",
-            "team_key": "hanwha",
-            "team_context": "잔류 추진"
-          }
-        ],
-        "team_labels": {
-          "hanwha": "잔류 여부 주목"
-        },
-        "contact_team_keys": [
-          "hanwha"
         ]
       },
       {
@@ -1181,10 +1144,17 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0021.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=67703",
       "grade": "A",
-      "contract_status": "pending",
+      "contract_status": "retained",
       "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_source_url": "https://www.yna.co.kr/view/AKR20261211151200007",
+      "current_contract": {
+        "term": "2+2년",
+        "total_won": 2700000000,
+        "signing_bonus_won": 400000000,
+        "salary_total_won": 1300000000,
+        "options_won": 1000000000,
+        "max_total": true
+      },
       "position": "투수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=67703",
       "position_detail": "2026 KBO 정규시즌 한화 투수 56경기, 50 2/3이닝"
@@ -4611,6 +4581,21 @@ window.STOVE_DATA = {
         "p-0017"
       ],
       "articles": [
+        {
+          "title": "한화, 박상원과 2+2년 최대 27억 원에 FA 계약",
+          "publisher": "연합뉴스",
+          "reporter": "장현구",
+          "date": "2026-12-11",
+          "url": "https://www.yna.co.kr/view/AKR20261211151200007",
+          "tier": "official"
+        },
+        {
+          "title": "박상원 한화 잔류 · 구단 계약 발표",
+          "publisher": "MK스포츠",
+          "date": "2026-12-11",
+          "url": "https://www.mksports.co.kr/news/breaking-news/12232159",
+          "tier": "official"
+        },
         {
           "title": "한화, 박상원 잔류 여부에 관심",
           "publisher": "대전MBC",
