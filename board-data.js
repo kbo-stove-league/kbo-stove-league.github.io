@@ -166,9 +166,9 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-11T21:01:20+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-11",
-    "as_of": "2026-12-11T21:01:20+09:00",
-    "updated_at": "2026-12-11T21:01:20+09:00",
+    "checked_on": "2026-12-12",
+    "as_of": "2026-12-12T14:23:49+09:00",
+    "updated_at": "2026-12-12T14:23:49+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
@@ -289,6 +289,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0012",
         "sources": [
+          {
+            "team_key": "lg",
+            "tier": "reported",
+            "published_on": "2026-12-12",
+            "published_at": "2026-12-12T05:11:00+09:00",
+            "source_name": "OSEN",
+            "reporter": "한용섭",
+            "team_context": "조건 제시 · 답변 대기",
+            "title": "LG, 박동원 측과 만나 구체적인 FA 계약 조건 제시",
+            "summary": "OSEN은 LG가 박동원 측에 구체적인 계약안을 전달했다고 보도했다. 계약 성사나 다른 구단의 접촉은 확인되지 않았다.",
+            "url": "https://www4.osen.co.kr/article/G1112922394"
+          },
           {
             "tier": "reported",
             "title": "LG, 박동원에게 계약 금액 제시하고 답변 대기",
@@ -458,6 +470,18 @@ window.STOVE_DATA = {
         "player_id": "p-0006",
         "sources": [
           {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-12",
+            "published_at": "2026-12-12T06:15:00+09:00",
+            "source_name": "뉴스1",
+            "reporter": "권혁준",
+            "team_context": "내부 FA 우선",
+            "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+            "summary": "뉴스1은 KT가 내부 FA 6명의 잔류에 집중하면서도 과도한 지출은 피하는 기조라고 전했다. 선수별 합의나 계약 조건은 공개되지 않았다.",
+            "url": "https://www.news1.kr/sports/baseball/6384359"
+          },
+          {
             "title": "KT, 내부 FA 6명과 순차 면담",
             "source_name": "스포츠서울",
             "reporter": "김동영",
@@ -491,7 +515,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "구단 순차 면담"
+          "kt": "내부 FA 우선"
         },
         "contact_team_keys": [
           "kt"
@@ -599,6 +623,18 @@ window.STOVE_DATA = {
         "player_id": "p-0004",
         "sources": [
           {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-12",
+            "published_at": "2026-12-12T06:15:00+09:00",
+            "source_name": "뉴스1",
+            "reporter": "권혁준",
+            "team_context": "내부 FA 우선",
+            "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+            "summary": "뉴스1은 KT가 내부 FA 6명의 잔류에 집중하면서도 과도한 지출은 피하는 기조라고 전했다. 선수별 합의나 계약 조건은 공개되지 않았다.",
+            "url": "https://www.news1.kr/sports/baseball/6384359"
+          },
+          {
             "title": "KT, 내부 FA 6명과 순차 면담",
             "source_name": "스포츠서울",
             "reporter": "김동영",
@@ -624,7 +660,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "구단 순차 면담"
+          "kt": "내부 FA 우선"
         },
         "contact_team_keys": []
       },
@@ -632,6 +668,18 @@ window.STOVE_DATA = {
         "player_id": "p-0005",
         "sources": [
           {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-12",
+            "published_at": "2026-12-12T06:15:00+09:00",
+            "source_name": "뉴스1",
+            "reporter": "권혁준",
+            "team_context": "내부 FA 우선",
+            "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+            "summary": "뉴스1은 KT가 내부 FA 6명의 잔류에 집중하면서도 과도한 지출은 피하는 기조라고 전했다. 선수별 합의나 계약 조건은 공개되지 않았다.",
+            "url": "https://www.news1.kr/sports/baseball/6384359"
+          },
+          {
             "title": "KT, 내부 FA 6명과 순차 면담",
             "source_name": "스포츠서울",
             "reporter": "김동영",
@@ -657,7 +705,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "구단 순차 면담"
+          "kt": "내부 FA 우선"
         },
         "contact_team_keys": []
       },
@@ -665,6 +713,18 @@ window.STOVE_DATA = {
         "player_id": "p-0007",
         "sources": [
           {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-12",
+            "published_at": "2026-12-12T06:15:00+09:00",
+            "source_name": "뉴스1",
+            "reporter": "권혁준",
+            "team_context": "내부 FA 우선",
+            "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+            "summary": "뉴스1은 KT가 내부 FA 6명의 잔류에 집중하면서도 과도한 지출은 피하는 기조라고 전했다. 선수별 합의나 계약 조건은 공개되지 않았다.",
+            "url": "https://www.news1.kr/sports/baseball/6384359"
+          },
+          {
             "title": "KT, 내부 FA 6명과 순차 면담",
             "source_name": "스포츠서울",
             "reporter": "김동영",
@@ -690,7 +750,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "구단 순차 면담"
+          "kt": "내부 FA 우선"
         },
         "contact_team_keys": []
       },
@@ -698,6 +758,18 @@ window.STOVE_DATA = {
         "player_id": "p-0008",
         "sources": [
           {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-12",
+            "published_at": "2026-12-12T06:15:00+09:00",
+            "source_name": "뉴스1",
+            "reporter": "권혁준",
+            "team_context": "내부 FA 우선",
+            "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+            "summary": "뉴스1은 KT가 내부 FA 6명의 잔류에 집중하면서도 과도한 지출은 피하는 기조라고 전했다. 선수별 합의나 계약 조건은 공개되지 않았다.",
+            "url": "https://www.news1.kr/sports/baseball/6384359"
+          },
+          {
             "title": "KT, 내부 FA 6명과 순차 면담",
             "source_name": "스포츠서울",
             "reporter": "김동영",
@@ -723,7 +795,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "구단 순차 면담"
+          "kt": "내부 FA 우선"
         },
         "contact_team_keys": []
       },
@@ -731,6 +803,18 @@ window.STOVE_DATA = {
         "player_id": "p-0009",
         "sources": [
           {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-12",
+            "published_at": "2026-12-12T06:15:00+09:00",
+            "source_name": "뉴스1",
+            "reporter": "권혁준",
+            "team_context": "내부 FA 우선",
+            "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+            "summary": "뉴스1은 KT가 내부 FA 6명의 잔류에 집중하면서도 과도한 지출은 피하는 기조라고 전했다. 선수별 합의나 계약 조건은 공개되지 않았다.",
+            "url": "https://www.news1.kr/sports/baseball/6384359"
+          },
+          {
             "title": "KT, 내부 FA 6명과 순차 면담",
             "source_name": "스포츠서울",
             "reporter": "김동영",
@@ -756,7 +840,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "구단 순차 면담"
+          "kt": "내부 FA 우선"
         },
         "contact_team_keys": []
       },
@@ -1825,6 +1909,15 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+          "publisher": "뉴스1",
+          "reporter": "권혁준",
+          "date": "2026-12-12",
+          "published_at": "2026-12-12T06:15:00+09:00",
+          "url": "https://www.news1.kr/sports/baseball/6384359",
+          "tier": "reported"
+        },
+        {
           "title": "KT 단장, 내부 FA 6명과 순차적으로 만나는 중",
           "publisher": "스포티비뉴스",
           "reporter": "최원영",
@@ -2025,6 +2118,15 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+          "publisher": "뉴스1",
+          "reporter": "권혁준",
+          "date": "2026-12-12",
+          "published_at": "2026-12-12T06:15:00+09:00",
+          "url": "https://www.news1.kr/sports/baseball/6384359",
+          "tier": "reported"
+        },
+        {
           "title": "KT 단장, 내부 FA 6명과 순차적으로 만나는 중",
           "publisher": "스포티비뉴스",
           "reporter": "최원영",
@@ -2205,6 +2307,15 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+          "publisher": "뉴스1",
+          "reporter": "권혁준",
+          "date": "2026-12-12",
+          "published_at": "2026-12-12T06:15:00+09:00",
+          "url": "https://www.news1.kr/sports/baseball/6384359",
+          "tier": "reported"
+        },
+        {
           "date": "2026-11-26",
           "publisher": "스포티비뉴스",
           "title": "KT, 내부 FA 6명 협상에 집중",
@@ -2353,6 +2464,15 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+          "publisher": "뉴스1",
+          "reporter": "권혁준",
+          "date": "2026-12-12",
+          "published_at": "2026-12-12T06:15:00+09:00",
+          "url": "https://www.news1.kr/sports/baseball/6384359",
+          "tier": "reported"
+        },
+        {
           "title": "KT 단장, 내부 FA 6명과 순차적으로 만나는 중",
           "publisher": "스포티비뉴스",
           "reporter": "최원영",
@@ -2488,6 +2608,15 @@ window.STOVE_DATA = {
         "c-76290"
       ],
       "articles": [
+        {
+          "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+          "publisher": "뉴스1",
+          "reporter": "권혁준",
+          "date": "2026-12-12",
+          "published_at": "2026-12-12T06:15:00+09:00",
+          "url": "https://www.news1.kr/sports/baseball/6384359",
+          "tier": "reported"
+        },
         {
           "title": "KT 단장, 내부 FA 6명과 순차적으로 만나는 중",
           "publisher": "스포티비뉴스",
@@ -2626,6 +2755,15 @@ window.STOVE_DATA = {
         "p-0011"
       ],
       "articles": [
+        {
+          "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
+          "publisher": "뉴스1",
+          "reporter": "권혁준",
+          "date": "2026-12-12",
+          "published_at": "2026-12-12T06:15:00+09:00",
+          "url": "https://www.news1.kr/sports/baseball/6384359",
+          "tier": "reported"
+        },
         {
           "title": "KT 단장, 내부 FA 6명과 순차적으로 만나는 중",
           "publisher": "스포티비뉴스",
@@ -3090,6 +3228,15 @@ window.STOVE_DATA = {
         "p-0010"
       ],
       "articles": [
+        {
+          "title": "LG, 박동원 측과 만나 구체적인 FA 계약 조건 제시",
+          "publisher": "OSEN",
+          "reporter": "한용섭",
+          "date": "2026-12-12",
+          "published_at": "2026-12-12T05:11:00+09:00",
+          "url": "https://www4.osen.co.kr/article/G1112922394",
+          "tier": "reported"
+        },
         {
           "title": "박동원, LG 안방 보강의 변수로 남아",
           "publisher": "엑스포츠뉴스",
