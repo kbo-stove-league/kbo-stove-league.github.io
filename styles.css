@@ -523,6 +523,7 @@ html:has(.profile-dialog[open]) { background: #080809; }
 .watch-evidence small { margin-inline-start: 6px; color: #51637b; font-size: .75rem; }
 .watch-evidence a { display: block; margin: 4px 0 2px; font-size: 1rem; font-weight: 750; line-height: 1.4; overflow-wrap: anywhere; }
 .watch-evidence p { margin: 4px 0 0; font-size: .9375rem; line-height: 1.5; color: #465971; }
+.watch-evidence .watch-rumor-warning { color: #704313; font-size: .8125rem; font-weight: 650; }
 .watch-team-content { display: flex; flex-direction: column; min-width: 0; }
 .watch-team-list { display: flex; flex-wrap: wrap; gap: 6px; }
 .watch-team { display: grid; grid-template-rows: var(--watch-logo-size) auto; justify-items: center; align-content: center; gap: 5px; flex: 0 0 var(--watch-team-width); min-height: var(--watch-tile-height); width: var(--watch-team-width); padding: 4px 5px; border: 1px solid #dce4ed; border-radius: 5px; background: #fff; color: var(--navy); line-height: 1.2; }
@@ -546,7 +547,7 @@ html:has(.profile-dialog[open]) { background: #080809; }
 .evidence-kind[data-tier="official"] { border-color: #102540; background: #102540; color: #fff; }
 .evidence-kind[data-tier="reported"] { border-color: #315b8b; background: #315b8b; color: #fff; }
 .evidence-kind[data-tier="video"] { border-color: #527399; }
-.evidence-kind[data-tier="community"] { border-color: #97a1af; color: #526176; }
+.evidence-kind[data-tier="community"] { background: #fff3dc; border-color: #e2c28d; color: #704313; }
 .confirmed-list { display: grid; list-style: none; padding: 0; margin: 0; }
 .confirmed-team { display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: center; gap: 10px; min-height: 42px; padding: 4px 9px; border-bottom: 1px solid var(--line); }
 .confirmed-team.has-contracts { min-height: 76px; padding-block: 8px; }

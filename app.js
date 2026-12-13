@@ -201,7 +201,7 @@
     return `<h1 class="sr-only">${data.fa_year} FA 승인선수 명단</h1>
       <div class="approval-grid">${teams.map(team => `<section class="approval-team" data-team="${esc(team.key)}" data-count="${team.players.length}" style="--approval-count:${team.players.length}" tabindex="-1" aria-label="${esc(team.label)} 승인 선수 ${team.players.length}명"><h2>${teamLogo(team)}</h2><div class="approval-players">${team.players.map(player => approvalCard(player)).join("")}</div></section>`).join("")}</div>`;
   }
-  const evidenceLabels = {official: "공식 발표", reported: "취재 보도", video: "영상 전언", community: "커뮤니티 제보 · 미검증"};
+  const evidenceLabels = {official: "공식 발표", reported: "취재 보도", video: "영상 전언", community: "썰"};
   const evidenceChip = (tier, label = evidenceLabels[tier] || "출처") => `<span class="evidence-kind" data-tier="${esc(tier)}">${esc(label)}</span>`;
   function articleTitle(title) {
     return `<span class="article-title"><span class="article-icon" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11v10a2 2 0 0 1-2 2H5m0-12v12m0 0H4a2 2 0 0 1-2-2V7h3m3 0h5m-5 3h5m-5 3h4"/></svg></span><span class="article-title-text">${esc(title)}</span></span>`;
@@ -222,10 +222,11 @@
     const sources = item.sources.filter(source => safeUrl(source.url) !== "#" && source.tier in watchTierPriority);
     const storyTime = source => source.published_at || source.verified_public_at || source.published_on;
     const cutoff = data.fa_watch?.recent_since;
+    const isCommunity = source => source.tier === "community";
     const isRecentReport = source => watchTierPriority[source.tier] >= watchTierPriority.reported
       && (!cutoff || storyTime(source) >= cutoff);
     const freshReports = sources.filter(isRecentReport);
-    const latestReport = sources.map(storyTime).filter(Boolean).sort().at(-1) || "";
+    const latestReport = sources.filter(source => !isCommunity(source)).map(storyTime).filter(Boolean).sort().at(-1) || "";
     sources.sort((a, b) => Number(isRecentReport(b)) - Number(isRecentReport(a))
       || watchTierPriority[b.tier] - watchTierPriority[a.tier]
       || storyTime(b).localeCompare(storyTime(a)));
@@ -234,16 +235,23 @@
       if (!team) continue;
       if (!groups.has(team.key)) groups.set(team.key, []);
       const stories = groups.get(team.key);
-      if (stories.length < 2 && !stories.some(story => story.url === source.url)) stories.push(source);
+      if (!stories.some(story => story.url === source.url)) stories.push(source);
     }
-    const links = [...groups].filter(([, stories]) => stories.length).map(([key, stories]) => ({
-      team: data.teams.find(team => team.key === key),
-      id: `watch-${player.id}-${key}`,
-      label: isRecentReport(stories[0])
-        ? (item.team_labels?.[key] || stories[0].team_context || evidenceLabels[stories[0].tier])
-        : "이전 보도",
-      stories: stories.some(isRecentReport) ? stories.filter(isRecentReport) : stories.slice(0, 1),
-    }));
+    const links = [...groups].map(([key, stories]) => {
+      const coverage = stories.filter(story => !isCommunity(story));
+      const recent = coverage.filter(isRecentReport).slice(0, 2);
+      const rumor = stories.find(story => isCommunity(story) && (!cutoff || storyTime(story) >= cutoff));
+      const visible = recent.length ? recent : coverage.slice(0, 1);
+      let label = coverage.length ? "이전 보도" : "썰 · 미확인";
+      if (recent.length) label = item.team_labels?.[key] || recent[0].team_context || evidenceLabels[recent[0].tier];
+      return {
+        team: data.teams.find(team => team.key === key),
+        id: `watch-${player.id}-${key}`,
+        label,
+        hasCoverage: Boolean(coverage.length),
+        stories: rumor ? [...visible, rumor] : visible,
+      };
+    }).filter(link => link.stories.length);
     if (!links.length) return null;
     const contactCount = links.filter(({team}) => item.contact_team_keys?.includes(team.key)).length;
     const html = `<article class="watch-card${links.length < 3 ? " watch-card-compact" : ""}" data-team="${esc(player.team_key)}">
@@ -256,9 +264,11 @@
           ${evidenceChip(story.tier, story.tier === "reported" ? story.team_context : undefined)}<small>${esc(story.source_name)}${story.reporter ? ` ${esc(story.reporter)} 기자` : ""} · ${esc(story.published_on)}${story.published_at ? ` ${esc(story.published_at.slice(11, 16))}` : ""}</small>
           <a href="${safeUrl(story.url)}" target="_blank" rel="noopener noreferrer">${articleTitle(story.title)}</a>
           ${story.summary ? `<p>${esc(story.summary)}</p>` : ""}
+          ${isCommunity(story) ? `<p class="watch-rumor-warning">신뢰도 낮음 · 커뮤니티에서 나온 미확인 정보입니다.</p>` : ""}
         </li>`).join("")}</ul>`).join("")}
       </div></article>`;
-    return {contactCount, teamCount: links.length, hasRecentReport: freshReports.length > 0, latestReport, html};
+    const teamCount = links.filter(link => link.hasCoverage).length;
+    return {contactCount, teamCount, hasRecentReport: freshReports.length > 0, latestReport, html};
   }
   function showWatchTeam(card, active, selected = false) {
     for (const button of card.querySelectorAll(".watch-team")) {
