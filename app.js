@@ -957,6 +957,7 @@
         ...(kind === "pitcher" ? [["profile-pitch-mix", "구종 구성"]] : []),
         ...(videos.length ? [["profile-videos", kind === "pitcher" ? "투구 영상" : "타격 영상"]] : []),
       ])}
+    </div>
     ${announcement}
     <div class="profile-grid">
       <div class="profile-stats">
