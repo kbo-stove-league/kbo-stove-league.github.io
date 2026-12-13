@@ -576,6 +576,15 @@ html:has(.profile-dialog[open]) { background: #080809; }
 @media (min-width: 1200px) {
   .confirmed-panel { position: sticky; top: 12px; max-height: calc(100dvh - 24px); overflow-y: auto; scrollbar-width: thin; }
   .confirmed-panel > header { position: sticky; top: 0; z-index: 1; background: #fff; }
+  .confirmed-panel > header, .confirmed-team { margin-inline-end: 9px; }
+  .confirmed-team { padding-inline-end: 0; }
+  .confirmed-players { container: confirmed-roster / inline-size; }
+}
+@container confirmed-roster (min-width: 538px) {
+  .confirmed-player { inline-size: calc((100% - 16px) / 3); }
+}
+@container confirmed-roster (min-width: 744px) {
+  .confirmed-player { inline-size: calc((100% - 24px) / 4); }
 }
 @media (max-width: 1199px) {
   .movement-grid { grid-template-columns: 1fr; }
