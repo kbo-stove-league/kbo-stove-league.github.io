@@ -559,19 +559,17 @@ html:has(.profile-dialog[open]) { background: #080809; }
 .confirmed-team-label .team-logo { width: 48px; height: 37px; }
 .has-contracts .confirmed-team-label .team-logo { width: 63px; height: 52px; }
 .confirmed-players { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-.confirmed-player { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; inline-size: clamp(174px, 15vw, 207px); max-inline-size: 100%; align-items: center; text-align: left; gap: 8px; padding: 5px 8px 5px 5px; border: 1px solid #d6e0ea; border-radius: 5px; background: #fff; color: var(--navy); }
+.confirmed-player { display: grid; grid-template: "photo name status" auto "photo club club" auto / auto minmax(0, 1fr) auto; inline-size: clamp(174px, 15vw, 207px); max-inline-size: 100%; text-align: left; gap: 2px 8px; padding: 5px 8px 5px 5px; border: 1px solid #d6e0ea; border-radius: 5px; background: #fff; color: var(--navy); }
 .confirmed-player:is(:hover, :focus-visible) { border-color: color-mix(in srgb, var(--team-color) 60%, #9aaec4); }
-.confirmed-player :is(.player-photo, .photo-fallback) { width: 50px; }
-.confirmed-identity { min-width: 0; white-space: nowrap; }
-.confirmed-identity > :is(strong, small) { overflow: hidden; text-overflow: ellipsis; }
-.confirmed-player strong, .confirmed-player small { display: block; }
-.confirmed-player strong { font-size: 1rem; }
-.confirmed-player small { margin-top: 1px; color: #5b6b7d; font-size: .875rem; }
+.confirmed-player > :is(.player-photo, .photo-fallback) { grid-area: photo; align-self: center; width: 50px; }
+.confirmed-player > :is(strong, small) { min-width: 0; line-height: 1.25; word-break: keep-all; overflow-wrap: anywhere; }
+.confirmed-player strong { grid-area: name; align-self: end; font-size: 1rem; }
+.confirmed-player small { grid-area: club; align-self: start; color: #5b6b7d; font-size: .875rem; }
 .confirmed-player[data-status="moved"] { background: #f8d8e1; border-color: #bb6077; }
 .confirmed-player[data-status="moved"] small { color: #654354; }
 .confirmed-player[data-status="moved"]:is(:hover, :focus-visible) { background: #f4bfce; border-color: #a73b55; }
 .confirmed-player[data-status="retained"]:is(:hover, :focus-visible) { background: #eff9f2; }
-.confirmed-player .status-chip { border: 0; background: transparent; font-size: .8125rem; }
+.confirmed-player .status-chip { grid-area: status; align-self: end; padding: 0; border: 0; background: transparent; font-size: .8125rem; }
 .no-confirmed { font-size: .75rem; color: #576980; }
 @media (min-width: 1200px) {
   .confirmed-panel { position: sticky; top: 12px; max-height: calc(100dvh - 24px); overflow-y: auto; scrollbar-width: thin; }

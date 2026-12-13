@@ -314,7 +314,7 @@
     preserveWatchPosition(button, previousTop, pointer);
   }
   function confirmedCardContent(player, club, status, label) {
-    return `${photo(player)}<span class="confirmed-identity"><strong>${esc(player.name)}</strong><small>${esc(club)}</small></span>
+    return `${photo(player)}<strong>${esc(player.name)}</strong><small>${esc(club)}</small>
       <span class="status-chip" data-status="${status}">${label}</span>`;
   }
   function confirmedPlayer(player) {
