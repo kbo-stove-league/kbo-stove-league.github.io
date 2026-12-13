@@ -498,6 +498,7 @@ html:has(.profile-dialog[open]) { background: #080809; }
 .movement-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: clamp(15px, 2.5vw, 38px); align-items: start; }
 .movement-panel > header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 9px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .movement-panel h2 { margin: 0; font-size: clamp(1.375rem, 1.75vw, 1.75rem); line-height: 1.25; letter-spacing: -.025em; }
+.confirmed-panel > header { padding-bottom: 9px; border-bottom: 0; }
 .confirmed-count { margin-inline-start: .2em; color: #2d507b; font-variant-numeric: tabular-nums; }
 .confirmed-count strong { font-size: 1.3em; font-weight: 850; }
 .fa-snapshot { color: #536275; font-size: .875rem; font-variant-numeric: tabular-nums; }
@@ -552,13 +553,42 @@ html:has(.profile-dialog[open]) { background: #080809; }
 .evidence-kind[data-tier="reported"] { border-color: #315b8b; background: #315b8b; color: #fff; }
 .evidence-kind[data-tier="video"] { border-color: #527399; }
 .evidence-kind[data-tier="community"] { border-color: #7a2655; background: #7a2655; color: #fff; }
-.confirmed-list { display: grid; list-style: none; padding: 0; margin: 0; }
-.confirmed-team { display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: center; gap: 10px; min-height: 42px; padding: 4px 9px; border-bottom: 1px solid var(--line); }
-.confirmed-team.has-contracts { min-height: 76px; padding-block: 8px; }
-.confirmed-team-label { display: grid; grid-template-columns: 2ch minmax(0, 1fr); align-items: center; justify-items: center; gap: 6px; color: var(--column-text, #62748b); font-size: 1.0625rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+.confirmed-list {
+  --confirmed-grid-line: #dce1e7;
+  display: grid;
+  overflow: hidden;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #cdd4dd;
+  border-radius: 6px;
+  background: #fff;
+}
+.confirmed-team {
+  --confirmed-cell-padding: 4px;
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  min-height: 42px;
+}
+.confirmed-team + .confirmed-team { border-top: 1px solid var(--confirmed-grid-line); }
+.confirmed-team.has-contracts { --confirmed-cell-padding: 8px; min-height: 76px; }
+.confirmed-team-label {
+  display: grid;
+  grid-template-columns: 2ch minmax(0, 1fr);
+  align-items: center;
+  justify-items: center;
+  gap: 6px;
+  padding: var(--confirmed-cell-padding) 8px;
+  border-inline-end: 1px solid var(--confirmed-grid-line);
+  background: #f6f7f9;
+  color: var(--column-text, #62748b);
+  font-size: 1.0625rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
 .confirmed-team-label .team-logo { width: 48px; height: 37px; }
 .has-contracts .confirmed-team-label .team-logo { width: 63px; height: 52px; }
-.confirmed-players { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.confirmed-players { display: flex; align-content: center; align-items: center; flex-wrap: wrap; gap: 8px; padding: var(--confirmed-cell-padding) 9px; }
 .confirmed-player { --confirmed-photo-size: 50px; display: grid; grid-template: "photo name status" auto "photo club status" auto / min(25%, var(--confirmed-photo-size)) minmax(0, 1fr) auto; inline-size: clamp(174px, 15vw, 207px); max-inline-size: 100%; text-align: left; gap: 2px 6px; padding: 5px 8px 5px 5px; border: 1px solid #d6e0ea; border-radius: 5px; background: #fff; color: var(--navy); }
 .confirmed-player:is(:hover, :focus-visible) { border-color: color-mix(in srgb, var(--team-color) 60%, #9aaec4); }
 .confirmed-player > :is(.player-photo, .photo-fallback) { grid-area: photo; align-self: center; width: 100%; }
@@ -574,8 +604,7 @@ html:has(.profile-dialog[open]) { background: #080809; }
 @media (min-width: 1200px) {
   .confirmed-panel { position: sticky; top: 12px; max-height: calc(100dvh - 24px); overflow-y: auto; scrollbar-width: thin; }
   .confirmed-panel > header { position: sticky; top: 0; z-index: 1; background: #fff; }
-  .confirmed-panel > header, .confirmed-team { margin-inline-end: 9px; }
-  .confirmed-team { padding-inline-end: 0; }
+  .confirmed-panel > header, .confirmed-list { margin-inline-end: 9px; }
   .confirmed-players { container: confirmed-roster / inline-size; }
 }
 @container confirmed-roster (min-width: 538px) {
@@ -729,8 +758,8 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
   .team-board { min-width: 880px; }
   .site-footer { margin: 0 16px; padding-top: 16px; font-size: .75rem; }
   .footer-links { flex-wrap: wrap; gap: 14px; }
-  .confirmed-team { grid-template-columns: 66px minmax(0, 1fr); }
-  .confirmed-team-label { font-size: 1rem; gap: 4px; }
+  .confirmed-team { grid-template-columns: 76px minmax(0, 1fr); }
+  .confirmed-team-label { font-size: 1rem; gap: 4px; padding-inline: 5px; }
   .confirmed-team-label .team-logo { width: 38px; height: 32px; }
   .has-contracts .confirmed-team-label .team-logo { width: 42px; height: 36px; }
   .profile-compare { padding-inline: 7px; }
@@ -843,7 +872,7 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
   .fa-screen .watch-roster-link { padding-block: 6px; }
   .fa-screen .confirmed-list { min-height: calc(5 * (var(--overview-tile-height) + 14px) + 28px); }
   .fa-screen .confirmed-team { min-height: 36px; }
-  .fa-screen .confirmed-team.has-contracts { min-height: 64px; padding-block: 6px; }
+  .fa-screen .confirmed-team.has-contracts { --confirmed-cell-padding: 6px; min-height: 64px; }
   .fa-screen .confirmed-player { --confirmed-photo-size: 44px; }
 }
 @media (min-width: 900px) {
