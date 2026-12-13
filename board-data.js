@@ -166,14 +166,26 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-11T21:01:20+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-12",
-    "as_of": "2026-12-12T14:23:49+09:00",
-    "updated_at": "2026-12-12T14:23:49+09:00",
+    "checked_on": "2026-12-13",
+    "as_of": "2026-12-13T14:37:08+09:00",
+    "updated_at": "2026-12-13T14:37:08+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kia",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T06:12:46+09:00",
+            "source_name": "마니아타임즈",
+            "reporter": "강해영",
+            "team_context": "첫 제안 예정",
+            "title": "KIA와 김호령, 귀국 뒤 첫 대면 FA 협상 예정",
+            "summary": "마니아타임즈는 김호령이 해외 일정을 마친 뒤 KIA와 처음 만나 FA 조건을 논의할 예정이라고 전했다.",
+            "url": "https://mobile.maniareport.com/view.php?ud=20261213061024704791b55a0d56_19"
+          },
           {
             "tier": "reported",
             "team_key": "kia",
@@ -290,6 +302,30 @@ window.STOVE_DATA = {
         "player_id": "p-0012",
         "sources": [
           {
+            "tier": "reported",
+            "team_key": "lg",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T12:10:00+09:00",
+            "source_name": "뉴스1",
+            "reporter": "서장원",
+            "team_context": "계약 조건 이견",
+            "title": "LG와 박동원, 계약 조건에 눈높이 차이",
+            "summary": "뉴스1은 LG와 박동원 측이 원하는 계약 조건에 차이가 있어 합의에 이르지 못했다고 전했다.",
+            "url": "https://www.news1.kr/sports/baseball/6385017"
+          },
+          {
+            "tier": "reported",
+            "team_key": "lg",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T06:12:46+09:00",
+            "source_name": "마니아타임즈",
+            "reporter": "강해영",
+            "team_context": "조건 제시 · 답변 대기",
+            "title": "LG의 박동원 FA 제안, 종전 비FA 다년계약 제시 수준보다 낮다고 보도",
+            "summary": "마니아타임즈는 LG가 과거 비FA 다년계약 때보다 낮은 수준의 조건을 제시하고 답변을 기다린다고 전했다. 제안 금액은 공개되지 않았다.",
+            "url": "https://mobile.maniareport.com/view.php?ud=20261213061024704791b55a0d56_19"
+          },
+          {
             "team_key": "lg",
             "tier": "reported",
             "published_on": "2026-12-12",
@@ -380,7 +416,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "조건 제시 · 답변 대기",
+          "lg": "계약 조건 이견",
           "kt": "관심설 · 미확인"
         },
         "contact_team_keys": [
@@ -3067,6 +3103,15 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "KIA와 김호령, 귀국 뒤 첫 대면 FA 협상 예정",
+          "publisher": "마니아타임즈",
+          "reporter": "강해영",
+          "date": "2026-12-13",
+          "published_at": "2026-12-13T06:12:46+09:00",
+          "url": "https://mobile.maniareport.com/view.php?ud=20261213061024704791b55a0d56_19",
+          "tier": "reported"
+        },
+        {
           "title": "김호령, KIA 잔류 쪽으로 무게",
           "publisher": "스포츠조선",
           "reporter": "김민경",
@@ -3228,6 +3273,24 @@ window.STOVE_DATA = {
         "p-0010"
       ],
       "articles": [
+        {
+          "title": "LG와 박동원, 계약 조건에 눈높이 차이",
+          "publisher": "뉴스1",
+          "reporter": "서장원",
+          "date": "2026-12-13",
+          "published_at": "2026-12-13T12:10:00+09:00",
+          "url": "https://www.news1.kr/sports/baseball/6385017",
+          "tier": "reported"
+        },
+        {
+          "title": "LG의 박동원 FA 제안, 종전 비FA 다년계약 제시 수준보다 낮다고 보도",
+          "publisher": "마니아타임즈",
+          "reporter": "강해영",
+          "date": "2026-12-13",
+          "published_at": "2026-12-13T06:12:46+09:00",
+          "url": "https://mobile.maniareport.com/view.php?ud=20261213061024704791b55a0d56_19",
+          "tier": "reported"
+        },
         {
           "title": "LG, 박동원 측과 만나 구체적인 FA 계약 조건 제시",
           "publisher": "OSEN",
@@ -3401,6 +3464,15 @@ window.STOVE_DATA = {
         "c-68119"
       ],
       "articles": [
+        {
+          "title": "홍창기 보상 절차 · KBO 계약 승인 공시 뒤 3일 이내 명단 전달",
+          "publisher": "스포츠조선",
+          "reporter": "김민경",
+          "date": "2026-12-13",
+          "published_at": "2026-12-13T12:44:00+09:00",
+          "url": "https://www.sportschosun.com/baseball/2026-12-13/202612130100076070005865",
+          "tier": "reported"
+        },
         {
           "title": "홍창기, KIA와 4년 총액 100억 원 FA 계약",
           "publisher": "KIA 타이거즈",
@@ -4952,6 +5024,15 @@ window.STOVE_DATA = {
         "c-63722"
       ],
       "articles": [
+        {
+          "title": "최재훈, 박동원과 함께 FA 시장에 남은 포수",
+          "publisher": "뉴스1",
+          "reporter": "서장원",
+          "date": "2026-12-13",
+          "published_at": "2026-12-13T12:10:00+09:00",
+          "url": "https://www.news1.kr/sports/baseball/6385017",
+          "tier": "reported"
+        },
         {
           "title": "한화, 최재훈 잔류 여부에 관심",
           "publisher": "대전MBC",
