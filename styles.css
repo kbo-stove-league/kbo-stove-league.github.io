@@ -250,7 +250,6 @@ main { min-width: 0; flex: 1; }
 }
 .site-footer[hidden] { display: none; }
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 32px; padding: 14px 0 18px; font-size: .75rem; line-height: 1.6; color: var(--muted); }
-.footer-links { display: flex; align-items: center; gap: 16px; }
 .foreign-update { display: inline-flex; align-items: center; gap: 7px; margin-inline-start: auto; font-weight: 750; font-variant-numeric: tabular-nums; }
 .foreign-update::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #dc2626; }
 dialog { width: min(540px, calc(100vw - 32px)); border: 1px solid var(--line); border-radius: 12px; padding: 28px; color: var(--ink); max-height: 85vh; overflow-y: auto; }
@@ -713,7 +712,7 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
   .approval-team { grid-template-columns: 58px minmax(0, 1fr); }
 }
 .site-footer:has(.footer-guide:not([hidden])) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0; flex-shrink: 0; margin: 0; padding: 0; background: #fff; color: var(--navy); }
-.site-footer:has(.footer-guide:not([hidden])) :is(#board-summary, .footer-links) { display: none; }
+.site-footer:has(.footer-guide:not([hidden])) #board-summary { display: none; }
 .footer-guide { --guide-gutter: clamp(16px, 3vw, 32px); width: 100%; color: var(--navy); font-size: .8125rem; line-height: 1.5; }
 .footer-guide summary { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 8px; padding: 8px var(--guide-gutter); cursor: pointer; }
 .footer-guide summary:focus-visible { outline-offset: -3px; }
@@ -765,7 +764,6 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
   .fa-screen { --watch-profile-width: 88px; --watch-team-width: 76px; --watch-tile-height: 120px; --watch-logo-size: 54px; --watch-portrait-size: 60px; }
   .team-board { min-width: 880px; }
   .site-footer { margin: 0 16px; padding-top: 16px; font-size: .75rem; }
-  .footer-links { flex-wrap: wrap; gap: 14px; }
   .confirmed-team { grid-template-columns: 76px minmax(0, 1fr); }
   .confirmed-team-label { font-size: 1rem; gap: 4px; padding-inline: 5px; }
   .confirmed-team-label .team-logo { width: 38px; height: 32px; }
