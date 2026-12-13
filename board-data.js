@@ -167,8 +167,8 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-13",
-    "as_of": "2026-12-13T16:36:08+09:00",
-    "updated_at": "2026-12-13T16:36:08+09:00",
+    "as_of": "2026-12-13T21:42:03+09:00",
+    "updated_at": "2026-12-13T21:42:03+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
@@ -539,6 +539,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0006",
         "sources": [
+            {
+              "team_key": "kt",
+              "tier": "reported",
+              "published_on": "2026-12-13",
+              "published_at": "2026-12-13T09:51:24+09:00",
+              "source_name": "마니아타임즈",
+              "reporter": "강해영",
+              "team_context": "잔류 협상 진행",
+              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+            },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -585,7 +597,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 우선"
+          "kt": "잔류 협상 진행"
         },
         "contact_team_keys": [
           "kt"
@@ -704,6 +716,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0004",
         "sources": [
+            {
+              "team_key": "kt",
+              "tier": "reported",
+              "published_on": "2026-12-13",
+              "published_at": "2026-12-13T09:51:24+09:00",
+              "source_name": "마니아타임즈",
+              "reporter": "강해영",
+              "team_context": "잔류 협상 진행",
+              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+            },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -742,13 +766,25 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 우선"
+          "kt": "잔류 협상 진행"
         },
         "contact_team_keys": []
       },
       {
         "player_id": "p-0005",
         "sources": [
+            {
+              "team_key": "kt",
+              "tier": "reported",
+              "published_on": "2026-12-13",
+              "published_at": "2026-12-13T09:51:24+09:00",
+              "source_name": "마니아타임즈",
+              "reporter": "강해영",
+              "team_context": "잔류 협상 진행",
+              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+            },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -787,13 +823,25 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 우선"
+          "kt": "잔류 협상 진행"
         },
         "contact_team_keys": []
       },
       {
         "player_id": "p-0007",
         "sources": [
+            {
+              "team_key": "kt",
+              "tier": "reported",
+              "published_on": "2026-12-13",
+              "published_at": "2026-12-13T09:51:24+09:00",
+              "source_name": "마니아타임즈",
+              "reporter": "강해영",
+              "team_context": "잔류 협상 진행",
+              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+            },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -832,13 +880,25 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 우선"
+          "kt": "잔류 협상 진행"
         },
         "contact_team_keys": []
       },
       {
         "player_id": "p-0008",
         "sources": [
+            {
+              "team_key": "kt",
+              "tier": "reported",
+              "published_on": "2026-12-13",
+              "published_at": "2026-12-13T09:51:24+09:00",
+              "source_name": "마니아타임즈",
+              "reporter": "강해영",
+              "team_context": "잔류 협상 진행",
+              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+            },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -877,13 +937,25 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 우선"
+          "kt": "잔류 협상 진행"
         },
         "contact_team_keys": []
       },
       {
         "player_id": "p-0009",
         "sources": [
+            {
+              "team_key": "kt",
+              "tier": "reported",
+              "published_on": "2026-12-13",
+              "published_at": "2026-12-13T09:51:24+09:00",
+              "source_name": "마니아타임즈",
+              "reporter": "강해영",
+              "team_context": "잔류 협상 진행",
+              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+            },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -922,7 +994,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "내부 FA 우선"
+          "kt": "잔류 협상 진행"
         },
         "contact_team_keys": []
       },
