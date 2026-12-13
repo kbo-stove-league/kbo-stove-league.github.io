@@ -242,13 +242,15 @@
       const recent = coverage.filter(isRecentReport).slice(0, 2);
       const rumor = stories.find(story => isCommunity(story) && (!cutoff || storyTime(story) >= cutoff));
       const visible = recent.length ? recent : coverage.slice(0, 1);
-      let label = coverage.length ? "이전 보도" : "썰 · 미확인";
+      let label = coverage.length ? "이전 보도" : "미확인";
       if (recent.length) label = item.team_labels?.[key] || recent[0].team_context || evidenceLabels[recent[0].tier];
       return {
         team: data.teams.find(team => team.key === key),
         id: `watch-${player.id}-${key}`,
         label,
         hasCoverage: Boolean(coverage.length),
+        showArticle: visible.some(story => story.tier === "reported"),
+        showRumor: Boolean(rumor),
         stories: rumor ? [...visible, rumor] : visible,
       };
     }).filter(link => link.stories.length);
@@ -258,7 +260,10 @@
       ${approvalCard(player, true)}
       <div class="watch-team-content">
         <div class="watch-team-list" role="group" aria-label="${esc(player.name)} 관련 구단">
-          ${links.map(({team, id, label}) => `<button type="button" class="watch-team" aria-label="${esc(team.label)} · ${esc(label)}" aria-expanded="false" aria-controls="${id}"><span aria-hidden="true">${teamLogo(team)}</span><strong>${esc(label)}</strong></button>`).join("")}
+          ${links.map(({team, id, label, showArticle, showRumor}) => `<button type="button" class="watch-team" aria-label="${esc(team.label)} · ${esc(label)}${showArticle ? " · 기사" : ""}${showRumor ? " · 썰" : ""}" aria-expanded="false" aria-controls="${id}">
+            <span class="watch-team-badges" aria-hidden="true">${showArticle ? evidenceChip("reported", "기사") : ""}${showRumor ? evidenceChip("community") : ""}</span>
+            <span aria-hidden="true">${teamLogo(team)}</span><strong>${esc(label)}</strong>
+          </button>`).join("")}
         </div>
         ${links.map(({team, id, stories}) => `<ul class="watch-team-stories" id="${id}" data-team="${esc(team.key)}" aria-label="${esc(team.label)} 관련 소식" hidden>${stories.map(story => `<li class="watch-evidence">
           ${evidenceChip(story.tier, story.tier === "reported" ? story.team_context : undefined)}<small>${esc(story.source_name)}${story.reporter ? ` ${esc(story.reporter)} 기자` : ""} · ${esc(story.published_on)}${story.published_at ? ` ${esc(story.published_at.slice(11, 16))}` : ""}</small>
