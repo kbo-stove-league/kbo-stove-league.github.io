@@ -310,7 +310,7 @@ window.STOVE_DATA = {
             "reporter": "서장원",
             "team_context": "계약 조건 이견",
             "title": "LG와 박동원, 계약 조건에 눈높이 차이",
-            "summary": "뉴스1은 LG와 박동원 측이 원하는 계약 조건에 차이가 있어 합의에 이르지 못했다고 전했다.",
+            "summary": "구체적인 계약 금액과 기간은 공개되지 않았다. 뉴스1은 LG와 박동원 측의 조건에 차이가 있어 아직 합의하지 못했다고 전했다.",
             "url": "https://www.news1.kr/sports/baseball/6385017"
           },
           {
@@ -322,7 +322,7 @@ window.STOVE_DATA = {
             "reporter": "강해영",
             "team_context": "조건 제시 · 답변 대기",
             "title": "LG의 박동원 FA 제안, 종전 비FA 다년계약 제시 수준보다 낮다고 보도",
-            "summary": "마니아타임즈는 LG가 과거 비FA 다년계약 때보다 낮은 수준의 조건을 제시하고 답변을 기다린다고 전했다. 제안 금액은 공개되지 않았다.",
+            "summary": "LG는 이전 비FA 다년계약 제안보다 낮은 조건을 제시했다고 보도됐다. 제시액과 기간은 공개되지 않았으며 LG는 박동원 측의 답변을 기다리고 있다.",
             "url": "https://mobile.maniareport.com/view.php?ud=20261213061024704791b55a0d56_19"
           },
           {
@@ -479,7 +479,7 @@ window.STOVE_DATA = {
             "title": "두산, 정수빈 측과 추가 만남 예정",
             "source_name": "엑스포츠뉴스",
             "published_on": "2026-11-29",
-            "summary": "두산 관계자가 정수빈 측과 다시 만날 예정이라고 밝혔다.",
+            "summary": "정수빈의 직전 FA 계약은 6년 최대 56억 원이었다. 이번 계약 조건은 공개되지 않았으며 두산 관계자는 정수빈 측과 다시 만날 예정이라고 밝혔다.",
             "url": "https://www.xportsnews.com/article/2224216",
             "team_key": "doosan",
             "team_context": "잔류 협상"
