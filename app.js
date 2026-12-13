@@ -242,8 +242,11 @@
       const recent = coverage.filter(isRecentReport).slice(0, 2);
       const rumor = stories.find(story => isCommunity(story) && (!cutoff || storyTime(story) >= cutoff));
       const visible = recent.length ? recent : coverage.slice(0, 1);
-      let label = coverage.length ? "이전 보도" : "미확인";
-      if (recent.length) label = item.team_labels?.[key] || recent[0].team_context || evidenceLabels[recent[0].tier];
+      const lead = visible[0] || rumor;
+      if (!lead) return null;
+      const teamLabel = item.team_labels?.[key];
+      const label = (recent.length ? teamLabel : undefined)
+        || lead.team_context || (visible.length ? teamLabel : undefined) || lead.title;
       return {
         team: data.teams.find(team => team.key === key),
         id: `watch-${player.id}-${key}`,
@@ -252,7 +255,7 @@
         showRumor: Boolean(rumor),
         stories: rumor ? [...visible, rumor] : visible,
       };
-    }).filter(link => link.stories.length);
+    }).filter(Boolean);
     if (!links.length) return null;
     const contactCount = links.filter(({team}) => item.contact_team_keys?.includes(team.key)).length;
     const html = `<article class="watch-card${links.length < 3 ? " watch-card-compact" : ""}" data-team="${esc(player.team_key)}">
@@ -261,7 +264,7 @@
         <div class="watch-team-list" role="group" aria-label="${esc(player.name)} 관련 구단">
           ${links.map(({team, id, label, showArticle, showRumor}) => `<button type="button" class="watch-team" aria-label="${esc(team.label)} · ${esc(label)}${showArticle ? " · 기사" : ""}${showRumor ? " · 썰" : ""}" aria-expanded="false" aria-controls="${id}">
             <span class="watch-team-badges" aria-hidden="true">${showArticle ? evidenceChip("reported", "기사") : ""}${showRumor ? evidenceChip("community") : ""}</span>
-            <span aria-hidden="true">${teamLogo(team)}</span><strong>${esc(label)}</strong>
+            <span class="watch-team-logo" aria-hidden="true">${teamLogo(team)}</span><strong>${esc(label)}</strong>
           </button>`).join("")}
         </div>
         ${links.map(({team, id, stories}) => `<ul class="watch-team-stories" id="${id}" data-team="${esc(team.key)}" aria-label="${esc(team.label)} 관련 소식" hidden>${stories.map(story => `<li class="watch-evidence">

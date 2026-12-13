@@ -307,6 +307,7 @@ window.STOVE_DATA = {
             "published_on": "2026-12-12",
             "published_at": "2026-12-12T22:45:04+09:00",
             "source_name": "매니아 KBO 게시판",
+            "team_context": "2년 25억 제안설",
             "title": "LG의 박동원 FA 제안설",
             "summary": "2년 25억 원을 LG가 제시했다는 커뮤니티 글이 올라왔다.",
             "url": "https://mania.kr/g2/bbs/board.php?bo_table=kbotalk&wr_id=1084585"
@@ -899,6 +900,7 @@ window.STOVE_DATA = {
             "published_on": "2026-12-13",
             "published_at": "2026-12-13T09:32:18+09:00",
             "source_name": "디시인사이드 NC 다이노스 갤러리",
+            "team_context": "3년 25억 이적설",
             "title": "권희동의 두산 이적설",
             "summary": "3년 25억 원에 두산으로 이적한다는 커뮤니티 글이 올라왔다.",
             "url": "https://gall.dcinside.com/board/view/?id=ncdinos&no=10217635"
