@@ -438,6 +438,17 @@ window.STOVE_DATA = {
         "player_id": "p-0016",
         "sources": [
           {
+            "tier": "community",
+            "team_key": "doosan",
+            "published_on": "2026-12-12",
+            "published_at": "2026-12-12T19:23:00+09:00",
+            "source_name": "에펨코리아 야구 게시판",
+            "team_context": "계약 기간 이견 좁혔다는 썰",
+            "title": "정수빈, 두산과 12일 면담 뒤 14일 재협상설",
+            "summary": "12일 양측이 만나 계약 기간에 어느 정도 의견을 모았고 14일 다시 만날 예정이라는 주장이 올라왔다. 글은 정수빈이 다른 1~2개 구단의 제안도 거절했다고 전했다. 구체적인 계약 기간과 금액은 글에 나오지 않았다.",
+            "url": "https://www.fmkorea.com/10650778202"
+          },
+          {
             "tier": "reported",
             "team_key": "doosan",
             "published_on": "2026-12-11",
