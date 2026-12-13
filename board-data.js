@@ -167,8 +167,8 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-13",
-    "as_of": "2026-12-13T14:37:08+09:00",
-    "updated_at": "2026-12-13T14:37:08+09:00",
+    "as_of": "2026-12-13T16:36:08+09:00",
+    "updated_at": "2026-12-13T16:36:08+09:00",
     "recent_since": "2026-12-06T15:00:00+09:00",
     "players": [
       {
@@ -438,6 +438,18 @@ window.STOVE_DATA = {
         "player_id": "p-0016",
         "sources": [
           {
+            "tier": "reported",
+            "team_key": "doosan",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T15:33:35+09:00",
+            "source_name": "스포츠조선",
+            "reporter": "김민경",
+            "team_context": "잔류 협상 속도",
+            "title": "두산, 정수빈 잔류 협상에 속도…세부 조건 조율 중",
+            "summary": "이번 계약 금액과 기간은 공개되지 않았다. 스포츠조선은 세부 조건에 이견이 남았지만 두산이 잔류 협상에 속도를 내고 있다고 전했다. 정수빈의 직전 FA 계약은 6년 56억 원이었다.",
+            "url": "https://www.sportschosun.com/baseball/2026-12-13/202612130100076800005920"
+          },
+          {
             "tier": "community",
             "team_key": "doosan",
             "published_on": "2026-12-12",
@@ -518,7 +530,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "추가 협상 예정"
+          "doosan": "잔류 협상 속도"
         },
         "contact_team_keys": [
           "doosan"
@@ -584,6 +596,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "hanwha",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T11:31:38+09:00",
+            "source_name": "스포츠월드",
+            "reporter": "박상후",
+            "team_context": "역할과 대우가 쟁점",
+            "title": "한화와 최재훈, 잔류 조건 합의 전",
+            "summary": "한화와 최재훈은 아직 합의에 이르지 않았다. 스포츠월드는 젊은 포수 중심으로 재편된 한화에서 최재훈이 맡을 역할과 대우를 조율하는 것이 과제라고 짚었다.",
+            "url": "https://www.sportsworldi.com/newsView/20261213504425"
+          },
+          {
+            "tier": "reported",
             "title": "한화, 최재훈 잔류 여부에 관심",
             "source_name": "대전MBC",
             "reporter": "이교선",
@@ -616,7 +640,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "hanwha": "잔류 여부 주목"
+          "hanwha": "잔류 조건 조율"
         },
         "contact_team_keys": [
           "hanwha"
@@ -905,6 +929,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0020",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "nc",
+            "published_on": "2026-12-08",
+            "published_at": "2026-12-08T17:58:44+09:00",
+            "source_name": "경남신문",
+            "reporter": "김태형",
+            "team_context": "추가 면담 예정",
+            "title": "NC 임선남 단장, 권희동과 추가 면담 예정 밝혀",
+            "summary": "NC가 11월 권희동 측에 조건을 전달한 것으로 보도됐으나 이번 제안 금액과 기간은 공개되지 않았다. 임선남 단장은 선수 측과 다시 만날 예정이며 권희동이 NC에 남기를 바란다고 밝혔다.",
+            "url": "https://www.knnews.co.kr/m2/mView.php?gubun=news&idxno=1557005"
+          },
           {
             "tier": "community",
             "team_key": "doosan",
