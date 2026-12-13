@@ -528,7 +528,7 @@ html:has(.profile-dialog[open]) { background: #080809; }
 .watch-team-list { display: flex; flex-wrap: wrap; gap: 6px; }
 .watch-team { display: grid; grid-template-rows: auto var(--watch-logo-size) 1fr; justify-items: center; align-items: start; gap: 5px; flex: 0 0 var(--watch-team-width); min-height: var(--watch-tile-height); width: var(--watch-team-width); padding: 5px; border: 1px solid #dce4ed; border-radius: 5px; background: #fff; color: var(--navy); line-height: 1.2; }
 .watch-team-badges { display: flex; flex-wrap: wrap; align-items: center; justify-self: stretch; gap: 3px; min-height: 20px; }
-.watch-team-badges .evidence-kind { padding: 2px 5px; border-radius: 999px; font-size: .75rem; font-weight: 800; }
+.watch-team-badges .evidence-kind { padding: 2px 5px; border-radius: 4px; font-size: .75rem; font-weight: 800; }
 .watch-team-badges .evidence-kind[data-tier="reported"] { border-color: #223957; background: #223957; }
 .watch-team-badges .evidence-kind[data-tier="community"] { border-color: #d5a35d; background: #ffebc4; color: #683b12; }
 .watch-team .team-logo { width: var(--watch-logo-size); height: var(--watch-logo-size); }

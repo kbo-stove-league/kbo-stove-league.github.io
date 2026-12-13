@@ -248,7 +248,6 @@
         team: data.teams.find(team => team.key === key),
         id: `watch-${player.id}-${key}`,
         label,
-        hasCoverage: Boolean(coverage.length),
         showArticle: visible.some(story => story.tier === "reported"),
         showRumor: Boolean(rumor),
         stories: rumor ? [...visible, rumor] : visible,
@@ -272,8 +271,7 @@
           ${isCommunity(story) ? `<p class="watch-rumor-warning">신뢰도 낮음 · 커뮤니티에서 나온 미확인 정보입니다.</p>` : ""}
         </li>`).join("")}</ul>`).join("")}
       </div></article>`;
-    const teamCount = links.filter(link => link.hasCoverage).length;
-    return {contactCount, teamCount, hasRecentReport: freshReports.length > 0, latestReport, html};
+    return {contactCount, teamCount: links.length, hasRecentReport: freshReports.length > 0, latestReport, html};
   }
   function showWatchTeam(card, active, selected = false) {
     for (const button of card.querySelectorAll(".watch-team")) {
@@ -361,8 +359,8 @@
     const confirmed = data.players.filter(player => ["retained", "moved"].includes(player.contract_status));
     const pending = data.players.length - confirmed.length;
     const watched = (data.fa_watch?.players || []).map(watchCard).filter(Boolean)
-      .sort((a, b) => Number(b.hasRecentReport) - Number(a.hasRecentReport)
-        || b.contactCount - a.contactCount || b.teamCount - a.teamCount
+      .sort((a, b) => b.teamCount - a.teamCount || b.contactCount - a.contactCount
+        || Number(b.hasRecentReport) - Number(a.hasRecentReport)
         || b.latestReport.localeCompare(a.latestReport));
     const asOf = data.fa_watch?.as_of;
     const snapshot = asOf ? `<time class="fa-snapshot" datetime="${esc(asOf)}">${esc(asOf.slice(5, 10).replace("-", "."))} ${esc(asOf.slice(11, 16))} 기준</time>` : "";
