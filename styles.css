@@ -25,6 +25,8 @@ button { cursor: pointer; }
 .sr-only, .skip-link:not(:focus) { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip-link:focus { position: fixed; z-index: 10; top: 12px; left: 12px; padding: 10px 14px; background: var(--navy); color: white; }
 .site-header { --header-bg: #202223; min-height: 84px; flex-shrink: 0; padding: 12px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; background: var(--header-bg); color: #fff; }
+html:has(.fa-screen) { scroll-padding-block-start: calc(var(--site-header-height, 84px) + 8px); }
+body:has(.fa-screen) > .site-header { position: sticky; top: 0; z-index: 5; }
 .site-header :focus-visible { outline-color: #fff; }
 .header-brand { display: flex; flex: none; align-items: center; gap: 14px; }
 .brand { display: inline-flex; align-items: baseline; gap: .27em; white-space: nowrap; font-size: 1.625rem; line-height: 1.15; letter-spacing: -.048em; }
@@ -602,7 +604,13 @@ html:has(.profile-dialog[open]) { background: #080809; }
 .confirmed-player .status-chip { grid-area: status; align-self: center; padding: 0; border: 0; background: transparent; font-size: .8125rem; }
 .no-confirmed { font-size: .75rem; color: #576980; }
 @media (min-width: 1200px) {
-  .confirmed-panel { position: sticky; top: 12px; max-height: calc(100dvh - 24px); overflow-y: auto; scrollbar-width: thin; }
+  .confirmed-panel {
+    position: sticky;
+    top: calc(var(--site-header-height, 84px) + 12px);
+    max-height: calc(100dvh - var(--site-header-height, 84px) - 24px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
   .confirmed-panel > header { position: sticky; top: 0; z-index: 1; background: #fff; }
   .confirmed-panel > header, .confirmed-list { margin-inline-end: 9px; }
   .confirmed-players { container: confirmed-roster / inline-size; }

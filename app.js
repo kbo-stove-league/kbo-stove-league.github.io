@@ -3,7 +3,11 @@
   const data = window.STOVE_DATA;
   const panel = document.getElementById("tab-panel");
   const tabs = document.getElementById("tabs");
+  const siteHeader = tabs.closest(".site-header");
   const dialog = document.getElementById("player-dialog");
+  new ResizeObserver(() => {
+    document.documentElement.style.setProperty("--site-header-height", siteHeader.offsetHeight + "px");
+  }).observe(siteHeader, { box: "border-box" });
   const labels = Object.fromEntries(data.tabs.map(tab => [tab.id, tab.label]));
   const faTabs = new Set(["fa", "fa-roster"]);
   const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
