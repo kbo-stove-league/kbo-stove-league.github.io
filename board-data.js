@@ -29,6 +29,12 @@ window.STOVE_DATA = {
   "fa_year": 2027,
   "checked_on": "2026-12-02",
   "fa_contract_announcements": {
+    "p-0006": {
+      "headline": "김상수 KT 잔류 · 2+1년 최대 18억 원",
+      "url": "https://www.yna.co.kr/view/AKR20261214057800007",
+      "image": "assets/fa-announcements/p-0006.jpg",
+      "credit": "KT 위즈 제공 · 연합뉴스 게재"
+    },
     "p-0001": {
       "headline": "원태인 삼성 잔류 · 4년 최대 195억 원",
       "url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017383",
@@ -161,19 +167,31 @@ window.STOVE_DATA = {
     }
   ],
   "fa_status": {
-    "checked_on": "2026-12-11",
+    "checked_on": "2026-12-14",
     "grade_source_url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
-    "updated_at": "2026-12-11T21:01:20+09:00"
+    "updated_at": "2026-12-14T12:40:00+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-13",
-    "as_of": "2026-12-13T21:42:03+09:00",
-    "updated_at": "2026-12-13T21:42:03+09:00",
-    "recent_since": "2026-12-06T15:00:00+09:00",
+    "checked_on": "2026-12-14",
+    "as_of": "2026-12-14T12:40:00+09:00",
+    "updated_at": "2026-12-14T12:40:00+09:00",
+    "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kia",
+            "published_on": "2026-12-14",
+            "published_at": "2026-12-14T07:33:00+09:00",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "유준상",
+            "team_context": "이번 주 대면 협상",
+            "title": "KIA, 김호령 귀국 뒤 이번 주 대면 협상 예정",
+            "summary": "이번 FA 계약 기간과 금액은 공개되지 않았다. KIA 관계자는 김호령이 귀국하면 만나겠다고 밝혔다. 엑스포츠뉴스는 KIA가 2027시즌 외야 구상에 김호령을 포함하고 잔류를 추진한다고 전했다.",
+            "url": "https://www.xportsnews.com/article/2228764"
+          },
           {
             "tier": "reported",
             "team_key": "kia",
@@ -292,7 +310,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kia": "첫 제안 예정"
+          "kia": "이번 주 대면 협상"
         },
         "contact_team_keys": [
           "kia"
@@ -301,6 +319,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0012",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "lg",
+            "published_on": "2026-12-14",
+            "published_at": "2026-12-14T00:29:00+09:00",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김지수",
+            "team_context": "계약 조건 이견",
+            "title": "LG와 박동원, 잔류 여부는 계약 조건이 관건",
+            "summary": "이번 FA의 구체적인 제안 기간과 금액은 공개되지 않았다. 엑스포츠뉴스는 LG의 주전 포수 수요와 샐러리캡을 함께 짚으며 양측이 조건을 좁히지 못하면 협상이 길어질 수 있다고 전했다.",
+            "url": "https://www.xportsnews.com/article/2228746"
+          },
           {
             "tier": "community",
             "team_key": "lg",
@@ -716,6 +746,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0004",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-14",
+            "published_at": "2026-12-14T10:19:00+09:00",
+            "source_name": "스포티비뉴스",
+            "reporter": "최원영",
+            "team_context": "잔류 협상 진행",
+            "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+            "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
+          },
             {
               "team_key": "kt",
               "tier": "reported",
@@ -773,6 +815,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0005",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-14",
+            "published_at": "2026-12-14T10:19:00+09:00",
+            "source_name": "스포티비뉴스",
+            "reporter": "최원영",
+            "team_context": "잔류 협상 진행",
+            "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+            "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
+          },
             {
               "team_key": "kt",
               "tier": "reported",
@@ -830,6 +884,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0007",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-14",
+            "published_at": "2026-12-14T10:19:00+09:00",
+            "source_name": "스포티비뉴스",
+            "reporter": "최원영",
+            "team_context": "잔류 협상 진행",
+            "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+            "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
+          },
             {
               "team_key": "kt",
               "tier": "reported",
@@ -887,6 +953,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0008",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-14",
+            "published_at": "2026-12-14T10:19:00+09:00",
+            "source_name": "스포티비뉴스",
+            "reporter": "최원영",
+            "team_context": "잔류 협상 진행",
+            "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+            "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
+          },
             {
               "team_key": "kt",
               "tier": "reported",
@@ -944,6 +1022,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0009",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-14",
+            "published_at": "2026-12-14T10:19:00+09:00",
+            "source_name": "스포티비뉴스",
+            "reporter": "최원영",
+            "team_context": "잔류 협상 진행",
+            "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+            "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
+          },
             {
               "team_key": "kt",
               "tier": "reported",
@@ -1155,10 +1245,17 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0006.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=79402",
       "grade": "C",
-      "contract_status": "pending",
+      "contract_status": "retained",
       "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_source_url": "https://www.yna.co.kr/view/AKR20261214057800007",
+      "current_contract": {
+        "term": "2+1년",
+        "total_won": 1800000000,
+        "signing_bonus_won": 600000000,
+        "salary_total_won": 900000000,
+        "options_won": 300000000,
+        "max_total": true
+      },
       "position": "2루수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
       "position_detail": "2026 KBO 정규시즌 KT 2루수 129경기, 선발 118경기, 수비 961이닝"
@@ -2086,6 +2183,15 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+          "publisher": "스포티비뉴스",
+          "reporter": "최원영",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T10:19:00+09:00",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116",
+          "tier": "reported"
+        },
+        {
           "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
           "publisher": "뉴스1",
           "reporter": "권혁준",
@@ -2295,6 +2401,15 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+          "publisher": "스포티비뉴스",
+          "reporter": "최원영",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T10:19:00+09:00",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116",
+          "tier": "reported"
+        },
+        {
           "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
           "publisher": "뉴스1",
           "reporter": "권혁준",
@@ -2484,6 +2599,24 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "KT, 김상수와 2+1년 최대 18억 원에 FA 계약",
+          "publisher": "연합뉴스",
+          "reporter": "천병혁",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T10:20:41+09:00",
+          "url": "https://www.yna.co.kr/view/AKR20261214057800007",
+          "tier": "official"
+        },
+        {
+          "title": "김상수 KT 잔류 · 첫 2년 최대 13억 원, 1년 연장 시 최대 5억 원",
+          "publisher": "이데일리",
+          "reporter": "이석무",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T10:06:47+09:00",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01830246645678520",
+          "tier": "reported"
+        },
+        {
           "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
           "publisher": "뉴스1",
           "reporter": "권혁준",
@@ -2641,6 +2774,15 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+          "publisher": "스포티비뉴스",
+          "reporter": "최원영",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T10:19:00+09:00",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116",
+          "tier": "reported"
+        },
+        {
           "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
           "publisher": "뉴스1",
           "reporter": "권혁준",
@@ -2785,6 +2927,15 @@ window.STOVE_DATA = {
         "c-76290"
       ],
       "articles": [
+        {
+          "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+          "publisher": "스포티비뉴스",
+          "reporter": "최원영",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T10:19:00+09:00",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116",
+          "tier": "reported"
+        },
         {
           "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
           "publisher": "뉴스1",
@@ -2932,6 +3083,15 @@ window.STOVE_DATA = {
         "p-0011"
       ],
       "articles": [
+        {
+          "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
+          "publisher": "스포티비뉴스",
+          "reporter": "최원영",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T10:19:00+09:00",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116",
+          "tier": "reported"
+        },
         {
           "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
           "publisher": "뉴스1",
@@ -3244,6 +3404,15 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "KIA, 김호령 귀국 뒤 이번 주 대면 협상 예정",
+          "publisher": "엑스포츠뉴스",
+          "reporter": "유준상",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T07:33:00+09:00",
+          "url": "https://www.xportsnews.com/article/2228764",
+          "tier": "reported"
+        },
+        {
           "title": "KIA와 김호령, 귀국 뒤 첫 대면 FA 협상 예정",
           "publisher": "마니아타임즈",
           "reporter": "강해영",
@@ -3414,6 +3583,15 @@ window.STOVE_DATA = {
         "p-0010"
       ],
       "articles": [
+        {
+          "title": "LG와 박동원, 잔류 여부는 계약 조건이 관건",
+          "publisher": "엑스포츠뉴스",
+          "reporter": "김지수",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T00:29:00+09:00",
+          "url": "https://www.xportsnews.com/article/2228746",
+          "tier": "reported"
+        },
         {
           "title": "LG와 박동원, 계약 조건에 눈높이 차이",
           "publisher": "뉴스1",
@@ -12919,6 +13097,23 @@ window.STOVE_DATA = {
     }
   },
   "events": [
+    {
+      "id": "non-fa-ham-deok-ju",
+      "category": "non_fa",
+      "type": "signing",
+      "status": "confirmed",
+      "name": "함덕주",
+      "team_key": "kiwoom",
+      "previous_team_key": "lg",
+      "announced_on": "2026-12-14",
+      "amount": "2년 총액 12억 원 (옵션 포함)",
+      "summary": "LG와의 계약에서 옵트아웃을 행사한 좌완 투수를 키움이 영입.",
+      "source_title": "연합뉴스 · 키움 구단 발표 인용",
+      "source_url": "https://www.yna.co.kr/view/AKR20261214073651007?section=sports%2Fbaseball",
+      "photo": "assets/players/non-fa-63248.jpg",
+      "photo_club": "LG",
+      "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=63248"
+    },
     {
       "id": "trade-2026-11-20-lotte-kiwoom",
       "category": "trade",
