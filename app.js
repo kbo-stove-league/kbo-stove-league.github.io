@@ -362,6 +362,7 @@
           ${events.length ? nonFaCards(events) : '<p class="non-fa-empty">확인된 계약이 없습니다.</p>'}</section>`;
       }).join("")}</div></section>`;
   }
+  const updateLabel = timestamp => `UPDATE: ${timestamp.slice(0, 16).replace("T", " ")}`;
   function movementBoard() {
     const confirmed = data.players.filter(player => ["retained", "moved"].includes(player.contract_status));
     const pending = data.players.length - confirmed.length;
@@ -369,8 +370,8 @@
       .sort((a, b) => b.teamCount - a.teamCount || b.contactCount - a.contactCount
         || Number(b.hasRecentReport) - Number(a.hasRecentReport)
         || b.latestReport.localeCompare(a.latestReport));
-    const asOf = data.fa_watch?.as_of;
-    const snapshot = asOf ? `<time class="fa-snapshot" datetime="${esc(asOf)}">${esc(asOf.slice(5, 10).replace("-", "."))} ${esc(asOf.slice(11, 16))} 기준</time>` : "";
+    const updatedAt = data.fa_watch?.updated_at || data.fa_watch?.as_of || data.fa_watch?.checked_on;
+    const snapshot = updatedAt ? `<time class="board-update" datetime="${esc(updatedAt)}">${esc(updateLabel(updatedAt))}</time>` : "";
     return `<div class="fa-screen"><h1 class="sr-only">${data.fa_year} FA 이적 현황</h1>
       <div class="movement-grid"><section class="movement-panel watch-panel" aria-labelledby="watch-heading"><header><h2 id="watch-heading">계약 전 소식</h2>${snapshot}</header>
       <div class="watch-list">${watched.map(item => item.html).join("") || '<p class="watch-empty">관련 소식 확인 중</p>'}</div>${pending > watched.length ? '<a class="watch-roster-link" href="#fa-roster">승인선수 전체 보기</a>' : ""}</section>
@@ -471,15 +472,12 @@
       cutOutBoardPortraits();
     }
     document.querySelector(".site-footer").hidden = state.tab === "trade" || state.tab === "non-fa";
-    document.getElementById("board-summary").textContent = state.tab === "foreign"
-      ? `${data.foreign.season} 계약 발표 · ${data.foreign.checked_on} 확인`
-      : `${data.fa_year} FA 승인 명단 · ${data.fa_status?.checked_on || data.checked_on} 확인`;
     document.getElementById("fa-grade-guide").hidden = state.tab !== "fa-roster";
     document.getElementById("foreign-source-guide").hidden = state.tab !== "foreign";
     const foreignUpdate = document.getElementById("foreign-update");
     const updatedAt = data.foreign.updated_at || data.foreign.checked_on;
     foreignUpdate.dateTime = updatedAt;
-    foreignUpdate.textContent = `UPDATE: ${updatedAt.slice(0, 16).replace("T", " ")}`;
+    foreignUpdate.textContent = updateLabel(updatedAt);
     document.getElementById("foreign-photo-note").hidden = !data.foreign.players.some(player => player.photo_kind === "ai_uniform_composite");
     if (tabChanged) panel.closest("main").scrollTop = 0;
     syncDialog(state);
