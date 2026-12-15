@@ -173,8 +173,8 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-15",
-    "as_of": "2026-12-15T09:45:29+09:00",
-    "updated_at": "2026-12-15T09:45:29+09:00",
+    "as_of": "2026-12-15T20:46:15+09:00",
+    "updated_at": "2026-12-15T20:46:15+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
@@ -482,6 +482,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "두산, 이번 주 정수빈·박치국과 잔류 협상",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "published_at": "2026-12-15T16:25:00+09:00",
+            "summary": "두산 관계자는 정수빈과 박치국 양측과 잔류에 공감대를 형성했으며, 이번 주 안에 두 선수 측을 만나 계약 타결을 추진한다고 밝혔다. 이번 계약의 제시 기간과 금액은 공개되지 않았다.",
+            "url": "https://www.xportsnews.com/article/2229230",
+            "team_key": "doosan",
+            "team_context": "이번 주 잔류 협상",
+            "published_on": "2026-12-15"
+          },
+          {
+            "tier": "reported",
             "team_key": "doosan",
             "published_on": "2026-12-13",
             "published_at": "2026-12-13T15:33:35+09:00",
@@ -573,7 +585,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "잔류 협상 속도"
+          "doosan": "이번 주 잔류 협상"
         },
         "contact_team_keys": [
           "doosan"
@@ -706,6 +718,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "두산, 이번 주 정수빈·박치국과 잔류 협상",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "published_at": "2026-12-15T16:25:00+09:00",
+            "summary": "두산 관계자는 정수빈과 박치국 양측과 잔류에 공감대를 형성했으며, 이번 주 안에 두 선수 측을 만나 계약 타결을 추진한다고 밝혔다. 이번 계약의 제시 기간과 금액은 공개되지 않았다.",
+            "url": "https://www.xportsnews.com/article/2229230",
+            "team_key": "doosan",
+            "team_context": "이번 주 잔류 협상",
+            "published_on": "2026-12-15"
+          },
+          {
+            "tier": "reported",
             "team_key": "doosan",
             "published_on": "2026-12-10",
             "published_at": "2026-12-10T12:44:00+09:00",
@@ -750,7 +774,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "잔류 협상 지속"
+          "doosan": "이번 주 잔류 협상"
         },
         "contact_team_keys": [
           "doosan"
@@ -761,6 +785,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 남은 내부 FA 5명과 순차 면담",
+            "source_name": "중부일보",
+            "reporter": "조승화",
+            "published_at": "2026-12-15T17:02:00+09:00",
+            "summary": "KT 관계자는 단장과 실무진이 미계약 내부 FA 5명을 차례로 만나 의견을 나누고 있다고 밝혔다. 전지훈련까지 한 달가량 남아 협상을 서두르지 않겠다는 입장이며, 선수별 제시 기간과 금액은 공개되지 않았다.",
+            "url": "https://www.joongboo.com/news/articleView.html?idxno=363745396",
+            "team_key": "kt",
+            "team_context": "순차 면담 중",
+            "published_on": "2026-12-15"
+          },
+          {
+            "tier": "reported",
             "team_key": "kt",
             "published_on": "2026-12-14",
             "published_at": "2026-12-14T10:19:00+09:00",
@@ -821,7 +857,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "잔류 협상 진행"
+          "kt": "순차 면담 중"
         },
         "contact_team_keys": []
       },
@@ -830,6 +866,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 남은 내부 FA 5명과 순차 면담",
+            "source_name": "중부일보",
+            "reporter": "조승화",
+            "published_at": "2026-12-15T17:02:00+09:00",
+            "summary": "KT 관계자는 단장과 실무진이 미계약 내부 FA 5명을 차례로 만나 의견을 나누고 있다고 밝혔다. 전지훈련까지 한 달가량 남아 협상을 서두르지 않겠다는 입장이며, 선수별 제시 기간과 금액은 공개되지 않았다.",
+            "url": "https://www.joongboo.com/news/articleView.html?idxno=363745396",
+            "team_key": "kt",
+            "team_context": "순차 면담 중",
+            "published_on": "2026-12-15"
+          },
+          {
+            "tier": "reported",
             "team_key": "kt",
             "published_on": "2026-12-14",
             "published_at": "2026-12-14T10:19:00+09:00",
@@ -890,7 +938,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "잔류 협상 진행"
+          "kt": "순차 면담 중"
         },
         "contact_team_keys": []
       },
@@ -899,6 +947,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 남은 내부 FA 5명과 순차 면담",
+            "source_name": "중부일보",
+            "reporter": "조승화",
+            "published_at": "2026-12-15T17:02:00+09:00",
+            "summary": "KT 관계자는 단장과 실무진이 미계약 내부 FA 5명을 차례로 만나 의견을 나누고 있다고 밝혔다. 전지훈련까지 한 달가량 남아 협상을 서두르지 않겠다는 입장이며, 선수별 제시 기간과 금액은 공개되지 않았다.",
+            "url": "https://www.joongboo.com/news/articleView.html?idxno=363745396",
+            "team_key": "kt",
+            "team_context": "순차 면담 중",
+            "published_on": "2026-12-15"
+          },
+          {
+            "tier": "reported",
             "team_key": "kt",
             "published_on": "2026-12-14",
             "published_at": "2026-12-14T10:19:00+09:00",
@@ -959,7 +1019,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "잔류 협상 진행"
+          "kt": "순차 면담 중"
         },
         "contact_team_keys": []
       },
@@ -968,6 +1028,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 남은 내부 FA 5명과 순차 면담",
+            "source_name": "중부일보",
+            "reporter": "조승화",
+            "published_at": "2026-12-15T17:02:00+09:00",
+            "summary": "KT 관계자는 단장과 실무진이 미계약 내부 FA 5명을 차례로 만나 의견을 나누고 있다고 밝혔다. 전지훈련까지 한 달가량 남아 협상을 서두르지 않겠다는 입장이며, 선수별 제시 기간과 금액은 공개되지 않았다.",
+            "url": "https://www.joongboo.com/news/articleView.html?idxno=363745396",
+            "team_key": "kt",
+            "team_context": "순차 면담 중",
+            "published_on": "2026-12-15"
+          },
+          {
+            "tier": "reported",
             "team_key": "kt",
             "published_on": "2026-12-14",
             "published_at": "2026-12-14T10:19:00+09:00",
@@ -1028,7 +1100,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "잔류 협상 진행"
+          "kt": "순차 면담 중"
         },
         "contact_team_keys": []
       },
@@ -1037,6 +1109,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 남은 내부 FA 5명과 순차 면담",
+            "source_name": "중부일보",
+            "reporter": "조승화",
+            "published_at": "2026-12-15T17:02:00+09:00",
+            "summary": "KT 관계자는 단장과 실무진이 미계약 내부 FA 5명을 차례로 만나 의견을 나누고 있다고 밝혔다. 전지훈련까지 한 달가량 남아 협상을 서두르지 않겠다는 입장이며, 선수별 제시 기간과 금액은 공개되지 않았다.",
+            "url": "https://www.joongboo.com/news/articleView.html?idxno=363745396",
+            "team_key": "kt",
+            "team_context": "순차 면담 중",
+            "published_on": "2026-12-15"
+          },
+          {
+            "tier": "reported",
             "team_key": "kt",
             "published_on": "2026-12-14",
             "published_at": "2026-12-14T10:19:00+09:00",
@@ -1097,7 +1181,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "잔류 협상 진행"
+          "kt": "순차 면담 중"
         },
         "contact_team_keys": []
       },
