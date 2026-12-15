@@ -172,14 +172,26 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-14T12:40:00+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-14",
-    "as_of": "2026-12-14T12:40:00+09:00",
-    "updated_at": "2026-12-14T12:40:00+09:00",
+    "checked_on": "2026-12-15",
+    "as_of": "2026-12-15T09:45:29+09:00",
+    "updated_at": "2026-12-15T09:45:29+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kiwoom",
+            "published_on": "2026-12-15",
+            "published_at": "2026-12-15T02:09:00+09:00",
+            "source_name": "마이데일리",
+            "reporter": "김진성",
+            "team_context": "시장 동향 주시",
+            "title": "키움, 김호령에 제안·면담 없이 시장 동향 주시",
+            "summary": "키움 관계자는 14일 김호령에게 계약 조건을 제시하거나 직접 만난 적은 없으며, 시장 상황을 지켜보고 있다고 밝혔다.",
+            "url": "https://m.sports.naver.com/kbaseball/article/117/0004133208"
+          },
           {
             "tier": "reported",
             "team_key": "kia",
@@ -310,7 +322,8 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kia": "이번 주 대면 협상"
+          "kia": "이번 주 대면 협상",
+          "kiwoom": "시장 동향 주시"
         },
         "contact_team_keys": [
           "kia"
