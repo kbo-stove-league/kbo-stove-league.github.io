@@ -172,9 +172,9 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-14T12:40:00+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-15",
-    "as_of": "2026-12-15T20:46:15+09:00",
-    "updated_at": "2026-12-15T20:46:15+09:00",
+    "checked_on": "2026-12-16",
+    "as_of": "2026-12-16T10:19:46+09:00",
+    "updated_at": "2026-12-16T10:19:46+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
@@ -785,6 +785,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 남은 내부 FA 협상 연말 이후까지 이어갈 전망",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "published_at": "2026-12-16T02:31:09+09:00",
+            "summary": "계약 기간과 금액은 공개되지 않았다. 엑스포츠뉴스는 KT가 내부 미계약 FA 5명과의 협상이 내년 1월까지 이어질 가능성도 염두에 두고 있다고 전했다.",
+            "url": "https://www.xportsnews.com/article/2229371/",
+            "team_key": "kt",
+            "team_context": "1월까지 협상 가능성",
+            "published_on": "2026-12-16"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 남은 내부 FA 5명과 순차 면담",
             "source_name": "중부일보",
             "reporter": "조승화",
@@ -857,7 +869,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "순차 면담 중"
+          "kt": "1월까지 협상 가능성"
         },
         "contact_team_keys": []
       },
@@ -866,6 +878,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 남은 내부 FA 협상 연말 이후까지 이어갈 전망",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "published_at": "2026-12-16T02:31:09+09:00",
+            "summary": "계약 기간과 금액은 공개되지 않았다. 엑스포츠뉴스는 KT가 내부 미계약 FA 5명과의 협상이 내년 1월까지 이어질 가능성도 염두에 두고 있다고 전했다.",
+            "url": "https://www.xportsnews.com/article/2229371/",
+            "team_key": "kt",
+            "team_context": "1월까지 협상 가능성",
+            "published_on": "2026-12-16"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 남은 내부 FA 5명과 순차 면담",
             "source_name": "중부일보",
             "reporter": "조승화",
@@ -938,7 +962,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "순차 면담 중"
+          "kt": "1월까지 협상 가능성"
         },
         "contact_team_keys": []
       },
@@ -947,6 +971,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 남은 내부 FA 협상 연말 이후까지 이어갈 전망",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "published_at": "2026-12-16T02:31:09+09:00",
+            "summary": "계약 기간과 금액은 공개되지 않았다. 엑스포츠뉴스는 KT가 내부 미계약 FA 5명과의 협상이 내년 1월까지 이어질 가능성도 염두에 두고 있다고 전했다.",
+            "url": "https://www.xportsnews.com/article/2229371/",
+            "team_key": "kt",
+            "team_context": "1월까지 협상 가능성",
+            "published_on": "2026-12-16"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 남은 내부 FA 5명과 순차 면담",
             "source_name": "중부일보",
             "reporter": "조승화",
@@ -1019,7 +1055,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "순차 면담 중"
+          "kt": "1월까지 협상 가능성"
         },
         "contact_team_keys": []
       },
@@ -1028,6 +1064,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 배정대·김민혁의 계약 후 트레이드 제안에도 열린 입장",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "published_at": "2026-12-16T02:31:09+09:00",
+            "summary": "계약 기간과 금액은 공개되지 않았다. KT 관계자는 배정대와 김민혁에 대해 FA 계약을 맺은 뒤 다른 구단과 트레이드하는 방식도 제안이 오면 검토할 수 있다고 밝혔다. 제안 구단이나 합의는 공개되지 않았다.",
+            "url": "https://www.xportsnews.com/article/2229371/",
+            "team_key": "kt",
+            "team_context": "계약 후 트레이드도 검토",
+            "published_on": "2026-12-16"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 남은 내부 FA 5명과 순차 면담",
             "source_name": "중부일보",
             "reporter": "조승화",
@@ -1100,7 +1148,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "순차 면담 중"
+          "kt": "계약 후 트레이드도 검토"
         },
         "contact_team_keys": []
       },
@@ -1109,6 +1157,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "title": "KT, 배정대·김민혁의 계약 후 트레이드 제안에도 열린 입장",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "published_at": "2026-12-16T02:31:09+09:00",
+            "summary": "계약 기간과 금액은 공개되지 않았다. KT 관계자는 배정대와 김민혁에 대해 FA 계약을 맺은 뒤 다른 구단과 트레이드하는 방식도 제안이 오면 검토할 수 있다고 밝혔다. 제안 구단이나 합의는 공개되지 않았다.",
+            "url": "https://www.xportsnews.com/article/2229371/",
+            "team_key": "kt",
+            "team_context": "계약 후 트레이드도 검토",
+            "published_on": "2026-12-16"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 남은 내부 FA 5명과 순차 면담",
             "source_name": "중부일보",
             "reporter": "조승화",
@@ -1181,7 +1241,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "순차 면담 중"
+          "kt": "계약 후 트레이드도 검토"
         },
         "contact_team_keys": []
       },
