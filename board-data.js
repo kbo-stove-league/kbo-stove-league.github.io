@@ -173,8 +173,8 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-16",
-    "as_of": "2026-12-16T10:19:46+09:00",
-    "updated_at": "2026-12-16T10:19:46+09:00",
+    "as_of": "2026-12-16T13:10:59+09:00",
+    "updated_at": "2026-12-16T13:10:59+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
@@ -335,6 +335,18 @@ window.STOVE_DATA = {
           {
             "tier": "reported",
             "team_key": "lg",
+            "published_on": "2026-12-16",
+            "published_at": "2026-12-16T01:44:00+09:00",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "team_context": "LG와 계약 조건 조율",
+            "title": "KT, 외부 FA 영입 계획 없다고 밝혀…박동원은 LG와 조건 조율",
+            "summary": "이번 FA 제안의 기간과 금액은 공개되지 않았다. KT 관계자는 15일 외부 FA 영입 계획이 없으며 내부 FA 협상에 집중하겠다고 밝혔다. 엑스포츠뉴스는 박동원과 원소속팀 LG가 조건 차이를 좁히는 것이 관건이라고 전했다.",
+            "url": "https://www.xportsnews.com/article/2229332"
+          },
+          {
+            "tier": "reported",
+            "team_key": "lg",
             "published_on": "2026-12-14",
             "published_at": "2026-12-14T00:29:00+09:00",
             "source_name": "엑스포츠뉴스",
@@ -470,8 +482,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "계약 조건 이견",
-          "kt": "관심설 · 미확인"
+          "lg": "LG와 계약 조건 조율"
         },
         "contact_team_keys": [
           "lg"
