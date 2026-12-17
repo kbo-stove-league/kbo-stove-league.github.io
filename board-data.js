@@ -173,8 +173,8 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-17",
-    "as_of": "2026-12-17T19:08:09+09:00",
-    "updated_at": "2026-12-17T19:08:09+09:00",
+    "as_of": "2026-12-17T19:12:43+09:00",
+    "updated_at": "2026-12-17T19:12:43+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
@@ -359,6 +359,18 @@ window.STOVE_DATA = {
           {
             "tier": "reported",
             "team_key": "lg",
+            "published_on": "2026-12-17",
+            "published_at": "2026-12-17T01:10:00+09:00",
+            "source_name": "OSEN",
+            "reporter": "한용섭",
+            "team_context": "4년 보장 없는 제안 보도",
+            "title": "OSEN, LG의 박동원 FA 제안에 4년 보장 없었다고 보도",
+            "summary": "OSEN은 LG가 박동원에게 4년을 보장하지 않는 FA 조건을 제시했다고 보도했다. 실제 제안 기간과 금액은 기사에 공개되지 않았다. 양측의 계약 합의 소식은 아직 없다.",
+            "url": "https://www1.osen.co.kr/article/G1112924418"
+          },
+          {
+            "tier": "reported",
+            "team_key": "lg",
             "published_on": "2026-12-16",
             "published_at": "2026-12-16T01:44:00+09:00",
             "source_name": "엑스포츠뉴스",
@@ -506,7 +518,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "LG와 계약 조건 조율"
+          "lg": "4년 보장 없는 제안 보도"
         },
         "contact_team_keys": [
           "lg"
