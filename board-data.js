@@ -8100,11 +8100,13 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "i3X8lJIEaxA",
-            "title": "트리스탄 벡 2026년  메이저 피칭"
+            "title": "2026 MLB 투구 하이라이트",
+            "channel": "케이"
           },
           {
             "id": "rT7bLtQps70",
-            "title": "타팀영상)LG트윈스 새용병 트리스탄 벡 메이저리그 투구모음"
+            "title": "메이저리그 투구 모음",
+            "channel": "김민수"
           }
         ],
         "stats_source": "https://www.mlb.com/player/663941",
@@ -8287,13 +8289,14 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "GS0c400L_gM",
-            "title": "오스틴 'KBO 통산 100홈런' 하이라이트👑",
+            "title": "KBO 통산 100홈런 하이라이트",
             "channel": "LGTWINSTV"
           },
           {
-            "id": "kHJyJ7FxNng",
-            "title": "“오직 LG만을 위한 100번의 스윙” | LG트윈스 오스틴 딘 | 🎧 Hall of Fame",
-            "channel": "수수"
+            "url": "https://www.tving.com/sports/contents/SB0000148406",
+            "title": "9월 20일 동점 적시타",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260920161552/thumbnail/SB0000148406.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=53123",
@@ -8382,12 +8385,12 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "4M2zLoqb9To",
-            "title": "[KT vs LG] (무편집버전) LG 존 케네디의 KBO 리그 첫 피칭! WELCOME TO KBO! | 8.19 | 크보모먼트 | KBO 야구 하이라이트",
+            "title": "8월 19일 KBO 데뷔 투구",
             "channel": "KBO"
           },
           {
             "id": "Y6K0GhmlpbE",
-            "title": "존 케네디 2025년 12월 27일 호주리그 피칭영상(7이닝 3안타 1볼넷 7삼진)",
+            "title": "호주리그 7이닝 7탈삼진",
             "channel": "케이"
           }
         ],
@@ -8594,12 +8597,12 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "3pASa4RLHKc",
-            "title": "Doosan Bears ホセ・スアレス (Jose Suarez) 2026年全球種別投球",
+            "title": "2026 구종별 실전 투구 모음",
             "channel": "にっきーろぺす"
           },
           {
             "id": "xzVESlcMu2I",
-            "title": "Jose Suarez 2025 MLB Highlights! (Mid-Season)",
+            "title": "2025 MLB 투구 하이라이트",
             "channel": "The Hub for Baseball Highlights"
           }
         ],
@@ -8730,14 +8733,14 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "BdulaDQPlno",
-            "title": "두산베어스 새로운 아시아쿼터 투수 타카다 타쿠토 (髙田 琢登) 투구 영상",
-            "channel": "혼공어가"
+            "id": "UgbgJtqRLr0",
+            "title": "9월 16일 KBO 1⅔이닝 4탈삼진",
+            "channel": "야구는 엠스플"
           },
           {
-            "id": "UgbgJtqRLr0",
-            "title": "팽팽한 승부 완벽한 봉쇄! 타카다 1.2이닝 4K 무실점 투구 l #베이스볼투나잇 26.09.16",
-            "channel": "야구는 엠스플 및 MBC Sports+"
+            "id": "BdulaDQPlno",
+            "title": "일본 무대 투구 모음",
+            "channel": "혼공어가"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56212",
@@ -8861,12 +8864,12 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "b6B3uVO2u8Q",
-            "title": "[두산 vs SSG] 압도적인 에이스, SSG 아빌라의 완봉승까지의 27개 아웃카운트 모음 | 9.4 | 크보모먼트 | KBO 야구 하이라이트",
+            "title": "9월 4일 완봉승 아웃카운트 모음",
             "channel": "KBO"
           },
           {
             "id": "uHHqOm3dIjE",
-            "title": "[SSG vs LG] 7이닝 8K 무실점 압도적 피칭! SSG 아빌라의 탈삼진 모음.zip | 8.16 | 크보모먼트 | KBO 야구 하이라이트",
+            "title": "8월 16일 7이닝 무실점 8탈삼진",
             "channel": "KBO"
           }
         ],
@@ -9068,14 +9071,16 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "sw-2jHzZ5zg",
-            "title": "Lyon Richardson pitching for the Cincinnati Reds in Spring Training",
-            "channel": "RedsMinorLeagues"
+            "url": "https://www.mlb.com/video/jorge-mateo-challenged-pitch-result-call-on-the-field-was-confirmed-jorge-mateo",
+            "title": "5월 30일 MLB 호르헤 마테오 상대 탈삼진",
+            "channel": "MLB",
+            "thumbnail": "https://img.mlbstatic.com/mlb-images/image/upload/ar_16:9,g_auto,q_auto:good,w_1536,c_fill,f_jpg/mlb/gyxrdnspvalzhteb1hkg"
           },
           {
-            "id": "QqZc0s_WtQE",
-            "title": "Lyon Richardson pitching for the Greeneville Reds",
-            "channel": "RedsMinorLeagues"
+            "url": "https://www.mlb.com/reds/video/lyon-richardson-strikes-out-six",
+            "title": "신시내티 산하 마이너리그 4이닝 무실점 6탈삼진",
+            "channel": "MLB · Cincinnati Reds",
+            "thumbnail": "https://img.mlbstatic.com/mlb-images/image/upload/ar_16:9,g_auto,q_auto:good,w_1536,c_fill,f_jpg/mlb/yo2qxkz2thkfnntxhves"
           }
         ],
         "stats_source": "https://www.mlb.com/player/680689",
@@ -9249,18 +9254,13 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "4aawivNLl6s",
-            "title": "【圧巻13球】岩下大輝『最速152㌔…力強く3者連続三振』",
+            "title": "13구로 잡은 세 타자 연속 삼진",
             "channel": "(パーソル パ・リーグTV公式)PacificLeagueTV"
           },
           {
             "id": "-jhiL-uKYHc",
-            "title": "【6回無失点】岩下大輝 走るストレートに鋭いフォークで7奪三振",
+            "title": "6이닝 무실점 7탈삼진",
             "channel": "(パーソル パ・リーグTV公式)PacificLeagueTV"
-          },
-          {
-            "id": "G_R7zAbQ1Eo",
-            "title": "元ロッテ岩下大輝投手が独立リーグ初登板で2回無失点4奪三振で好スタート (2026年4月7日)",
-            "channel": "石川テレビ公式チャンネル"
           }
         ],
         "stats_source": "https://www.ssglanders.com/media/news",
@@ -9398,13 +9398,14 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "b2wEegBVL2g",
-            "title": "211안타 그리고 3시즌 만에 자신의 통산 600안타를 완성하는 롯데 빅터 레이예스! | 롯데 vs 두산 | 10.12 | 크보모먼트 | KBO 야구 하이라이트",
+            "title": "10월 12일 시즌 211안타·KBO 통산 600안타",
             "channel": "KBO"
           },
           {
-            "id": "tQR8GnwIxt8",
-            "title": "전인미답의 KBO리그 안타왕 '롯데자이언츠 빅터 레이예스'",
-            "channel": "Giants TV"
+            "url": "https://www.tving.com/sports/contents/SB0000156104",
+            "title": "10월 9일 시즌 204안타 적시타",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261009172455/thumbnail/SB0000156104.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=54529",
@@ -9487,9 +9488,16 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "vlDU2DW-PBc",
-            "title": "2025 토다 나츠키 투구 영상",
-            "channel": "야라트"
+            "url": "https://www.tving.com/sports/contents/SB0000151251",
+            "title": "9월 26일 NC 토다 주요 투구 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260926203214/thumbnail/SB0000151251.jpg"
+          },
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000137227",
+            "title": "9월 2일 NC 토다 주요 투구 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260902224842/thumbnail/SB0000137227.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56911",
@@ -9682,12 +9690,12 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "dVycZHKyNgs",
-            "title": "타팀영상)한화이글스 새용병 트로이왓슨 2026시즌 투구모음",
+            "title": "2026 시즌 투구 하이라이트",
             "channel": "김민수"
           },
           {
             "id": "DAKiaUamKlw",
-            "title": "트로이 왓슨 2026년 7월 4일 피칭영상(5이닝 4피안타 1피홈런 3사사구 4삼진 1실점)",
+            "title": "7월 4일 5이닝 1실점 4탈삼진",
             "channel": "케이"
           }
         ],
@@ -9884,12 +9892,12 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "bd4XVtmHcs8",
-            "title": "제시 숄텐스 2026 MLB 하이라이트!",
+            "title": "2026 MLB 투구 하이라이트",
             "channel": "The Baseball Archives"
           },
           {
             "id": "jdgUpXo2_kc",
-            "title": "Hanwha Eagles ジェシー・ショルテンス (Jesse Scholtens) 2026年全球種別投球",
+            "title": "2026 구종별 실전 투구 모음",
             "channel": "にっきーろぺす"
           }
         ],
@@ -10013,12 +10021,12 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "DrtyNy1Saeo",
-            "title": "‘10승 투수’ 왕옌청 1승부터 10승까지 투구 몰아보기",
+            "title": "한화에서 1승부터 10승까지 투구 모음",
             "channel": "Eagles TV"
           },
           {
             "id": "UCEaNQA0O8M",
-            "title": "[한화 vs 두산] 2승 달성! 한화 왕옌청(王彥程)의 아웃 카운트 모음 | 4.4 | 크보모먼트 | KBO 야구 하이라이트",
+            "title": "4월 4일 시즌 2승 아웃카운트 모음",
             "channel": "KBO"
           }
         ],
@@ -10224,13 +10232,13 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "B69XyZuviJk",
-            "title": "[키움 vs KIA] 8회에도 마운드에 오른 키움 알칸타라가 이닝을 막는 과정 (요약본) | 8.20 | 크보모먼트 BY 삼진제약 | 야구 하이라이트",
+            "id": "gS3szAKQXvY",
+            "title": "6월 7일 LG전 8이닝 투구 하이라이트",
             "channel": "KBO"
           },
           {
-            "id": "gS3szAKQXvY",
-            "title": "[LG vs 키움] 8회까지 마운드를 지킨 키움 알칸타라! 히어로즈의 3연속 위닝시리즈 질주! | 6.7 | 크보모먼트 BY 삼진제약 | 야구 하이라이트",
+            "id": "B69XyZuviJk",
+            "title": "8월 20일 KIA전 8회 투구 요약",
             "channel": "KBO"
           }
         ],
@@ -10403,13 +10411,14 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "I2zvspvYAtM",
-            "title": "[NC vs 키움] 변함없는 홈런 타자! 키움 데이비슨의 통산 100호 홈런은 전 구단 상대 홈런으로! | 9.6 | 크보모먼트 | KBO 야구 하이라이트",
+            "title": "9월 6일 KBO 통산 100호 홈런",
             "channel": "KBO"
           },
           {
-            "id": "tvn8mboBuYQ",
-            "title": "[KT vs NC] NC 데이비슨의 홈런은 동점 상황을 뒤집는 역전 스리런! | 9.30 | 크보모먼트 BY 삼진제약 | 야구 하이라이트",
-            "channel": "KBO"
+            "url": "https://www.tving.com/sports/contents/SB0000155719",
+            "title": "10월 7일 키움 데이비슨 주요 타격 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261007223829/thumbnail/SB0000155719.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=54944",
@@ -10495,14 +10504,16 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "t_BiTbYYAm8",
-            "title": "Keston Hiura 2022 Highlights",
-            "channel": "BrewCrewHighlights"
+            "url": "https://www.tving.com/sports/contents/SB0000155685",
+            "title": "10월 7일 역전 투런 홈런",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261007210014/thumbnail/SB0000155685.jpg"
           },
           {
-            "id": "ix1TbbjKcO0",
-            "title": "Keston Hiura 2019 Highlights",
-            "channel": "BrewCrewHighlights"
+            "url": "https://www.tving.com/sports/contents/SB0000155389",
+            "title": "10월 6일 추격 적시타",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261006194345/thumbnail/SB0000155389.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=56305",
@@ -10605,12 +10616,12 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "MIwZEzQBThA",
-            "title": "【ヒーローは福谷さん!!!】福谷浩司『移籍後初登板・初勝利…味方打線の反撃呼ぶ1回9球3者凡退！』",
+            "title": "닛폰햄 이적 후 첫 등판·첫 승",
             "channel": "(パーソル パ・リーグTV公式)PacificLeagueTV"
           },
           {
             "id": "Pt-vgP6SZXc",
-            "title": "【中日・福谷浩司】2014年シーズン奪三振集 リリーフ時代",
+            "title": "주니치 시절 2014 시즌 탈삼진 모음",
             "channel": "自由垢"
           }
         ],
@@ -10737,14 +10748,16 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "ZTsb_57X7zE",
-            "title": "[삼성 vs KT] 초구를 벼락같이 넘기는 KT 힐리어드의 선제 솔로 홈런! | 4.3 | 크보모먼트 | 야구 하이라이트",
-            "channel": "KBO"
+            "url": "https://www.tving.com/sports/contents/SB0000155712",
+            "title": "10월 7일 시즌 42호 만루 홈런",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261007222832/thumbnail/SB0000155712.jpg"
           },
           {
-            "id": "whoBvLzW-60",
-            "title": "RE-SIGNED! 샘 힐리어드 [위즈티비]",
-            "channel": "kt wiz - 위즈TV"
+            "url": "https://www.tving.com/sports/contents/SB0000163134",
+            "title": "11월 4일 한국시리즈 슈퍼 캐치",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261104215110/thumbnail/SB0000163134.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=56034",
@@ -10817,14 +10830,16 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "g5r2YfK0YLs",
-            "title": "Davis Daniel 2024 Highlights",
-            "channel": "Tinsley Performance"
+            "url": "https://www.tving.com/sports/contents/SB0000150481",
+            "title": "9월 24일 7이닝 무실점 10탈삼진 주요 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260924204100/thumbnail/SB0000150481.jpg"
           },
           {
-            "id": "FtFLkQ9Btxs",
-            "title": "デービス・ダニエル (Davis Daniel) 2025年全球種別投球",
-            "channel": "にっきーろぺす"
+            "url": "https://www.tving.com/sports/contents/SB0000153029",
+            "title": "9월 30일 개인 최다 11탈삼진 주요 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260930225958/thumbnail/SB0000153029.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56002",
@@ -10961,13 +10976,14 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "0yd693dakoo",
-            "title": "kt위즈 새 아시아쿼터 선수 \"루이스 소프 \" 투구모음 및 분석",
+            "title": "루이스 소프 실전 투구 모음",
             "channel": "국대오승환"
           },
           {
-            "id": "QQskaQz60sg",
-            "title": "Lewis Thorpe | 94 MPH Slow Motion Pitching Mechanics",
-            "channel": "Morrie Silver"
+            "url": "https://www.mlb.com/video/thorpe-strikes-out-hicks",
+            "title": "미네소타 시절 에런 힉스 상대 헛스윙 삼진",
+            "channel": "MLB",
+            "thumbnail": "https://img.mlbstatic.com/mlb-images/image/private/ar_16:9,g_auto,q_auto:good,w_1536,c_fill,f_jpg/mlb/mum8dwkiiaq48atsamx3"
           }
         ],
         "stats_source": "https://lmb.com.mx/jugador/626929",
@@ -11158,12 +11174,12 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "qxXcO98uN8g",
-            "title": "SSG Landers リース・ハインズ  (Rece Hinds) 2026年安打集&守備集",
+            "title": "2026 안타·수비 하이라이트",
             "channel": "にっきーろぺす"
           },
           {
             "id": "lgIXBeezdz8",
-            "title": "2 career games, 5 XBH! What a start to Rece Hinds’ MLB career!",
+            "title": "MLB 데뷔 두 경기 장타 5개",
             "channel": "MLB"
           }
         ],
@@ -11302,12 +11318,12 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "a2GrlLZWcFU",
-            "title": "롯데 이이무라 쇼타 투구 영상",
+            "title": "롯데 이이무라 쇼타 투구 모음",
             "channel": "KBO클래식"
           },
           {
             "id": "nD09lmkQYMY",
-            "title": "이이무라의 롯데 불펜 등판 장면",
+            "title": "7회 무실점 투구 하이라이트",
             "channel": "야구함보까"
           }
         ]
@@ -11367,12 +11383,16 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "nF18v8BR5tE",
-            "title": "2025 한국시리즈 1차전 톨허스트 투구 분석"
+            "url": "https://www.tving.com/sports/contents/SB0000128352",
+            "title": "8월 19일 7이닝 무실점 주요 투구 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260819230443/thumbnail/SB0000128352.jpg"
           },
           {
-            "id": "McODqZR_stA",
-            "title": "2025 한국시리즈 5차전 현장 하이라이트"
+            "url": "https://www.tving.com/sports/contents/SB0000158265",
+            "title": "10월 17일 직접 병살로 위기 탈출",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261017155506/thumbnail/SB0000158265.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55130",
@@ -11488,12 +11508,16 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "0QtetYhNSyU",
-            "title": "삼성 구단 영상 · KT전 6이닝 무실점"
+            "url": "https://www.tving.com/sports/contents/SB0000105434",
+            "title": "6월 11일 KT전 주요 투구 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260611224134/thumbnail/SB0000105434.jpg"
           },
           {
-            "id": "XUUdMojN0To",
-            "title": "LG전 현장 투구 영상"
+            "url": "https://www.tving.com/sports/contents/SB0000103440",
+            "title": "6월 5일 2탈삼진 삼자범퇴",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260605192946/thumbnail/SB0000103440.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56464",
@@ -11638,8 +11662,15 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
-            "id": "qWQDqQmsvB4",
-            "title": "2026 준플레이오프 3차전 시라카와 투구"
+            "id": "aHIWz5VByMM",
+            "title": "10월 20일 포스트시즌 5이닝 9탈삼진",
+            "channel": "KBO"
+          },
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000145499",
+            "title": "9월 13일 시즌 최다 8탈삼진",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260913213601/thumbnail/SB0000145499.jpg"
           }
         ],
         "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=54843",
@@ -11852,10 +11883,16 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
+            "url": "https://www.tving.com/sports/contents/SB0000150483",
+            "title": "9월 24일 롯데 로드리게스 주요 투구 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260924204634/thumbnail/SB0000150483.jpg"
+          },
+          {
             "url": "https://www.tving.com/sports/contents/SB0000080499",
-            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260328154708/thumbnail/SB0000080499.jpg",
-            "title": "로드리게스 KBO 데뷔전 5이닝 무실점",
-            "channel": "TVING"
+            "title": "KBO 데뷔전 5이닝 무실점",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260328154708/thumbnail/SB0000080499.jpg"
           }
         ]
       },
@@ -11983,10 +12020,16 @@ window.STOVE_DATA = {
         ],
         "videos": [
           {
+            "url": "https://www.tving.com/sports/contents/SB0000149073",
+            "title": "9월 22일 7이닝 무실점 11탈삼진 주요 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260922220903/thumbnail/SB0000149073.jpg"
+          },
+          {
             "url": "https://www.tving.com/sports/contents/SB0000106191",
-            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260614174359/thumbnail/SB0000106191.jpg",
-            "title": "비슬리, LG전 탈삼진으로 무실점 이닝",
-            "channel": "TVING"
+            "title": "LG전 삼진으로 마무리한 무실점 이닝",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260614174359/thumbnail/SB0000106191.jpg"
           }
         ]
       },
@@ -12157,10 +12200,16 @@ window.STOVE_DATA = {
         },
         "videos": [
           {
-            "url": "https://www.tving.com/sports/contents/SB0000083823",
-            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260410200652/thumbnail/SB0000083823.jpg",
-            "title": "네일의 한화전 2타자 연속 탈삼진",
-            "channel": "TVING"
+            "url": "https://www.tving.com/sports/contents/SB0000161195",
+            "title": "10월 30일 포스트시즌 5이닝 1실점",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261030201546/thumbnail/SB0000161195.jpg"
+          },
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000109152",
+            "title": "키움전 7이닝 무실점",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260625210901/thumbnail/SB0000109152.jpg"
           }
         ],
         "awards": [
@@ -12318,10 +12367,16 @@ window.STOVE_DATA = {
         },
         "videos": [
           {
-            "url": "https://www.tving.com/sports/contents/SB0000161852",
-            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261101164256/thumbnail/SB0000161852.jpg",
-            "title": "올러 선발 · KIA-삼성 플레이오프 5차전 하이라이트",
-            "channel": "TVING"
+            "url": "https://www.tving.com/sports/contents/SB0000158804",
+            "title": "10월 18일 포스트시즌 첫 등판 주요 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261018174540/thumbnail/SB0000158804.jpg"
+          },
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000139037",
+            "title": "9월 4일 상대 선발 타자 전원 탈삼진",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260904204932/thumbnail/SB0000139037.jpg"
           }
         ]
       },
@@ -12395,14 +12450,14 @@ window.STOVE_DATA = {
         "videos": [
           {
             "id": "lK8w3ztvS0A",
-            "title": "카스트로의 시즌 19호 3점 홈런",
+            "title": "10월 9일 시즌 19호 스리런",
             "channel": "KBO"
           },
           {
-            "url": "https://www.tving.com/sports/contents/SB0000132768",
-            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260826202530/thumbnail/SB0000132768.jpg",
-            "title": "카스트로의 롯데전 투런 홈런",
-            "channel": "TVING"
+            "url": "https://www.tving.com/sports/contents/SB0000159250",
+            "title": "10월 20일 포스트시즌 만루 위기를 막은 수비",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261020212724/thumbnail/SB0000159250.jpg"
           }
         ]
       },
@@ -12591,9 +12646,16 @@ window.STOVE_DATA = {
         },
         "videos": [
           {
-            "id": "WCzHh3S5ukw",
-            "title": "후라도의 복귀전 투구 기록과 경기 요약",
-            "channel": "HONEY TV"
+            "url": "https://www.tving.com/sports/contents/SB0000163763",
+            "title": "11월 6일 한국시리즈 7이닝 1실점 주요 장면",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261106215514/thumbnail/SB0000163763.jpg"
+          },
+          {
+            "url": "https://www.tving.com/sports/contents/SB0000150137",
+            "title": "9월 24일 6이닝 무실점",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260924190419/thumbnail/SB0000150137.jpg"
           }
         ],
         "career_source": "https://www.mlb.com/player/ariel-jurado-642558",
@@ -12712,9 +12774,15 @@ window.STOVE_DATA = {
         },
         "videos": [
           {
-            "id": "yIuR6fpaUyw",
-            "title": "디아즈의 KBO 한 시즌 최다 타점 도전",
-            "channel": "SBS 뉴스"
+            "url": "https://www.tving.com/sports/contents/SB0000163315",
+            "title": "11월 4일 한국시리즈 4안타 2타점",
+            "channel": "TVING · KBO",
+            "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261104234639/thumbnail/SB0000163315.jpg"
+          },
+          {
+            "id": "y3EjGe4boVQ",
+            "title": "10월 27일 포스트시즌 투런 홈런",
+            "channel": "KBO"
           }
         ],
         "career_source": "https://www.mlb.com/player/lewin-diaz-650331",

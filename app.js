@@ -932,6 +932,10 @@
         && /^https:\/\/image\.tving\.com\/ntgs\/sports\/kbo\/clip\/\d+\/thumbnail\/SB\d+\.jpg$/.test(video.thumbnail)) {
       return {...video, href: video.url};
     }
+    if (/^https:\/\/www\.mlb\.com\/(?:[a-z0-9-]+\/)?video\/[a-z0-9-]+$/.test(video.url)
+        && /^https:\/\/img\.mlbstatic\.com\/mlb-images\/image\/(?:upload|private)\/[\w:.,-]+\/mlb\/[\w-]+$/.test(video.thumbnail)) {
+      return {...video, href: video.url};
+    }
     return null;
   }
   function foreignProfile(player) {
@@ -942,7 +946,7 @@
     const scope = rows[0]?.league === "KBO" ? "KBO 정규시즌 기록" : "해외 정규시즌 기록";
     const metrics = foreignMetrics[kind].filter(([key]) => rows.some(({stats}) =>
       stats[key] != null && stats[key] !== "" && stats[key] !== "—"));
-    const videos = (detail.videos || []).map(foreignVideo).filter(Boolean).slice(0, 3);
+    const videos = (detail.videos || []).map(foreignVideo).filter(Boolean).slice(0, 2);
     const source = safeUrl(player.contract?.source_url || player.source_url);
     const announcement = player.contract_status === "confirmed" && source !== "#"
       ? profileAnnouncement(player, "계약 확정", source, player.source_title || `${player.full_name} 계약 발표`)
