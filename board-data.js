@@ -172,14 +172,38 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-14T12:40:00+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-16",
-    "as_of": "2026-12-16T13:10:59+09:00",
-    "updated_at": "2026-12-16T13:10:59+09:00",
+    "checked_on": "2026-12-17",
+    "as_of": "2026-12-17T19:08:09+09:00",
+    "updated_at": "2026-12-17T19:08:09+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kia",
+            "published_on": "2026-12-17",
+            "published_at": "2026-12-17T12:01:00+09:00",
+            "source_name": "스포츠경향",
+            "reporter": "김은진",
+            "team_context": "첫 대면 · 조건 제시 전",
+            "title": "김호령, 16일 KIA와 첫 대면…FA 조건 제시는 다음 협상으로",
+            "summary": "이번 FA 계약의 기간과 금액은 아직 제시되지 않았다. 스포츠경향에 따르면 김호령은 16일 저녁 KIA와 처음 만나 시장 상황을 설명했고, 구단은 잔류 의사를 전한 뒤 구체적인 조건 제시를 미뤘다.",
+            "url": "https://sports.khan.co.kr/article/202612171201013"
+          },
+          {
+            "tier": "reported",
+            "team_key": "kia",
+            "published_on": "2026-12-17",
+            "published_at": "2026-12-17T00:29:00+09:00",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "김근한",
+            "team_context": "첫 대면 · 조건 제시 전",
+            "title": "김호령, 귀국 뒤 KIA와 처음 얼굴 맞대고 잔류 논의",
+            "summary": "이번 FA 계약 기간과 금액은 공개되지 않았다. 엑스포츠뉴스는 김호령이 16일 KIA와 처음 대면했고, FA 신청 전 논의했던 다년계약을 참고해 잔류 조건을 다시 논의한다고 전했다.",
+            "url": "https://www.xportsnews.com/article/2229691"
+          },
           {
             "tier": "reported",
             "team_key": "kiwoom",
@@ -322,7 +346,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kia": "이번 주 대면 협상",
+          "kia": "첫 대면 · 조건 제시 전",
           "kiwoom": "시장 동향 주시"
         },
         "contact_team_keys": [
