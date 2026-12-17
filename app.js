@@ -803,12 +803,17 @@
         ? `${Math.floor(amount / 10000).toLocaleString("ko-KR")}만${thousands ? " " + thousands.toLocaleString("ko-KR") : ""} 달러`
         : `${amount.toLocaleString("ko-KR")} 달러`;
     };
+    const singleGuarantee = contract.guaranteed != null && (contract.total == null || contract.guaranteed === contract.total);
+    const amountLabel = singleGuarantee ? "보장액"
+      : contract.max_total || contract.options > 0 ? "최대 총액"
+      : contract.total == null && contract.salary != null ? "연봉" : "총액";
     return `<section class="profile-section profile-side-card foreign-contract">
       <h3>KBO 계약</h3>
       <dl class="profile-facts">
         <dt>구단</dt><dd>${esc(team.label)}</dd>
         <dt>계약 기간</dt><dd>${esc(contract.term || data.foreign.season + "시즌")}</dd>
-        <dt>${contract.total == null && contract.salary != null ? "연봉" : contract.max_total || contract.options > 0 ? "최대 총액" : "총액"}</dt><dd>${esc(usd(contract.total ?? contract.salary))}</dd>
+        <dt>${amountLabel}</dt><dd>${esc(usd(contract.total ?? contract.guaranteed ?? contract.salary))}</dd>
+        ${contract.guaranteed != null && !singleGuarantee ? `<dt>보장액</dt><dd>${esc(usd(contract.guaranteed))}</dd>` : ""}
         <dt>계약금</dt><dd>${esc(usd(contract.signing_bonus))}</dd>
         ${contract.salary != null && contract.total != null ? `<dt>연봉</dt><dd>${esc(usd(contract.salary))}</dd>` : ""}
         ${contract.options != null ? `<dt>인센티브</dt><dd>${esc(usd(contract.options))}</dd>` : ""}

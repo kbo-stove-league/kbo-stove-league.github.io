@@ -7941,8 +7941,8 @@ window.STOVE_DATA = {
   },
   "foreign": {
     "season": 2027,
-    "checked_on": "2026-12-11",
-    "updated_at": "2026-12-11T16:47:52+09:00",
+    "checked_on": "2026-12-17",
+    "updated_at": "2026-12-17T19:03:34+09:00",
     "details": {
       "f-lg-01": {
         "native_name": "Tristan Robert Beck",
@@ -12369,6 +12369,330 @@ window.STOVE_DATA = {
             "channel": "TVING"
           }
         ]
+      },
+      "f-samsung-02": {
+        "native_name": "Ariel Jurado",
+        "headline": "투심과 체인지업을 섞어 타이밍을 빼앗는 삼성의 우완 선발",
+        "size": "188cm · 109kg",
+        "schools": [
+          "파나마 산후다스 타데오 고교"
+        ],
+        "career": [
+          "텍사스 레인저스",
+          "뉴욕 메츠"
+        ],
+        "kbo_teams": [
+          "키움 (2023~2024)",
+          "삼성 (2025~2026)",
+          "2027 계약 · 삼성"
+        ],
+        "awards": [
+          "2026 KBO 플레이오프 MVP"
+        ],
+        "hand": "우완",
+        "arm_slot": "스리쿼터",
+        "arm_slot_source": "https://bomdelab.com/players/53375/",
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "삼성",
+            "stats": {
+              "G": "24",
+              "IP": "150",
+              "ERA": "3.54",
+              "WHIP": "1.25",
+              "W": "9",
+              "L": "3",
+              "SO": "98",
+              "BB": "31",
+              "SV": "0",
+              "HLD": "0"
+            }
+          },
+          {
+            "season": "2025",
+            "league": "KBO",
+            "team": "삼성",
+            "stats": {
+              "G": "30",
+              "IP": "197 1/3",
+              "ERA": "2.60",
+              "WHIP": "1.08",
+              "W": "15",
+              "L": "8",
+              "SO": "142",
+              "BB": "36",
+              "SV": "0",
+              "HLD": "0"
+            }
+          },
+          {
+            "season": "2024",
+            "league": "KBO",
+            "team": "키움",
+            "stats": {
+              "G": "30",
+              "IP": "190 1/3",
+              "ERA": "3.36",
+              "WHIP": "1.14",
+              "W": "10",
+              "L": "8",
+              "SO": "169",
+              "BB": "32",
+              "SV": "0",
+              "HLD": "0"
+            }
+          },
+          {
+            "season": "2023",
+            "league": "KBO",
+            "team": "키움",
+            "stats": {
+              "G": "30",
+              "IP": "183 2/3",
+              "ERA": "2.65",
+              "WHIP": "1.12",
+              "W": "11",
+              "L": "8",
+              "SO": "147",
+              "BB": "41",
+              "SV": "0",
+              "HLD": "0"
+            }
+          }
+        ],
+        "advanced": {
+          "rows": [
+            {
+              "season": 2026,
+              "league": "KBO",
+              "fip": "4.43",
+              "k": "15.4%",
+              "bb": "4.9%",
+              "war": "4.03"
+            },
+            {
+              "season": 2025,
+              "league": "KBO",
+              "fip": "3.79",
+              "k": "18.1%",
+              "bb": "4.6%",
+              "war": "7.31"
+            },
+            {
+              "season": 2024,
+              "league": "KBO",
+              "fip": "3.87",
+              "k": "21.7%",
+              "bb": "4.1%",
+              "war": "5.55"
+            },
+            {
+              "season": 2023,
+              "league": "KBO",
+              "fip": "3.14",
+              "k": "19.3%",
+              "bb": "5.4%",
+              "war": "5.48"
+            }
+          ],
+          "note": "기본 성적은 KBO 공식 기록, FIP·K%·BB%·WAR·wRC+는 봄데연구소 집계입니다.",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/53375/"
+          }
+        },
+        "pitch_mix": {
+          "scope": "2026 KBO 정규시즌 · 전체 타자 상대",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/53375/"
+          },
+          "rows": [
+            {
+              "pitch": "투심",
+              "usage": "24.3%",
+              "velocity": "145.8",
+              "value": "+0.92"
+            },
+            {
+              "pitch": "체인지업",
+              "usage": "23.4%",
+              "velocity": "136.1",
+              "value": "+1.79"
+            },
+            {
+              "pitch": "포심",
+              "usage": "19.3%",
+              "velocity": "146.3",
+              "value": "-0.98"
+            },
+            {
+              "pitch": "슬라이더",
+              "usage": "16.9%",
+              "velocity": "134.2",
+              "value": "+0.18"
+            },
+            {
+              "pitch": "커터",
+              "usage": "9.2%",
+              "velocity": "139.2",
+              "value": "+0.69"
+            },
+            {
+              "pitch": "커브",
+              "usage": "7.0%",
+              "velocity": "128.4",
+              "value": "+2.29"
+            }
+          ]
+        },
+        "scouting": {
+          "strength": "2026 정규시즌 볼넷률 4.9%. 체인지업으로 피OPS .611을 기록했다.",
+          "risk": "2026년 탈삼진율이 15.4%로 전년 18.1%보다 낮아졌다.",
+          "source": "https://bomdelab.com/players/53375/"
+        },
+        "videos": [
+          {
+            "id": "WCzHh3S5ukw",
+            "title": "후라도의 복귀전 투구 기록과 경기 요약",
+            "channel": "HONEY TV"
+          }
+        ],
+        "career_source": "https://www.mlb.com/player/ariel-jurado-642558",
+        "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=53375",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=53375",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=53375",
+        "sources": [
+          "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017390",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=53375",
+          "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=53375",
+          "https://bomdelab.com/players/53375/",
+          "https://www.mlb.com/player/ariel-jurado-642558"
+        ]
+      },
+      "f-samsung-03": {
+        "native_name": "Lewin Díaz",
+        "headline": "홈런과 장타로 중심타선의 득점을 만드는 좌타 1루수",
+        "size": "188cm · 105kg",
+        "schools": [
+          "도미니카 다니엘 스미스 고교"
+        ],
+        "career": [
+          "마이애미 말린스"
+        ],
+        "kbo_teams": [
+          "삼성 (2024~2026)",
+          "2027 계약 · 삼성"
+        ],
+        "awards": [
+          "2025 홈런·타점 1위",
+          "2025 1루수 KBO 수비상"
+        ],
+        "hand": "좌타",
+        "throw_bat": "좌투좌타",
+        "records": [
+          {
+            "season": "2026",
+            "league": "KBO",
+            "team": "삼성",
+            "stats": {
+              "G": "144",
+              "PA": "625",
+              "AVG": ".305",
+              "OBP": ".384",
+              "SLG": ".510",
+              "OPS": ".894",
+              "HR": "26",
+              "RBI": "129",
+              "SB": "2"
+            }
+          },
+          {
+            "season": "2025",
+            "league": "KBO",
+            "team": "삼성",
+            "stats": {
+              "G": "144",
+              "PA": "628",
+              "AVG": ".314",
+              "OBP": ".381",
+              "SLG": ".644",
+              "OPS": "1.025",
+              "HR": "50",
+              "RBI": "158",
+              "SB": "1"
+            }
+          },
+          {
+            "season": "2024",
+            "league": "KBO",
+            "team": "삼성",
+            "stats": {
+              "G": "29",
+              "PA": "118",
+              "AVG": ".282",
+              "OBP": ".331",
+              "SLG": ".518",
+              "OPS": ".849",
+              "HR": "7",
+              "RBI": "19",
+              "SB": "0"
+            }
+          }
+        ],
+        "advanced": {
+          "rows": [
+            {
+              "season": 2026,
+              "league": "KBO",
+              "wrc": "128",
+              "war": "3.18"
+            },
+            {
+              "season": 2025,
+              "league": "KBO",
+              "wrc": "161",
+              "war": "5.53"
+            },
+            {
+              "season": 2024,
+              "league": "KBO",
+              "wrc": "107",
+              "war": "0.27"
+            }
+          ],
+          "note": "기본 성적은 KBO 공식 기록, FIP·K%·BB%·WAR·wRC+는 봄데연구소 집계입니다.",
+          "source": {
+            "name": "봄데연구소",
+            "url": "https://bomdelab.com/players/54400/"
+          }
+        },
+        "scouting": {
+          "strength": "2026년 26홈런·129타점과 출루율 .384로 장타와 출루를 겸했다.",
+          "risk": "홈런이 2025년 50개에서 2026년 26개로 줄어 장타력 반등이 관건이다.",
+          "source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=54400"
+        },
+        "videos": [
+          {
+            "id": "yIuR6fpaUyw",
+            "title": "디아즈의 KBO 한 시즌 최다 타점 도전",
+            "channel": "SBS 뉴스"
+          }
+        ],
+        "career_source": "https://www.mlb.com/player/lewin-diaz-650331",
+        "profile_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=54400",
+        "stats_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=54400",
+        "hand_source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=54400",
+        "sources": [
+          "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017390",
+          "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=54400",
+          "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=54400",
+          "https://bomdelab.com/players/54400/",
+          "https://www.mlb.com/player/lewin-diaz-650331",
+          "https://www.koreabaseball.com/Player/Awards/DefensePrize.aspx"
+        ]
       }
     },
     "players": [
@@ -13246,6 +13570,61 @@ window.STOVE_DATA = {
         "new_signing": false,
         "country": "베네수엘라",
         "flag": "assets/flags/ve.png"
+      },
+      {
+        "id": "f-samsung-02",
+        "team_key": "samsung",
+        "name": "후라도",
+        "full_name": "아리엘 후라도",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 1700000,
+          "guaranteed": 1600000,
+          "source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017390",
+          "options": 100000
+        },
+        "announcement_date": "2026-12-17",
+        "source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017390",
+        "source_title": "삼성 라이온즈, 아리엘 후라도·르윈 디아즈와 재계약",
+        "source_type": "club_announcement",
+        "photo": "assets/players/foreign-f-samsung-02.jpg",
+        "photo_source_url": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=53375",
+        "photo_kind": "official",
+        "photo_display": null,
+        "position": "투수",
+        "new_signing": false,
+        "country": "파나마",
+        "flag": "assets/flags/pa.png"
+      },
+      {
+        "id": "f-samsung-03",
+        "team_key": "samsung",
+        "name": "디아즈",
+        "full_name": "르윈 디아즈",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 1400000,
+          "guaranteed": 1400000,
+          "source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017390"
+        },
+        "announcement_date": "2026-12-17",
+        "source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017390",
+        "source_title": "삼성 라이온즈, 아리엘 후라도·르윈 디아즈와 재계약",
+        "source_type": "club_announcement",
+        "photo": "assets/players/foreign-f-samsung-03.jpg",
+        "photo_source_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=54400",
+        "photo_kind": "official",
+        "photo_display": null,
+        "position": "1루수",
+        "new_signing": false,
+        "country": "도미니카공화국",
+        "flag": "assets/flags/do.png"
       }
     ]
   },
