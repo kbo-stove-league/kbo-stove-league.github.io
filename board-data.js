@@ -172,14 +172,26 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-14T12:40:00+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-17",
-    "as_of": "2026-12-17T19:12:43+09:00",
-    "updated_at": "2026-12-17T19:12:43+09:00",
+    "checked_on": "2026-12-18",
+    "as_of": "2026-12-18T00:40:54+09:00",
+    "updated_at": "2026-12-18T00:40:54+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kiwoom",
+            "published_on": "2026-12-17",
+            "published_at": "2026-12-17T16:30:00+09:00",
+            "source_name": "더게이트",
+            "reporter": "배지헌",
+            "team_context": "내부 검토 · 미접촉",
+            "title": "키움, 김호령 영입을 내부 검토했으나 실제 접촉은 없었다고 보도",
+            "summary": "키움의 계약 기간·금액 제시는 확인되지 않았다. 더게이트는 키움이 영입을 내부적으로 검토했으나 실제 접촉은 하지 않았다는 것이 구단의 공식 입장이라고 보도했다.",
+            "url": "https://www.spochoo.com/news/articleView.html?idxno=133076"
+          },
           {
             "tier": "reported",
             "team_key": "kia",
@@ -347,7 +359,7 @@ window.STOVE_DATA = {
         ],
         "team_labels": {
           "kia": "첫 대면 · 조건 제시 전",
-          "kiwoom": "시장 동향 주시"
+          "kiwoom": "내부 검토 · 미접촉"
         },
         "contact_team_keys": [
           "kia"
@@ -356,6 +368,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0012",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "lg",
+            "published_on": "2026-12-17",
+            "published_at": "2026-12-17T15:25:00+09:00",
+            "source_name": "스포티비뉴스",
+            "reporter": "신원철",
+            "team_context": "두 차례 면담 · 조건 조율",
+            "title": "박동원, LG와 두 차례 면담…구체적인 계약 조건은 미공개",
+            "summary": "구체적인 제안 기간과 금액은 공개되지 않았다. 스포티비뉴스는 박동원과 LG가 두 차례 만났고, 4년보다 짧은 기간을 제시했다는 관측이 업계에서 나왔다고 전했다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025627"
+          },
           {
             "tier": "reported",
             "team_key": "lg",
@@ -518,7 +542,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "4년 보장 없는 제안 보도"
+          "lg": "두 차례 면담 · 조건 조율"
         },
         "contact_team_keys": [
           "lg"
