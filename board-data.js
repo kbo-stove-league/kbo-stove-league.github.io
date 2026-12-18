@@ -14173,12 +14173,12 @@ window.STOVE_DATA = {
         "source_url": "https://www.ncdinos.com/dinos/notice/view.do?seq=542014",
         "source_title": "NC 다이노스, 외국인 투수로 제이슨 알렉산더 영입",
         "source_type": "club_announcement",
-        "photo": "assets/players/composites/f-nc-02.png",
+        "photo": "assets/players/composites/f-nc-02-upright.png",
         "photo_source_url": "https://www.ncdinos.com/dinos/notice/view.do?seq=542014",
         "photo_kind": "ai_uniform_composite",
         "photo_display": {
           "scale": 1.03,
-          "x": 52,
+          "x": 50,
           "y": 47
         },
         "position": "투수",
