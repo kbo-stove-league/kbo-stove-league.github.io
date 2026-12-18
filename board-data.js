@@ -13869,18 +13869,19 @@ window.STOVE_DATA = {
         "source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017391",
         "source_title": "삼성 라이온즈, 외국인투수 브라이언 마타 영입",
         "source_type": "club_announcement",
-        "photo": "assets/players/foreign-f-samsung-04.png",
-        "photo_source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017391",
-        "photo_kind": "club_provided_press_portrait",
+        "photo": "assets/players/composites/f-samsung-04.png",
+        "photo_source_url": "https://www.milb.com/player/bryan-mata-667356",
+        "photo_kind": "ai_uniform_composite",
         "photo_display": {
-          "scale": 1.18,
-          "x": 55,
-          "y": 13
+          "scale": 1.1,
+          "x": 50,
+          "y": 45
         },
         "position": "투수",
         "new_signing": true,
         "country": "베네수엘라",
-        "flag": "assets/flags/ve.png"
+        "flag": "assets/flags/ve.png",
+        "photo_reference_year": null
       }
     ]
   },
