@@ -173,8 +173,8 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-18",
-    "as_of": "2026-12-18T00:40:54+09:00",
-    "updated_at": "2026-12-18T00:40:54+09:00",
+    "as_of": "2026-12-18T14:57:45+09:00",
+    "updated_at": "2026-12-18T14:57:45+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
@@ -553,6 +553,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "doosan",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T01:55:00+09:00",
+            "source_name": "엑스포츠뉴스",
+            "reporter": "양정웅",
+            "team_context": "잔류 협상 진전 보도",
+            "title": "정수빈·두산, 잔류 공감대 형성 뒤 협상 진전 보도",
+            "summary": "구체적인 계약 기간과 금액은 공개되지 않았다. 엑스포츠뉴스는 정수빈과 두산이 잔류에 공감대를 형성한 뒤 최근 협상에 진전이 있었다고 전했다.",
+            "url": "https://www.xportsnews.com/article/2229986"
+          },
+          {
+            "tier": "reported",
             "title": "두산, 이번 주 정수빈·박치국과 잔류 협상",
             "source_name": "엑스포츠뉴스",
             "reporter": "김근한",
@@ -656,7 +668,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "이번 주 잔류 협상"
+          "doosan": "잔류 협상 진전 보도"
         },
         "contact_team_keys": [
           "doosan"
@@ -735,6 +747,18 @@ window.STOVE_DATA = {
           {
             "tier": "reported",
             "team_key": "hanwha",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T08:13:00+09:00",
+            "source_name": "OSEN · 조선비즈 게재",
+            "reporter": "조은혜",
+            "team_context": "잔류 협상 진전 더뎌",
+            "title": "한화·최재훈 협상, 뚜렷한 진전 없이 장기화 가능성",
+            "summary": "이번 협상의 제안 기간과 금액은 공개되지 않았다. OSEN은 한화가 조건이 맞으면 최재훈과 동행을 이어갈 기조지만, 샐러리캡 여력을 검토하면서 협상이 길어질 수 있다고 전했다.",
+            "url": "https://biz.chosun.com/sports/baseball/2026/12/18/GM3DQZJUGRSWKYTFGZQTENRQGY/"
+          },
+          {
+            "tier": "reported",
+            "team_key": "hanwha",
             "published_on": "2026-12-13",
             "published_at": "2026-12-13T11:31:38+09:00",
             "source_name": "스포츠월드",
@@ -778,7 +802,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "hanwha": "잔류 조건 조율"
+          "hanwha": "잔류 협상 진전 더뎌"
         },
         "contact_team_keys": [
           "hanwha"
