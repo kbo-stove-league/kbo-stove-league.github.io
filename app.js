@@ -423,9 +423,8 @@
         ...data.players.map(player => [`${player.name} · 프로필 사진`, player.profile_url]),
         ...data.foreign.players.map(player => [`${player.name} · ${player.photo_kind === "ai_uniform_composite" ? "AI 합성에 사용한 프로필 원본" : "프로필 사진"}`, player.photo_source_url]),
       ]),
-      sourceGroup("선수 영상", foreignDetails.flatMap(([, detail]) => (detail.videos || []).map(video =>
-        [`${video.channel || "YouTube"} · ${video.title}`, `https://www.youtube.com/watch?v=${video.id}`]
-      ))),
+      sourceGroup("선수 영상", foreignDetails.flatMap(([, detail]) => (detail.videos || [])
+        .map(foreignVideo).filter(Boolean).map(video => [`${video.channel || "YouTube"} · ${video.title}`, video.href]))),
     ].join("");
   }
   const sourcesDialog = document.getElementById("sources-dialog");

@@ -179,13 +179,25 @@ window.STOVE_DATA = {
   },
   "fa_watch": {
     "checked_on": "2026-12-18",
-    "as_of": "2026-12-18T17:09:07+09:00",
-    "updated_at": "2026-12-18T17:09:07+09:00",
+    "as_of": "2026-12-18T20:50:07+09:00",
+    "updated_at": "2026-12-18T20:50:07+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "nc",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T15:06:41+09:00",
+            "source_name": "일요신문",
+            "reporter": "이영미",
+            "team_context": "관심 보도 · 접촉 미확인",
+            "title": "김호령에 NC 관심 보도 · 선수와의 접촉은 확인되지 않아",
+            "summary": "NC가 김호령에게 제안한 기간이나 금액은 확인되지 않았다. 일요신문은 NC가 관심을 부정하지 않았지만 선수와 직접 접촉했는지에 대해서는 밝히지 않았다고 보도했다.",
+            "url": "https://ilyo.co.kr/?ac=article_view&entry_id=514134"
+          },
           {
             "tier": "reported",
             "team_key": "kiwoom",
@@ -365,7 +377,8 @@ window.STOVE_DATA = {
         ],
         "team_labels": {
           "kia": "첫 대면 · 조건 제시 전",
-          "kiwoom": "내부 검토 · 미접촉"
+          "kiwoom": "내부 검토 · 미접촉",
+          "nc": "관심 보도 · 접촉 미확인"
         },
         "contact_team_keys": [
           "kia"
@@ -374,6 +387,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0012",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "lg",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T15:06:41+09:00",
+            "source_name": "일요신문",
+            "reporter": "이영미",
+            "team_context": "최종 제안 · 답변 대기",
+            "title": "LG 단장, 박동원에게 최종 제안 후 답변 기다리는 중",
+            "summary": "LG가 전달한 최종 제안의 기간과 금액은 공개되지 않았다. 차명석 LG 단장은 일요신문에 두 차례 면담 후 최종 제안을 전달했고 선수 측 답변을 기다리고 있다고 밝혔다.",
+            "url": "https://ilyo.co.kr/?ac=article_view&entry_id=514134"
+          },
           {
             "tier": "reported",
             "team_key": "lg",
@@ -560,7 +585,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "4년 완전 보장 없이 제안"
+          "lg": "최종 제안 · 답변 대기"
         },
         "contact_team_keys": [
           "lg"
@@ -8001,7 +8026,7 @@ window.STOVE_DATA = {
   "foreign": {
     "season": 2027,
     "checked_on": "2026-12-18",
-    "updated_at": "2026-12-18T17:09:07+09:00",
+    "updated_at": "2026-12-18T20:50:07+09:00",
     "details": {
       "f-lg-01": {
         "native_name": "Tristan Robert Beck",
@@ -12916,6 +12941,251 @@ window.STOVE_DATA = {
           "https://baseballsavant.mlb.com/savant-player/bryan-mata-667356",
           "https://www.milb.com/player/bryan-mata-667356"
         ]
+      },
+      "f-nc-02": {
+        "native_name": "Jason Raymond Alexander",
+        "headline": "체인지업과 투심으로 타이밍을 흔들고 땅볼을 만드는 우완 선발",
+        "size": "188cm · 102kg",
+        "schools": [
+          "카디널 뉴먼 고교",
+          "산타로사 주니어칼리지",
+          "롱비치 주립대",
+          "멘로 칼리지"
+        ],
+        "career": [
+          "LA 에인절스 산하 마이너리그",
+          "마이애미 말린스 산하 마이너리그",
+          "밀워키 브루어스",
+          "보스턴 레드삭스 산하 마이너리그",
+          "애슬레틱스",
+          "휴스턴 애스트로스"
+        ],
+        "kbo_teams": [
+          "2027 계약 · NC"
+        ],
+        "awards": [],
+        "hand": "우완",
+        "hand_source": "https://www.mlb.com/player/jason-alexander-669920",
+        "coverage_note": "2025~2026년은 MLB 정규시즌, 2024년은 트리플A 우스터 정규시즌 기록입니다.",
+        "records": [
+          {
+            "season": "2026",
+            "league": "MLB",
+            "team": "휴스턴",
+            "stats": {
+              "G": "4",
+              "GS": "2",
+              "IP": "18 1/3",
+              "ERA": "9.33",
+              "WHIP": "1.58",
+              "W": "1",
+              "L": "1",
+              "SO": "14",
+              "BB": "8",
+              "SV": "0",
+              "HLD": "0"
+            }
+          },
+          {
+            "season": "2025",
+            "league": "MLB",
+            "team": "애슬레틱스·휴스턴 합계",
+            "stats": {
+              "G": "18",
+              "GS": "13",
+              "IP": "77 1/3",
+              "ERA": "4.77",
+              "WHIP": "1.37",
+              "W": "4",
+              "L": "2",
+              "SO": "65",
+              "BB": "26",
+              "SV": "1",
+              "HLD": "0"
+            }
+          },
+          {
+            "season": "2024",
+            "league": "AAA",
+            "team": "우스터",
+            "stats": {
+              "G": "29",
+              "GS": "27",
+              "IP": "138 1/3",
+              "ERA": "4.42",
+              "WHIP": "1.32",
+              "W": "7",
+              "L": "6",
+              "SO": "129",
+              "BB": "39",
+              "SV": "0"
+            }
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://www.mlb.com/video/jason-alexander-s-six-scoreless-innings",
+            "thumbnail": "https://img.mlbstatic.com/mlb-images/image/upload/ar_16:9,g_auto,q_auto:good,w_1536,c_fill,f_jpg/mlb/qtsztrhxhirslmoevb8h",
+            "title": "2026년 미네소타전 6이닝 무실점·4탈삼진",
+            "channel": "MLB"
+          },
+          {
+            "url": "https://www.mlb.com/astros/video/jason-alexander-strikes-out-six-in-six-frames",
+            "thumbnail": "https://img.mlbstatic.com/mlb-images/image/upload/ar_16:9,g_auto,q_auto:good,w_1536,c_fill,f_jpg/mlb/yptwzrfgpu8hglldaskn",
+            "title": "2025년 볼티모어전 6이닝·6탈삼진",
+            "channel": "MLB"
+          }
+        ],
+        "pitch_mix": {
+          "scope": "2026년 MLB 정규시즌 299구 · Baseball Savant",
+          "source": "https://baseballsavant.mlb.com/savant-player/jason-alexander-669920",
+          "rows": [
+            {
+              "pitch": "체인지업",
+              "usage": "35.1%",
+              "velocity": "129.4",
+              "value": "+2"
+            },
+            {
+              "pitch": "투심",
+              "usage": "23.4%",
+              "velocity": "146.5",
+              "value": "0"
+            },
+            {
+              "pitch": "포심",
+              "usage": "23.1%",
+              "velocity": "147.3",
+              "value": "-3"
+            },
+            {
+              "pitch": "커터",
+              "usage": "7.4%",
+              "velocity": "137.4",
+              "value": "-1"
+            },
+            {
+              "pitch": "스위퍼",
+              "usage": "6.0%",
+              "velocity": "126.5",
+              "value": "-1"
+            },
+            {
+              "pitch": "슬라이더",
+              "usage": "5.0%",
+              "velocity": "131.6",
+              "value": "+1"
+            }
+          ],
+          "note": "구종가치는 Baseball Savant의 투수 기준 누적 Run Value입니다. 구속은 mph를 km/h로 환산했습니다."
+        },
+        "scouting": {
+          "strength": "2025년 MLB에서 체인지업으로 탈삼진 45개를 기록했고 이 구종의 피안타율은 .193",
+          "risk": "2026년 MLB 18⅓이닝에서 4홈런을 허용해 장타 억제가 변수",
+          "source": "https://www.mlb.com/player/jason-alexander-669920"
+        },
+        "stats_source": "https://baseballsavant.mlb.com/savant-player/jason-alexander-669920",
+        "profile_source": "https://www.mlb.com/player/jason-alexander-669920",
+        "sources": [
+          "https://www.ncdinos.com/dinos/notice/view.do?seq=542014",
+          "https://www.mlb.com/player/jason-alexander-669920",
+          "https://baseballsavant.mlb.com/savant-player/jason-alexander-669920"
+        ]
+      },
+      "f-nc-03": {
+        "native_name": "Édouard Julien",
+        "headline": "볼넷으로 출루하고 당겨 치는 장타를 더하는 좌타 내야수",
+        "size": "185cm · 88kg",
+        "schools": [
+          "오번대"
+        ],
+        "career": [
+          "미네소타 트윈스",
+          "콜로라도 로키스"
+        ],
+        "kbo_teams": [
+          "2027 계약 · NC"
+        ],
+        "awards": [],
+        "hand": "우투좌타",
+        "hand_source": "https://www.mlb.com/rockies/player/edouard-julien-666397",
+        "coverage_note": "2024~2026년 MLB 정규시즌 기록입니다. NC는 1루를 주 포지션으로 활용할 계획이며 2루도 소화할 수 있습니다.",
+        "records": [
+          {
+            "season": "2026",
+            "league": "MLB",
+            "team": "콜로라도",
+            "stats": {
+              "G": "88",
+              "PA": "276",
+              "AVG": ".208",
+              "OBP": ".322",
+              "SLG": ".292",
+              "OPS": ".614",
+              "HR": "3",
+              "RBI": "20",
+              "SB": "5"
+            }
+          },
+          {
+            "season": "2025",
+            "league": "MLB",
+            "team": "미네소타",
+            "stats": {
+              "G": "64",
+              "PA": "208",
+              "AVG": ".220",
+              "OBP": ".309",
+              "SLG": ".324",
+              "OPS": ".633",
+              "HR": "3",
+              "RBI": "12",
+              "SB": "0"
+            }
+          },
+          {
+            "season": "2024",
+            "league": "MLB",
+            "team": "미네소타",
+            "stats": {
+              "G": "94",
+              "PA": "301",
+              "AVG": ".199",
+              "OBP": ".292",
+              "SLG": ".323",
+              "OPS": ".615",
+              "HR": "8",
+              "RBI": "21",
+              "SB": "6"
+            }
+          }
+        ],
+        "videos": [
+          {
+            "url": "https://www.mlb.com/rockies/video/roki-sasaki-in-play-run-s-to-edouard-julien-x8497",
+            "thumbnail": "https://img.mlbstatic.com/mlb-images/image/upload/ar_16:9,g_auto,q_auto:good,w_1536,c_fill,f_jpg/mlb/uqclmirklldlz0wm8er8",
+            "title": "2026년 다저스전 사사키 로키 상대 장타",
+            "channel": "MLB"
+          },
+          {
+            "url": "https://www.mlb.com/twins/video/edouard-julien-homers-1-on-a-fly-ball-to-left-field-ys0chm",
+            "thumbnail": "https://img.mlbstatic.com/mlb-images/image/upload/ar_16:9,g_auto,q_auto:good,w_1536,c_fill,f_jpg/mlb/tgfhxauvzolvtw5a7oty",
+            "title": "2025년 디트로이트전 시즌 1호 홈런",
+            "channel": "MLB"
+          }
+        ],
+        "scouting": {
+          "strength": "마이너리그 통산 출루율 .426을 기록했고 2023년 MLB에서 16홈런을 친 선구안과 장타력",
+          "risk": "최근 두 MLB 시즌에 각각 3홈런을 기록해 장타 회복이 관건",
+          "source": "https://www.ncdinos.com/dinos/notice/view.do?seq=542015"
+        },
+        "stats_source": "https://baseballsavant.mlb.com/savant-player/edouard-julien-666397",
+        "profile_source": "https://www.mlb.com/rockies/player/edouard-julien-666397",
+        "sources": [
+          "https://www.ncdinos.com/dinos/notice/view.do?seq=542015",
+          "https://www.mlb.com/rockies/player/edouard-julien-666397",
+          "https://baseballsavant.mlb.com/savant-player/edouard-julien-666397"
+        ]
       }
     },
     "players": [
@@ -13881,6 +14151,73 @@ window.STOVE_DATA = {
         "new_signing": true,
         "country": "베네수엘라",
         "flag": "assets/flags/ve.png",
+        "photo_reference_year": null
+      },
+      {
+        "id": "f-nc-02",
+        "team_key": "nc",
+        "name": "알렉산더",
+        "full_name": "제이슨 알렉산더",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 900000,
+          "signing_bonus": 140000,
+          "salary": 560000,
+          "source_url": "https://www.ncdinos.com/dinos/notice/view.do?seq=542014",
+          "options": 200000
+        },
+        "announcement_date": "2026-12-18",
+        "source_url": "https://www.ncdinos.com/dinos/notice/view.do?seq=542014",
+        "source_title": "NC 다이노스, 외국인 투수로 제이슨 알렉산더 영입",
+        "source_type": "club_announcement",
+        "photo": "assets/players/composites/f-nc-02.png",
+        "photo_source_url": "https://www.ncdinos.com/dinos/notice/view.do?seq=542014",
+        "photo_kind": "ai_uniform_composite",
+        "photo_display": {
+          "scale": 1.03,
+          "x": 52,
+          "y": 47
+        },
+        "position": "투수",
+        "new_signing": true,
+        "country": "미국",
+        "flag": "assets/flags/us.png",
+        "photo_reference_year": 2026
+      },
+      {
+        "id": "f-nc-03",
+        "team_key": "nc",
+        "name": "줄리엔",
+        "full_name": "에드워드 줄리엔",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 1000000,
+          "signing_bonus": 200000,
+          "salary": 800000,
+          "source_url": "https://www.ncdinos.com/dinos/notice/view.do?seq=542015"
+        },
+        "announcement_date": "2026-12-18",
+        "source_url": "https://www.ncdinos.com/dinos/notice/view.do?seq=542015",
+        "source_title": "NC 다이노스, 외국인 타자로 에드워드 줄리엔 영입",
+        "source_type": "club_announcement",
+        "photo": "assets/players/composites/f-nc-03.png",
+        "photo_source_url": "https://www.mlb.com/rockies/player/edouard-julien-666397",
+        "photo_kind": "ai_uniform_composite",
+        "photo_display": {
+          "scale": 1.1,
+          "x": 50,
+          "y": 45
+        },
+        "position": "1루수",
+        "new_signing": true,
+        "country": "캐나다",
+        "flag": "assets/flags/ca.png",
         "photo_reference_year": null
       }
     ]
