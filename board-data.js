@@ -94,6 +94,12 @@ window.STOVE_DATA = {
       "url": "https://www.yna.co.kr/view/AKR20261211151200007",
       "image": "assets/fa-announcements/p-0021.webp",
       "credit": "한화 이글스 제공 · 연합뉴스 게재"
+    },
+    "p-0016": {
+      "headline": "정수빈 두산 잔류 · 4년 최대 44억 원",
+      "url": "https://www.hankookilbo.com/news/article/A2026121814190001519",
+      "image": "assets/fa-announcements/p-0016.jpg",
+      "credit": "두산 베어스 제공 · 한국일보 게재"
     }
   },
   "fa_source": {
@@ -167,14 +173,14 @@ window.STOVE_DATA = {
     }
   ],
   "fa_status": {
-    "checked_on": "2026-12-14",
+    "checked_on": "2026-12-18",
     "grade_source_url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
-    "updated_at": "2026-12-14T12:40:00+09:00"
+    "updated_at": "2026-12-18T17:09:07+09:00"
   },
   "fa_watch": {
     "checked_on": "2026-12-18",
-    "as_of": "2026-12-18T14:57:45+09:00",
-    "updated_at": "2026-12-18T14:57:45+09:00",
+    "as_of": "2026-12-18T17:09:07+09:00",
+    "updated_at": "2026-12-18T17:09:07+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
@@ -371,6 +377,18 @@ window.STOVE_DATA = {
           {
             "tier": "reported",
             "team_key": "lg",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T00:05:00+09:00",
+            "source_name": "CBS노컷뉴스",
+            "reporter": "김조휘",
+            "team_context": "4년 완전 보장 없이 제안",
+            "title": "노컷뉴스, LG의 박동원 제안에 4년 보장 없었다고 보도",
+            "summary": "CBS노컷뉴스는 LG가 계약 조건을 전달했지만 4년을 온전히 보장하지 않았다고 전했다. 구체적인 보장 기간이나 제안 금액은 공개되지 않았다.",
+            "url": "https://www.nocutnews.co.kr/news/6623765"
+          },
+          {
+            "tier": "reported",
+            "team_key": "lg",
             "published_on": "2026-12-17",
             "published_at": "2026-12-17T15:25:00+09:00",
             "source_name": "스포티비뉴스",
@@ -542,153 +560,27 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "두 차례 면담 · 조건 조율"
+          "lg": "4년 완전 보장 없이 제안"
         },
         "contact_team_keys": [
           "lg"
         ]
       },
       {
-        "player_id": "p-0016",
-        "sources": [
-          {
-            "tier": "reported",
-            "team_key": "doosan",
-            "published_on": "2026-12-18",
-            "published_at": "2026-12-18T01:55:00+09:00",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "양정웅",
-            "team_context": "잔류 협상 진전 보도",
-            "title": "정수빈·두산, 잔류 공감대 형성 뒤 협상 진전 보도",
-            "summary": "구체적인 계약 기간과 금액은 공개되지 않았다. 엑스포츠뉴스는 정수빈과 두산이 잔류에 공감대를 형성한 뒤 최근 협상에 진전이 있었다고 전했다.",
-            "url": "https://www.xportsnews.com/article/2229986"
-          },
-          {
-            "tier": "reported",
-            "title": "두산, 이번 주 정수빈·박치국과 잔류 협상",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "김근한",
-            "published_at": "2026-12-15T16:25:00+09:00",
-            "summary": "두산 관계자는 정수빈과 박치국 양측과 잔류에 공감대를 형성했으며, 이번 주 안에 두 선수 측을 만나 계약 타결을 추진한다고 밝혔다. 이번 계약의 제시 기간과 금액은 공개되지 않았다.",
-            "url": "https://www.xportsnews.com/article/2229230",
-            "team_key": "doosan",
-            "team_context": "이번 주 잔류 협상",
-            "published_on": "2026-12-15"
-          },
-          {
-            "tier": "reported",
-            "team_key": "doosan",
-            "published_on": "2026-12-13",
-            "published_at": "2026-12-13T15:33:35+09:00",
-            "source_name": "스포츠조선",
-            "reporter": "김민경",
-            "team_context": "잔류 협상 속도",
-            "title": "두산, 정수빈 잔류 협상에 속도…세부 조건 조율 중",
-            "summary": "이번 계약 금액과 기간은 공개되지 않았다. 스포츠조선은 세부 조건에 이견이 남았지만 두산이 잔류 협상에 속도를 내고 있다고 전했다. 정수빈의 직전 FA 계약은 6년 56억 원이었다.",
-            "url": "https://www.sportschosun.com/baseball/2026-12-13/202612130100076800005920"
-          },
-          {
-            "tier": "community",
-            "team_key": "doosan",
-            "published_on": "2026-12-12",
-            "published_at": "2026-12-12T19:23:00+09:00",
-            "source_name": "에펨코리아 야구 게시판",
-            "team_context": "계약 기간 이견 좁혔다는 썰",
-            "title": "정수빈, 두산과 12일 면담 뒤 14일 재협상설",
-            "summary": "12일 양측이 만나 계약 기간에 어느 정도 의견을 모았고 14일 다시 만날 예정이라는 주장이 올라왔다. 글은 정수빈이 다른 1~2개 구단의 제안도 거절했다고 전했다. 구체적인 계약 기간과 금액은 글에 나오지 않았다.",
-            "url": "https://www.fmkorea.com/10650778202"
-          },
-          {
-            "tier": "reported",
-            "team_key": "doosan",
-            "published_on": "2026-12-11",
-            "published_at": "2026-12-11T07:21:00+09:00",
-            "team_context": "추가 협상 예정",
-            "source_name": "OSEN · 머니투데이 게재",
-            "reporter": "이후광",
-            "title": "두산과 정수빈, 다음 주 추가 협상 예정 보도",
-            "summary": "두산 관계자는 다시 협상에 나설 뜻을 밝혔다. OSEN은 양측이 다음 주 추가 협상에 나설 예정이라고 전했다. 계약 합의나 금액은 공개되지 않았다.",
-            "url": "https://www.mt.co.kr/amp/sports/2026/12/11/202612110633772549O"
-          },
-          {
-            "tier": "reported",
-            "team_key": "doosan",
-            "published_on": "2026-12-10",
-            "published_at": "2026-12-10T12:44:00+09:00",
-            "team_context": "잔류 협상 지속",
-            "source_name": "OSEN",
-            "reporter": "이후광",
-            "title": "두산 관계자, 정수빈과 잔류 협상 이어간다고 밝혀",
-            "summary": "두산 관계자는 OSEN에 정수빈과 잔류를 목표로 계속 협상 중이라고 밝혔다. 구체적인 계약 조건이나 합의 여부는 공개되지 않았다.",
-            "url": "https://www5.osen.co.kr/article/G1112921694"
-          },
-          {
-            "tier": "reported",
-            "team_key": "doosan",
-            "published_on": "2026-12-09",
-            "published_at": "2026-12-09T20:44:00+09:00",
-            "team_context": "협상 지연 보도",
-            "source_name": "세계일보",
-            "reporter": "송용준",
-            "title": "정수빈의 두산 잔류 협상 지연 보도",
-            "summary": "세계일보는 정수빈의 원소속팀 두산과의 협상이 속도를 내지 못하고 있으며 기간과 금액이 접점을 찾을 때의 관건이라고 전했다.",
-            "url": "https://web.segye.com/newsView/20261209515414"
-          },
-          {
-            "tier": "reported",
-            "title": "두산 관계자, 정수빈 등 내부 FA와 협상 지속",
-            "source_name": "스타뉴스",
-            "reporter": "김우종",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T04:09:00+09:00",
-            "summary": "두산 관계자는 내부 FA 선수들과 협상을 계속하고 있다고 전했다. 계약 시점이나 세부 조건은 밝히지 않았다.",
-            "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120415155815508",
-            "team_key": "doosan",
-            "team_context": "잔류 협상"
-          },
-          {
-            "tier": "reported",
-            "title": "두산, 정수빈 측과 추가 만남 예정",
-            "source_name": "엑스포츠뉴스",
-            "published_on": "2026-11-29",
-            "summary": "정수빈의 직전 FA 계약은 6년 최대 56억 원이었다. 이번 계약 조건은 공개되지 않았으며 두산 관계자는 정수빈 측과 다시 만날 예정이라고 밝혔다.",
-            "url": "https://www.xportsnews.com/article/2224216",
-            "team_key": "doosan",
-            "team_context": "잔류 협상"
-          },
-          {
-            "tier": "reported",
-            "title": "박찬호, 정수빈과 박치국의 잔류를 바라",
-            "source_name": "뉴시스",
-            "published_on": "2026-11-28",
-            "summary": "두산 박찬호가 두 내부 FA 선수와 계속 함께 뛰고 싶다는 뜻을 밝혔다.",
-            "url": "https://nwww.newsis.com/view/NISX20261128_0003887184",
-            "team_key": "doosan",
-            "team_context": "동료 잔류 희망"
-          }
-        ],
-        "team_labels": {
-          "doosan": "잔류 협상 진전 보도"
-        },
-        "contact_team_keys": [
-          "doosan"
-        ]
-      },
-      {
         "player_id": "p-0006",
         "sources": [
-            {
-              "team_key": "kt",
-              "tier": "reported",
-              "published_on": "2026-12-13",
-              "published_at": "2026-12-13T09:51:24+09:00",
-              "source_name": "마니아타임즈",
-              "reporter": "강해영",
-              "team_context": "잔류 협상 진행",
-              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
-              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
-              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
-            },
+          {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T09:51:24+09:00",
+            "source_name": "마니아타임즈",
+            "reporter": "강해영",
+            "team_context": "잔류 협상 진행",
+            "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+            "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+            "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+          },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -880,6 +772,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T10:34:43+09:00",
+            "source_name": "스타뉴스 · 머니투데이 게재",
+            "reporter": "김동윤",
+            "team_context": "연말까지 시장 지켜봄",
+            "title": "KT, 김민수 등 내부 FA의 시장 상황 지켜보는 중",
+            "summary": "김민수에게 제시한 기간과 금액은 공개되지 않았다. KT 구단 관계자는 선수들이 시장을 살펴보는 중이라며 협상이 1월로 넘어갈 수도 있다고 밝혔다.",
+            "url": "https://www.mt.co.kr/sports/2026/12/18/2026121810291468432"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 남은 내부 FA 협상 연말 이후까지 이어갈 전망",
             "source_name": "엑스포츠뉴스",
             "reporter": "김근한",
@@ -914,18 +818,18 @@ window.STOVE_DATA = {
             "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
             "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
           },
-            {
-              "team_key": "kt",
-              "tier": "reported",
-              "published_on": "2026-12-13",
-              "published_at": "2026-12-13T09:51:24+09:00",
-              "source_name": "마니아타임즈",
-              "reporter": "강해영",
-              "team_context": "잔류 협상 진행",
-              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
-              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
-              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
-            },
+          {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T09:51:24+09:00",
+            "source_name": "마니아타임즈",
+            "reporter": "강해영",
+            "team_context": "잔류 협상 진행",
+            "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+            "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+            "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+          },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -964,7 +868,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "1월까지 협상 가능성"
+          "kt": "연말까지 시장 지켜봄"
         },
         "contact_team_keys": []
       },
@@ -973,6 +877,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T10:34:43+09:00",
+            "source_name": "스타뉴스 · 머니투데이 게재",
+            "reporter": "김동윤",
+            "team_context": "연말까지 시장 지켜봄",
+            "title": "KT, 한승혁 등 내부 FA의 시장 상황 지켜보는 중",
+            "summary": "한승혁에게 제시한 기간과 금액은 공개되지 않았다. KT 구단 관계자는 선수들이 시장을 살펴보는 중이라며 협상이 1월로 넘어갈 수도 있다고 밝혔다.",
+            "url": "https://www.mt.co.kr/sports/2026/12/18/2026121810291468432"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 남은 내부 FA 협상 연말 이후까지 이어갈 전망",
             "source_name": "엑스포츠뉴스",
             "reporter": "김근한",
@@ -1007,18 +923,18 @@ window.STOVE_DATA = {
             "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
             "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
           },
-            {
-              "team_key": "kt",
-              "tier": "reported",
-              "published_on": "2026-12-13",
-              "published_at": "2026-12-13T09:51:24+09:00",
-              "source_name": "마니아타임즈",
-              "reporter": "강해영",
-              "team_context": "잔류 협상 진행",
-              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
-              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
-              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
-            },
+          {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T09:51:24+09:00",
+            "source_name": "마니아타임즈",
+            "reporter": "강해영",
+            "team_context": "잔류 협상 진행",
+            "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+            "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+            "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+          },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -1057,7 +973,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "1월까지 협상 가능성"
+          "kt": "연말까지 시장 지켜봄"
         },
         "contact_team_keys": []
       },
@@ -1066,6 +982,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T10:34:43+09:00",
+            "source_name": "스타뉴스 · 머니투데이 게재",
+            "reporter": "김동윤",
+            "team_context": "연말까지 시장 지켜봄",
+            "title": "KT, 오윤석 등 내부 FA의 시장 상황 지켜보는 중",
+            "summary": "오윤석에게 제시한 기간과 금액은 공개되지 않았다. KT 구단 관계자는 선수들이 시장을 살펴보는 중이라며 협상이 1월로 넘어갈 수도 있다고 밝혔다.",
+            "url": "https://www.mt.co.kr/sports/2026/12/18/2026121810291468432"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 남은 내부 FA 협상 연말 이후까지 이어갈 전망",
             "source_name": "엑스포츠뉴스",
             "reporter": "김근한",
@@ -1100,18 +1028,18 @@ window.STOVE_DATA = {
             "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
             "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
           },
-            {
-              "team_key": "kt",
-              "tier": "reported",
-              "published_on": "2026-12-13",
-              "published_at": "2026-12-13T09:51:24+09:00",
-              "source_name": "마니아타임즈",
-              "reporter": "강해영",
-              "team_context": "잔류 협상 진행",
-              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
-              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
-              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
-            },
+          {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T09:51:24+09:00",
+            "source_name": "마니아타임즈",
+            "reporter": "강해영",
+            "team_context": "잔류 협상 진행",
+            "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+            "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+            "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+          },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -1150,7 +1078,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "1월까지 협상 가능성"
+          "kt": "연말까지 시장 지켜봄"
         },
         "contact_team_keys": []
       },
@@ -1159,6 +1087,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T10:34:43+09:00",
+            "source_name": "스타뉴스 · 머니투데이 게재",
+            "reporter": "김동윤",
+            "team_context": "계약 후 트레이드 가능성",
+            "title": "KT, 김민혁 등 내부 FA의 시장 상황 지켜보는 중",
+            "summary": "김민혁에게 제시한 기간과 금액은 공개되지 않았다. KT 구단 관계자는 선수들이 시장을 살펴보는 중이라며 협상이 1월로 넘어갈 수도 있다고 밝혔다. 사인 앤드 트레이드 제안도 듣겠지만 선수마다 여건이 다르다는 입장이다.",
+            "url": "https://www.mt.co.kr/sports/2026/12/18/2026121810291468432"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 배정대·김민혁의 계약 후 트레이드 제안에도 열린 입장",
             "source_name": "엑스포츠뉴스",
             "reporter": "김근한",
@@ -1193,18 +1133,18 @@ window.STOVE_DATA = {
             "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
             "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
           },
-            {
-              "team_key": "kt",
-              "tier": "reported",
-              "published_on": "2026-12-13",
-              "published_at": "2026-12-13T09:51:24+09:00",
-              "source_name": "마니아타임즈",
-              "reporter": "강해영",
-              "team_context": "잔류 협상 진행",
-              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
-              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
-              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
-            },
+          {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T09:51:24+09:00",
+            "source_name": "마니아타임즈",
+            "reporter": "강해영",
+            "team_context": "잔류 협상 진행",
+            "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+            "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+            "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+          },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -1243,7 +1183,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "계약 후 트레이드도 검토"
+          "kt": "계약 후 트레이드 가능성"
         },
         "contact_team_keys": []
       },
@@ -1252,6 +1192,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-18",
+            "published_at": "2026-12-18T10:34:43+09:00",
+            "source_name": "스타뉴스 · 머니투데이 게재",
+            "reporter": "김동윤",
+            "team_context": "계약 후 트레이드 가능성",
+            "title": "KT, 배정대 등 내부 FA의 시장 상황 지켜보는 중",
+            "summary": "배정대에게 제시한 기간과 금액은 공개되지 않았다. KT 구단 관계자는 선수들이 시장을 살펴보는 중이라며 협상이 1월로 넘어갈 수도 있다고 밝혔다. 사인 앤드 트레이드 제안도 듣겠지만 선수마다 여건이 다르다는 입장이다.",
+            "url": "https://www.mt.co.kr/sports/2026/12/18/2026121810291468432"
+          },
+          {
+            "tier": "reported",
             "title": "KT, 배정대·김민혁의 계약 후 트레이드 제안에도 열린 입장",
             "source_name": "엑스포츠뉴스",
             "reporter": "김근한",
@@ -1286,18 +1238,18 @@ window.STOVE_DATA = {
             "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
             "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
           },
-            {
-              "team_key": "kt",
-              "tier": "reported",
-              "published_on": "2026-12-13",
-              "published_at": "2026-12-13T09:51:24+09:00",
-              "source_name": "마니아타임즈",
-              "reporter": "강해영",
-              "team_context": "잔류 협상 진행",
-              "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
-              "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
-              "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
-            },
+          {
+            "team_key": "kt",
+            "tier": "reported",
+            "published_on": "2026-12-13",
+            "published_at": "2026-12-13T09:51:24+09:00",
+            "source_name": "마니아타임즈",
+            "reporter": "강해영",
+            "team_context": "잔류 협상 진행",
+            "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
+            "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
+            "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
+          },
           {
             "team_key": "kt",
             "tier": "reported",
@@ -1336,7 +1288,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "계약 후 트레이드도 검토"
+          "kt": "계약 후 트레이드 가능성"
         },
         "contact_team_keys": []
       },
@@ -1674,10 +1626,17 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0016.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=79231",
       "grade": "B",
-      "contract_status": "pending",
+      "contract_status": "retained",
       "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_source_url": "https://www.hankookilbo.com/news/article/A2026121814190001519",
+      "current_contract": {
+        "term": "4년",
+        "total_won": 4400000000,
+        "signing_bonus_won": 2000000000,
+        "salary_total_won": 1200000000,
+        "options_won": 1200000000,
+        "max_total": true
+      },
       "position": "중견수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
       "position_detail": "2026 KBO 정규시즌 두산 중견수 140경기, 선발 129경기, 수비 1122이닝"
@@ -4036,6 +3995,14 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "LG, 홍창기 FA 이적 보상선수로 KIA 내야수 박민 지명",
+          "publisher": "아주경제",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T16:34:18+09:00",
+          "url": "https://www.ajunews.com/view/20261218163059400",
+          "tier": "official"
+        },
+        {
           "title": "홍창기 보상 절차 · KBO 계약 승인 공시 뒤 3일 이내 명단 전달",
           "publisher": "스포츠조선",
           "reporter": "김민경",
@@ -4588,6 +4555,14 @@ window.STOVE_DATA = {
         "c-62415"
       ],
       "articles": [
+        {
+          "title": "정수빈 두산 잔류 · 4년 최대 44억 원",
+          "publisher": "한국일보",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T15:28:00+09:00",
+          "url": "https://www.hankookilbo.com/news/article/A2026121814190001519",
+          "tier": "official"
+        },
         {
           "title": "두산 관계자, 정수빈 등 내부 FA와 협상 지속",
           "publisher": "스타뉴스",
@@ -8025,8 +8000,8 @@ window.STOVE_DATA = {
   },
   "foreign": {
     "season": 2027,
-    "checked_on": "2026-12-17",
-    "updated_at": "2026-12-17T19:03:34+09:00",
+    "checked_on": "2026-12-18",
+    "updated_at": "2026-12-18T17:09:07+09:00",
     "details": {
       "f-lg-01": {
         "native_name": "Tristan Robert Beck",
@@ -12845,6 +12820,102 @@ window.STOVE_DATA = {
           "https://www.mlb.com/player/lewin-diaz-650331",
           "https://www.koreabaseball.com/Player/Awards/DefensePrize.aspx"
         ]
+      },
+      "f-samsung-04": {
+        "native_name": "Bryan Eduardo Mata",
+        "headline": "시속 160㎞대 강속구에 슬라이더와 체인지업을 섞는 우완",
+        "size": "190cm · 101kg",
+        "schools": [],
+        "career": [
+          "보스턴 레드삭스 산하 마이너리그 (2016~2025)",
+          "요미우리 자이언츠 (2026)"
+        ],
+        "kbo_teams": [
+          "2027 계약 · 삼성"
+        ],
+        "awards": [],
+        "hand": "우완",
+        "hand_source": "https://npb.jp/bis/eng/players/53755152.html",
+        "coverage_note": "2026년은 일본프로야구 1군 정규시즌, 2024~2025년은 미국 마이너리그 트리플A 정규시즌 기록입니다.",
+        "records": [
+          {
+            "season": "2026",
+            "league": "NPB",
+            "team": "요미우리",
+            "stats": {
+              "G": "7",
+              "GS": "7",
+              "IP": "34",
+              "ERA": "2.65",
+              "WHIP": "1.26",
+              "W": "2",
+              "L": "1",
+              "SO": "38",
+              "BB": "21",
+              "SV": "0",
+              "HLD": "0"
+            }
+          },
+          {
+            "season": "2025",
+            "league": "AAA",
+            "team": "우스터",
+            "stats": {
+              "G": "42",
+              "GS": "0",
+              "IP": "67 1/3",
+              "ERA": "5.08",
+              "WHIP": "1.66",
+              "W": "3",
+              "L": "3",
+              "SO": "93",
+              "BB": "39",
+              "SV": "2"
+            }
+          },
+          {
+            "season": "2024",
+            "league": "AAA",
+            "team": "우스터",
+            "stats": {
+              "G": "6",
+              "GS": "2",
+              "IP": "10 2/3",
+              "ERA": "4.22",
+              "WHIP": "1.31",
+              "W": "0",
+              "L": "0",
+              "SO": "12",
+              "BB": "7",
+              "SV": "0"
+            }
+          }
+        ],
+        "videos": [
+          {
+            "id": "BYbAyfr5M6M",
+            "title": "요미우리 선발 3이닝 무실점·5탈삼진",
+            "channel": "DRAMATIC BASEBALL 2026"
+          },
+          {
+            "id": "HqjdG5oksc4",
+            "title": "트리플A 우스터 시절 투구 모음",
+            "channel": "NPB助っ人チャンネル"
+          }
+        ],
+        "scouting": {
+          "strength": "2026년 일본 1군 34이닝에서 홈런을 허용하지 않고 삼진 38개를 잡은 구위",
+          "risk": "2026년 일본 1군에서 34이닝 동안 볼넷 21개를 줘 제구가 변수",
+          "source": "https://npb.jp/bis/eng/players/53755152.html"
+        },
+        "profile_source": "https://npb.jp/bis/eng/players/53755152.html",
+        "stats_source": "https://npb.jp/bis/eng/players/53755152.html",
+        "sources": [
+          "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017391",
+          "https://npb.jp/bis/eng/players/53755152.html",
+          "https://baseballsavant.mlb.com/savant-player/bryan-mata-667356",
+          "https://www.milb.com/player/bryan-mata-667356"
+        ]
       }
     },
     "players": [
@@ -13777,6 +13848,39 @@ window.STOVE_DATA = {
         "new_signing": false,
         "country": "도미니카공화국",
         "flag": "assets/flags/do.png"
+      },
+      {
+        "id": "f-samsung-04",
+        "team_key": "samsung",
+        "name": "마타",
+        "full_name": "브라이언 마타",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "contract": {
+          "term": "2027시즌",
+          "currency": "USD",
+          "total": 900000,
+          "signing_bonus": 100000,
+          "salary": 650000,
+          "options": 150000,
+          "source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017391"
+        },
+        "announcement_date": "2026-12-18",
+        "source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017391",
+        "source_title": "삼성 라이온즈, 외국인투수 브라이언 마타 영입",
+        "source_type": "club_announcement",
+        "photo": "assets/players/foreign-f-samsung-04.png",
+        "photo_source_url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017391",
+        "photo_kind": "club_provided_press_portrait",
+        "photo_display": {
+          "scale": 1.18,
+          "x": 55,
+          "y": 13
+        },
+        "position": "투수",
+        "new_signing": true,
+        "country": "베네수엘라",
+        "flag": "assets/flags/ve.png"
       }
     ]
   },
