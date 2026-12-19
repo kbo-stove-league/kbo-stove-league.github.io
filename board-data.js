@@ -9578,7 +9578,9 @@ window.STOVE_DATA = {
           "NC (2026)",
           "2027 계약 · NC"
         ],
-        "awards": [],
+        "awards": [
+          "2020 시코쿠 아일랜드리그 플러스 MVP · 탈삼진 1위"
+        ],
         "coverage_note": null,
         "records": [
           {
@@ -9615,7 +9617,9 @@ window.STOVE_DATA = {
         "stats_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56911",
         "profile_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56911",
         "sources": [
-          "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02584646645674256"
+          "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02584646645674256",
+          "https://www.iblj.co.jp/news/14398/",
+          "https://data.iblj.co.jp/ibljdata/stats/2020/pitching"
         ],
         "hand": "우완",
         "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56911",
@@ -9699,7 +9703,9 @@ window.STOVE_DATA = {
         "kbo_teams": [
           "2027 계약 · 한화"
         ],
-        "awards": [],
+        "awards": [
+          "2016 텍사스 고교 올스테이트 선정"
+        ],
         "coverage_note": null,
         "records": [
           {
@@ -9816,7 +9822,8 @@ window.STOVE_DATA = {
         "sources": [
           "https://www.yna.co.kr/view/AKR20261111082200007",
           "https://uncbears.com/news/2018/6/6/-ncbearsbaseball-watson-selected-by-toronto-blue-jays",
-          "https://www.kxii.com/content/sports/Gunter-alum-Troy-Watson-drafted-by-Blue-Jays--484752771.html"
+          "https://www.kxii.com/content/sports/Gunter-alum-Troy-Watson-drafted-by-Blue-Jays--484752771.html",
+          "https://uncbears.com/sports/baseball/roster/troy-watson/3533"
         ],
         "hand": "우완",
         "hand_source": "https://www.mlb.com/player/troy-watson-681890?stats=career-r-pitching-minors&year=2026",
@@ -9917,7 +9924,9 @@ window.STOVE_DATA = {
         "kbo_teams": [
           "2027 계약 · 한화"
         ],
-        "awards": [],
+        "awards": [
+          "2016 NCAA 호라이즌리그 올리그 퍼스트팀"
+        ],
         "coverage_note": "2024년 정규시즌 등판 기록은 확인되지 않아 2025·2026시즌을 표시합니다.",
         "records": [
           {
@@ -10018,7 +10027,8 @@ window.STOVE_DATA = {
         "sources": [
           "https://www.newspim.com/news/view/20261122000040",
           "https://d4qzzp2gdz1jd.cloudfront.net/sports/baseball/roster/jesse-scholtens/2824",
-          "https://img.mlbstatic.com/mlb-images/image/upload/fl_attachment/mlb/gj0e2iquiy8x8kcgyygm.pdf#page=319"
+          "https://img.mlbstatic.com/mlb-images/image/upload/fl_attachment/mlb/gj0e2iquiy8x8kcgyygm.pdf#page=319",
+          "https://horizonleague.org/news/2016/5/24/BB_0524161349536.aspx"
         ],
         "hand": "우완",
         "hand_source": "https://www.mlb.com/player/jesse-scholtens-669947",
@@ -10673,7 +10683,9 @@ window.STOVE_DATA = {
         "kbo_teams": [
           "2027 계약 · 키움"
         ],
-        "awards": [],
+        "awards": [
+          "2014 NPB 올스타 선정"
+        ],
         "coverage_note": null,
         "records": [
           {
@@ -10740,7 +10752,8 @@ window.STOVE_DATA = {
         "stats_source": "https://npb.jp/bis/players/21025137.html",
         "profile_source": "https://npb.jp/bis/players/21025137.html",
         "sources": [
-          "https://www.yna.co.kr/view/AKR20261119044700007"
+          "https://www.yna.co.kr/view/AKR20261119044700007",
+          "https://npb.jp/allstar/2014/roster.html"
         ],
         "hand": "우완",
         "hand_source": "https://npb.jp/bis/players/21025137.html",
@@ -11596,7 +11609,10 @@ window.STOVE_DATA = {
           "삼성 (2026)",
           "2027 계약 · 삼성"
         ],
-        "awards": [],
+        "awards": [
+          "2021 로우A 이스트 주간 최우수 투수",
+          "2019 뉴욕–펜 리그 주간 최우수 투수"
+        ],
         "records": [
           {
             "season": "2026",
@@ -11639,7 +11655,8 @@ window.STOVE_DATA = {
           "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=56464",
           "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560013",
           "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56464",
-          "https://bomdelab.com/players/56464/"
+          "https://bomdelab.com/players/56464/",
+          "https://www.mlb.com/player/jack-o-loughlin-672552"
         ],
         "hand": "좌완",
         "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56464",
@@ -11913,7 +11930,8 @@ window.STOVE_DATA = {
           "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56531",
           "https://bomdelab.com/players/56531/",
           "https://www.mlb.com/player/elvin-rodriguez-660730",
-          "https://npb.jp/bis/eng/players/43245157.html"
+          "https://npb.jp/bis/eng/players/43245157.html",
+          "https://www.milb.com/news/rodriguez-named-il-pitcher-of-the-week"
         ],
         "hand": "우완",
         "hand_source": "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=56531",
@@ -12006,6 +12024,9 @@ window.STOVE_DATA = {
             "channel": "TVING · KBO",
             "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260328154708/thumbnail/SB0000080499.jpg"
           }
+        ],
+        "awards": [
+          "2023 트리플A 인터내셔널리그 주간 최우수 투수"
         ]
       },
       "f-lotte-04": {
@@ -12014,6 +12035,7 @@ window.STOVE_DATA = {
         "size": "188cm · 106kg",
         "schools": [
           "Toombs County(고)",
+          "다턴 주립칼리지",
           "Clemson(대)"
         ],
         "kbo_teams": [
@@ -12143,6 +12165,10 @@ window.STOVE_DATA = {
             "channel": "TVING · KBO",
             "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260614174359/thumbnail/SB0000106191.jpg"
           }
+        ],
+        "awards": [
+          "2022 토론토 산하 마이너리그 올스타",
+          "2019 더블A 서던리그 주간 최우수 투수"
         ]
       },
       "f-kia-02": {
@@ -12391,7 +12417,8 @@ window.STOVE_DATA = {
           "https://www.mt.co.kr/sports/2026/12/11/202612111403776945O",
           "https://www.koreabaseball.com/Record/Player/PitcherDetail/Basic.aspx?playerId=55633",
           "https://www.koreabaseball.com/Record/Player/PitcherDetail/Total.aspx?playerId=55633",
-          "https://bomdelab.com/players/55633/"
+          "https://bomdelab.com/players/55633/",
+          "https://www.mlb.com/press-release/press-release-mets-announce-2021-minor-league-awards"
         ],
         "advanced": {
           "source": {
@@ -12490,6 +12517,9 @@ window.STOVE_DATA = {
             "channel": "TVING · KBO",
             "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20260904204932/thumbnail/SB0000139037.jpg"
           }
+        ],
+        "awards": [
+          "2021 뉴욕 메츠 산하 올해의 마이너리그 투수"
         ]
       },
       "f-kia-04": {
@@ -12536,7 +12566,9 @@ window.STOVE_DATA = {
           "https://www.mt.co.kr/sports/2026/12/11/202612111403776945O",
           "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=56626",
           "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=56626",
-          "https://bomdelab.com/players/56626/"
+          "https://bomdelab.com/players/56626/",
+          "https://www.milb.com/news/harold-castro-named-international-league-player-of-the-month",
+          "https://lvbp.com/noticias/harold-castro-designado-jugador-mas-valioso-del-round-robin/"
         ],
         "advanced": {
           "source": {
@@ -12571,6 +12603,10 @@ window.STOVE_DATA = {
             "channel": "TVING · KBO",
             "thumbnail": "https://image.tving.com/ntgs/sports/kbo/clip/20261020212724/thumbnail/SB0000159250.jpg"
           }
+        ],
+        "awards": [
+          "2025년 8월 트리플A 인터내셔널리그 이달의 선수",
+          "2024–25 베네수엘라 윈터리그 준결승 라운드 MVP"
         ]
       },
       "f-samsung-02": {
@@ -12922,7 +12958,10 @@ window.STOVE_DATA = {
         "kbo_teams": [
           "2027 계약 · 삼성"
         ],
-        "awards": [],
+        "awards": [
+          "2022 보스턴 산하 마이너리그 올스타",
+          "2018 MLB 퓨처스 게임 선정"
+        ],
         "hand": "우완",
         "hand_source": "https://npb.jp/bis/eng/players/53755152.html",
         "coverage_note": "2026년은 일본프로야구 1군 정규시즌, 2024~2025년은 미국 마이너리그 트리플A 정규시즌 기록입니다.",
@@ -12942,7 +12981,9 @@ window.STOVE_DATA = {
               "SO": "38",
               "BB": "21",
               "SV": "0",
-              "HLD": "0"
+              "HLD": "0",
+              "k": "25.9%",
+              "bb": "14.3%"
             }
           },
           {
@@ -13003,8 +13044,44 @@ window.STOVE_DATA = {
           "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017391",
           "https://npb.jp/bis/eng/players/53755152.html",
           "https://baseballsavant.mlb.com/savant-player/bryan-mata-667356",
-          "https://www.milb.com/player/bryan-mata-667356"
-        ]
+          "https://www.milb.com/player/bryan-mata-667356",
+          "https://www.soxprospects.com/players/mata-bryan.htm",
+          "https://kyoupro.jp/data/player/2026/%E3%83%9E%E3%82%BF-107915/"
+        ],
+        "arm_slot": "쓰리쿼터",
+        "arm_slot_source": "https://www.soxprospects.com/players/mata-bryan.htm",
+        "pitch_mix": {
+          "scope": "2026년 일본프로야구 1군 정규시즌 · 총 596구",
+          "source": "https://kyoupro.jp/data/player/2026/%E3%83%9E%E3%82%BF-107915/",
+          "rows": [
+            {
+              "pitch": "포심",
+              "usage": "29.0%",
+              "velocity": "152.4"
+            },
+            {
+              "pitch": "투심",
+              "usage": "27.9%",
+              "velocity": "153.0"
+            },
+            {
+              "pitch": "슬라이더",
+              "usage": "18.3%",
+              "velocity": "139.8"
+            },
+            {
+              "pitch": "체인지업",
+              "usage": "16.4%",
+              "velocity": "139.2"
+            },
+            {
+              "pitch": "커브",
+              "usage": "8.4%",
+              "velocity": "126.3"
+            }
+          ],
+          "note": "구종별 사용률과 평균 구속은 きょうプロ野球 집계입니다. 구종가치는 해당 자료에서 확인되지 않았습니다."
+        }
       },
       "f-nc-02": {
         "native_name": "Jason Raymond Alexander",
@@ -13027,7 +13104,10 @@ window.STOVE_DATA = {
         "kbo_teams": [
           "2027 계약 · NC"
         ],
-        "awards": [],
+        "awards": [
+          "2024 트리플A 인터내셔널리그 주간 최우수 투수",
+          "2018 하이A 캘리포니아리그 주간 최우수 투수"
+        ],
         "hand": "우완",
         "hand_source": "https://www.mlb.com/player/jason-alexander-669920",
         "coverage_note": "2025~2026년은 MLB 정규시즌, 2024년은 트리플A 우스터 정규시즌 기록입니다.",
@@ -13153,14 +13233,48 @@ window.STOVE_DATA = {
         "sources": [
           "https://www.ncdinos.com/dinos/notice/view.do?seq=542014",
           "https://www.mlb.com/player/jason-alexander-669920",
-          "https://baseballsavant.mlb.com/savant-player/jason-alexander-669920"
-        ]
+          "https://baseballsavant.mlb.com/savant-player/jason-alexander-669920",
+          "https://www.chron.com/sports/astros/article/jason-alexander-astros-first-start-20380954.php",
+          "https://www.fangraphs.com/players/jason-alexander/19666/stats/pitching"
+        ],
+        "arm_slot": "쓰리쿼터",
+        "arm_slot_source": "https://www.chron.com/sports/astros/article/jason-alexander-astros-first-start-20380954.php",
+        "advanced": {
+          "source": "https://www.fangraphs.com/players/jason-alexander/19666/stats/pitching",
+          "note": "FIP와 삼진·볼넷 비율은 FanGraphs 기록입니다. WAR는 MLB 정규시즌에 표시합니다.",
+          "rows": [
+            {
+              "season": "2026",
+              "league": "MLB",
+              "fip": "5.88",
+              "k": "16.7%",
+              "bb": "9.5%",
+              "war": "-0.1"
+            },
+            {
+              "season": "2025",
+              "league": "MLB",
+              "fip": "5.10",
+              "k": "19.3%",
+              "bb": "7.7%",
+              "war": "0.2"
+            },
+            {
+              "season": "2024",
+              "league": "AAA",
+              "fip": "4.18",
+              "k": "21.9%",
+              "bb": "6.6%"
+            }
+          ]
+        }
       },
       "f-nc-03": {
         "native_name": "Édouard Julien",
         "headline": "볼넷으로 출루하고 당겨 치는 장타를 더하는 좌타 내야수",
         "size": "185cm · 88kg",
         "schools": [
+          "카르디날루아 고교 (캐나다 퀘벡)",
           "오번대"
         ],
         "career": [
@@ -13170,7 +13284,11 @@ window.STOVE_DATA = {
         "kbo_teams": [
           "2027 계약 · NC"
         ],
-        "awards": [],
+        "awards": [
+          "2022 애리조나 가을리그 올해의 브레이크아웃 선수",
+          "2021·2022 미네소타 산하 마이너리그 올스타",
+          "2019 팬아메리칸게임 은메달 (캐나다 대표)"
+        ],
         "hand": "우투좌타",
         "hand_source": "https://www.mlb.com/rockies/player/edouard-julien-666397",
         "coverage_note": "2024~2026년 MLB 정규시즌 기록입니다. NC는 1루를 주 포지션으로 활용할 계획이며 2루도 소화할 수 있습니다.",
@@ -13248,8 +13366,37 @@ window.STOVE_DATA = {
         "sources": [
           "https://www.ncdinos.com/dinos/notice/view.do?seq=542015",
           "https://www.mlb.com/rockies/player/edouard-julien-666397",
-          "https://baseballsavant.mlb.com/savant-player/edouard-julien-666397"
-        ]
+          "https://baseballsavant.mlb.com/savant-player/edouard-julien-666397",
+          "https://www.milb.com/player/edouard-julien-666397",
+          "https://img.mlbstatic.com/milb-images/image/upload/fl_attachment/milb/um14slcuahyhkbmoylmj.pdf#page=6",
+          "https://www.fangraphs.com/players/edouard-julien/27534/stats/batting",
+          "https://storage.googleapis.com/auburn-prod/2024/05/16/yyLjW2MHn4WVIWTueP2RlEQlvZb8hEfq64QzsuiC.pdf#page=26"
+        ],
+        "throw_bat": "우투좌타",
+        "advanced": {
+          "source": "https://www.fangraphs.com/players/edouard-julien/27534/stats/batting",
+          "note": "wRC+와 WAR는 FanGraphs의 MLB 정규시즌 기록입니다.",
+          "rows": [
+            {
+              "season": "2026",
+              "league": "MLB",
+              "wrc": "66",
+              "war": "-0.8"
+            },
+            {
+              "season": "2025",
+              "league": "MLB",
+              "wrc": "81",
+              "war": "-0.8"
+            },
+            {
+              "season": "2024",
+              "league": "MLB",
+              "wrc": "79",
+              "war": "0.0"
+            }
+          ]
+        }
       }
     },
     "players": [
