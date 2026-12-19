@@ -178,14 +178,38 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-18T17:09:07+09:00"
   },
   "fa_watch": {
-    "checked_on": "2026-12-18",
-    "as_of": "2026-12-18T20:50:07+09:00",
-    "updated_at": "2026-12-18T20:50:07+09:00",
+    "checked_on": "2026-12-19",
+    "as_of": "2026-12-19T16:12:56+09:00",
+    "updated_at": "2026-12-19T16:12:56+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0011",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kiwoom",
+            "published_on": "2026-12-19",
+            "published_at": "2026-12-19T15:30:00+09:00",
+            "source_name": "스포티비뉴스",
+            "reporter": "박승환",
+            "team_context": "첫 대면 · 50억 원대 논의",
+            "title": "키움 단장, 김호령과 첫 대면 확인…50억 원대 논의 보도",
+            "summary": "스포티비뉴스는 50억 원대 금액이 논의됐다고 보도했다. 계약 기간과 정식 제안 여부는 공개되지 않았다. 허승필 키움 단장은 18일 김호령을 직접 만나 선수의 생각을 들었다고 밝혔다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025877"
+          },
+          {
+            "tier": "reported",
+            "team_key": "kia",
+            "published_on": "2026-12-19",
+            "published_at": "2026-12-19T00:10:00+09:00",
+            "source_name": "스포티비뉴스",
+            "reporter": "박승환",
+            "team_context": "추가 면담 예정",
+            "title": "KIA 관계자, 김호령과 첫 대면 뒤 다시 만나기로 했다고 밝혀",
+            "summary": "이번 FA 계약 기간과 금액은 공개되지 않았다. KIA 관계자는 16일 김호령과 만나 이야기를 나눴고, 다시 만나기로 했다고 밝혔다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025763"
+          },
           {
             "tier": "reported",
             "team_key": "nc",
@@ -206,8 +230,8 @@ window.STOVE_DATA = {
             "source_name": "더게이트",
             "reporter": "배지헌",
             "team_context": "내부 검토 · 미접촉",
-            "title": "키움, 김호령 영입을 내부 검토했으나 실제 접촉은 없었다고 보도",
-            "summary": "키움의 계약 기간·금액 제시는 확인되지 않았다. 더게이트는 키움이 영입을 내부적으로 검토했으나 실제 접촉은 하지 않았다는 것이 구단의 공식 입장이라고 보도했다.",
+            "title": "12월 17일 보도 · 키움, 당시 김호령 영입 검토 단계",
+            "summary": "12월 17일 당시 더게이트는 키움이 김호령 영입을 내부 검토 중이라고 보도했다. 이후 키움 단장은 18일 김호령과 만난 사실을 확인했다.",
             "url": "https://www.spochoo.com/news/articleView.html?idxno=133076"
           },
           {
@@ -376,12 +400,13 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kia": "첫 대면 · 조건 제시 전",
-          "kiwoom": "내부 검토 · 미접촉",
+          "kia": "추가 면담 예정",
+          "kiwoom": "첫 대면 · 50억 원대 논의",
           "nc": "관심 보도 · 접촉 미확인"
         },
         "contact_team_keys": [
-          "kia"
+          "kia",
+          "kiwoom"
         ]
       },
       {
@@ -730,6 +755,18 @@ window.STOVE_DATA = {
         "sources": [
           {
             "tier": "reported",
+            "team_key": "doosan",
+            "published_on": "2026-12-19",
+            "published_at": "2026-12-19T11:11:00+09:00",
+            "source_name": "OSEN",
+            "reporter": "이후광",
+            "team_context": "에이전트 면담 예정",
+            "title": "두산, 박치국 에이전트와 잔류 협상 이어갈 계획",
+            "summary": "박치국에게 제시한 기간과 금액은 공개되지 않았다. 두산 관계자는 18일 OSEN에 박치국의 에이전트를 만나 잔류 협상을 계속할 예정이라고 밝혔다.",
+            "url": "https://osen.co.kr/article/G1112925174"
+          },
+          {
+            "tier": "reported",
             "title": "두산, 이번 주 정수빈·박치국과 잔류 협상",
             "source_name": "엑스포츠뉴스",
             "reporter": "김근한",
@@ -786,7 +823,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "이번 주 잔류 협상"
+          "doosan": "에이전트 면담 예정"
         },
         "contact_team_keys": [
           "doosan"
@@ -3640,6 +3677,24 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "키움 단장, 김호령과 첫 대면 확인…50억 원대 논의 보도",
+          "publisher": "스포티비뉴스",
+          "reporter": "박승환",
+          "date": "2026-12-19",
+          "published_at": "2026-12-19T15:30:00+09:00",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025877",
+          "tier": "reported"
+        },
+        {
+          "title": "KIA 관계자, 김호령과 첫 대면 뒤 다시 만나기로 했다고 밝혀",
+          "publisher": "스포티비뉴스",
+          "reporter": "박승환",
+          "date": "2026-12-19",
+          "published_at": "2026-12-19T00:10:00+09:00",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025763",
+          "tier": "reported"
+        },
+        {
           "title": "KIA, 김호령 귀국 뒤 이번 주 대면 협상 예정",
           "publisher": "엑스포츠뉴스",
           "reporter": "유준상",
@@ -4224,6 +4279,15 @@ window.STOVE_DATA = {
         "p-0017"
       ],
       "articles": [
+        {
+          "title": "두산, 박치국 에이전트와 잔류 협상 이어갈 계획",
+          "publisher": "OSEN",
+          "reporter": "이후광",
+          "date": "2026-12-19",
+          "published_at": "2026-12-19T11:11:00+09:00",
+          "url": "https://osen.co.kr/article/G1112925174",
+          "tier": "reported"
+        },
         {
           "title": "두산 관계자, 박치국 등 내부 FA와 협상 지속",
           "publisher": "스타뉴스",
