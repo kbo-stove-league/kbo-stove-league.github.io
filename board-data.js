@@ -184,14 +184,26 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-20T01:59:22.248849Z"
   },
   "fa_watch": {
-    "checked_on": "2026-12-19",
-    "as_of": "2026-12-19T16:12:56+09:00",
-    "updated_at": "2026-12-19T16:12:56+09:00",
-    "recent_since": "2026-12-07T15:00:00+09:00",
+    "checked_on": "2026-12-20",
+    "as_of": "2026-12-20T16:33:40+09:00",
+    "updated_at": "2026-12-20T16:33:40+09:00",
+    "recent_since": "2026-12-08T15:00:00+09:00",
     "players": [
       {
         "player_id": "p-0012",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "lg",
+            "published_on": "2026-12-20",
+            "published_at": "2026-12-20T01:00:00+09:00",
+            "source_name": "OSEN · 조선비즈 게재",
+            "reporter": "한용섭",
+            "team_context": "선수 측 재면담 요청",
+            "title": "박동원 측, LG에 재면담 요청…차명석 단장과 일정 조율",
+            "summary": "LG가 9일 제시한 계약의 기간과 금액은 공개되지 않았다. 차명석 LG 단장은 박동원 측에서 먼저 연락해 만남 일정을 잡기로 했다고 밝혔다.",
+            "url": "https://biz.chosun.com/sports/baseball/2026/12/20/GA3DONZUGI4GEZJTMY4TSNTCGE/"
+          },
           {
             "tier": "reported",
             "team_key": "lg",
@@ -390,7 +402,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "lg": "최종 제안 · 답변 대기"
+          "lg": "선수 측 재면담 요청"
         },
         "contact_team_keys": [
           "lg"
