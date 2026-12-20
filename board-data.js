@@ -100,6 +100,12 @@ window.STOVE_DATA = {
       "url": "https://www.hankookilbo.com/news/article/A2026121814190001519",
       "image": "assets/fa-announcements/p-0016.jpg",
       "credit": "두산 베어스 제공 · 한국일보 게재"
+    },
+    "p-0011": {
+      "headline": "김호령 키움 이적 · 4년 최대 55억 원",
+      "url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560235",
+      "image": "assets/fa-announcements/p-0011.jpg",
+      "credit": "키움 히어로즈 제공 · KBO 게재"
     }
   },
   "fa_source": {
@@ -1384,7 +1390,8 @@ window.STOVE_DATA = {
         "total_won": 5500000000,
         "signing_bonus_won": 1500000000,
         "options_won": 2000000000,
-        "salary_total_won": 2000000000
+        "salary_total_won": 2000000000,
+        "max_total": true
       },
       "position": "중견수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
@@ -3457,8 +3464,9 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
-          "title": "김호령, 키움 이적 발표",
-          "publisher": "KBO 뉴스 · 구단 발표 인용",
+          "title": "김호령 키움 이적 · 4년 최대 55억 원",
+          "publisher": "OSEN · KBO 게재",
+          "reporter": "손찬익",
           "date": "2026-12-20",
           "url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560235",
           "tier": "official"
