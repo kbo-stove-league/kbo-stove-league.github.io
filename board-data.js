@@ -173,9 +173,9 @@ window.STOVE_DATA = {
     }
   ],
   "fa_status": {
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-20",
     "grade_source_url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
-    "updated_at": "2026-12-18T17:09:07+09:00"
+    "updated_at": "2026-12-20T01:59:22.248849Z"
   },
   "fa_watch": {
     "checked_on": "2026-12-19",
@@ -183,232 +183,6 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-19T16:12:56+09:00",
     "recent_since": "2026-12-07T15:00:00+09:00",
     "players": [
-      {
-        "player_id": "p-0011",
-        "sources": [
-          {
-            "tier": "reported",
-            "team_key": "kiwoom",
-            "published_on": "2026-12-19",
-            "published_at": "2026-12-19T15:30:00+09:00",
-            "source_name": "스포티비뉴스",
-            "reporter": "박승환",
-            "team_context": "첫 대면 · 50억 원대 논의",
-            "title": "키움 단장, 김호령과 첫 대면 확인…50억 원대 논의 보도",
-            "summary": "스포티비뉴스는 50억 원대 금액이 논의됐다고 보도했다. 계약 기간과 정식 제안 여부는 공개되지 않았다. 허승필 키움 단장은 18일 김호령을 직접 만나 선수의 생각을 들었다고 밝혔다.",
-            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025877"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kia",
-            "published_on": "2026-12-19",
-            "published_at": "2026-12-19T00:10:00+09:00",
-            "source_name": "스포티비뉴스",
-            "reporter": "박승환",
-            "team_context": "추가 면담 예정",
-            "title": "KIA 관계자, 김호령과 첫 대면 뒤 다시 만나기로 했다고 밝혀",
-            "summary": "이번 FA 계약 기간과 금액은 공개되지 않았다. KIA 관계자는 16일 김호령과 만나 이야기를 나눴고, 다시 만나기로 했다고 밝혔다.",
-            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025763"
-          },
-          {
-            "tier": "reported",
-            "team_key": "nc",
-            "published_on": "2026-12-18",
-            "published_at": "2026-12-18T15:06:41+09:00",
-            "source_name": "일요신문",
-            "reporter": "이영미",
-            "team_context": "관심 보도 · 접촉 미확인",
-            "title": "김호령에 NC 관심 보도 · 선수와의 접촉은 확인되지 않아",
-            "summary": "NC가 김호령에게 제안한 기간이나 금액은 확인되지 않았다. 일요신문은 NC가 관심을 부정하지 않았지만 선수와 직접 접촉했는지에 대해서는 밝히지 않았다고 보도했다.",
-            "url": "https://ilyo.co.kr/?ac=article_view&entry_id=514134"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kiwoom",
-            "published_on": "2026-12-17",
-            "published_at": "2026-12-17T16:30:00+09:00",
-            "source_name": "더게이트",
-            "reporter": "배지헌",
-            "team_context": "내부 검토 · 미접촉",
-            "title": "12월 17일 보도 · 키움, 당시 김호령 영입 검토 단계",
-            "summary": "12월 17일 당시 더게이트는 키움이 김호령 영입을 내부 검토 중이라고 보도했다. 이후 키움 단장은 18일 김호령과 만난 사실을 확인했다.",
-            "url": "https://www.spochoo.com/news/articleView.html?idxno=133076"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kia",
-            "published_on": "2026-12-17",
-            "published_at": "2026-12-17T12:01:00+09:00",
-            "source_name": "스포츠경향",
-            "reporter": "김은진",
-            "team_context": "첫 대면 · 조건 제시 전",
-            "title": "김호령, 16일 KIA와 첫 대면…FA 조건 제시는 다음 협상으로",
-            "summary": "이번 FA 계약의 기간과 금액은 아직 제시되지 않았다. 스포츠경향에 따르면 김호령은 16일 저녁 KIA와 처음 만나 시장 상황을 설명했고, 구단은 잔류 의사를 전한 뒤 구체적인 조건 제시를 미뤘다.",
-            "url": "https://sports.khan.co.kr/article/202612171201013"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kia",
-            "published_on": "2026-12-17",
-            "published_at": "2026-12-17T00:29:00+09:00",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "김근한",
-            "team_context": "첫 대면 · 조건 제시 전",
-            "title": "김호령, 귀국 뒤 KIA와 처음 얼굴 맞대고 잔류 논의",
-            "summary": "이번 FA 계약 기간과 금액은 공개되지 않았다. 엑스포츠뉴스는 김호령이 16일 KIA와 처음 대면했고, FA 신청 전 논의했던 다년계약을 참고해 잔류 조건을 다시 논의한다고 전했다.",
-            "url": "https://www.xportsnews.com/article/2229691"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kiwoom",
-            "published_on": "2026-12-15",
-            "published_at": "2026-12-15T02:09:00+09:00",
-            "source_name": "마이데일리",
-            "reporter": "김진성",
-            "team_context": "시장 동향 주시",
-            "title": "키움, 김호령에 제안·면담 없이 시장 동향 주시",
-            "summary": "키움 관계자는 14일 김호령에게 계약 조건을 제시하거나 직접 만난 적은 없으며, 시장 상황을 지켜보고 있다고 밝혔다.",
-            "url": "https://m.sports.naver.com/kbaseball/article/117/0004133208"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kia",
-            "published_on": "2026-12-14",
-            "published_at": "2026-12-14T07:33:00+09:00",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "유준상",
-            "team_context": "이번 주 대면 협상",
-            "title": "KIA, 김호령 귀국 뒤 이번 주 대면 협상 예정",
-            "summary": "이번 FA 계약 기간과 금액은 공개되지 않았다. KIA 관계자는 김호령이 귀국하면 만나겠다고 밝혔다. 엑스포츠뉴스는 KIA가 2027시즌 외야 구상에 김호령을 포함하고 잔류를 추진한다고 전했다.",
-            "url": "https://www.xportsnews.com/article/2228764"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kia",
-            "published_on": "2026-12-13",
-            "published_at": "2026-12-13T06:12:46+09:00",
-            "source_name": "마니아타임즈",
-            "reporter": "강해영",
-            "team_context": "첫 제안 예정",
-            "title": "KIA와 김호령, 귀국 뒤 첫 대면 FA 협상 예정",
-            "summary": "마니아타임즈는 김호령이 해외 일정을 마친 뒤 KIA와 처음 만나 FA 조건을 논의할 예정이라고 전했다.",
-            "url": "https://mobile.maniareport.com/view.php?ud=20261213061024704791b55a0d56_19"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kia",
-            "published_on": "2026-12-11",
-            "published_at": "2026-12-11T12:47:00+09:00",
-            "team_context": "첫 제안 예정",
-            "source_name": "스포츠경향",
-            "reporter": "김은진",
-            "title": "KIA, 다음 주 초 김호령과 만나 FA 조건을 처음 제시할 예정",
-            "summary": "스포츠경향은 KIA가 김호령의 귀국 뒤 다음 주 초에 만나 FA 조건을 처음 제시할 계획이라고 전했다. 앞선 대화는 FA 시장 개장 전 다년계약 논의였다.",
-            "url": "https://sports.khan.co.kr/article/202612111247003"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kia",
-            "published_on": "2026-12-09",
-            "published_at": "2026-12-09T11:32:00+09:00",
-            "team_context": "대면 협상 전",
-            "source_name": "뉴스핌",
-            "reporter": "한지용",
-            "title": "김호령의 KIA 대면 협상이 아직 본격화되지 않았다는 보도",
-            "summary": "뉴스핌은 김호령이 별도의 에이전트 없이 직접 협상 중이며 개인 일정으로 KIA와 본격적인 대면 협상은 아직 이뤄지지 않았다고 전했다.",
-            "url": "https://np.newspim.com/news/view/20261209000570"
-          },
-          {
-            "tier": "video",
-            "team_key": "kia",
-            "published_on": "2026-12-10",
-            "verified_public_at": "2026-12-10T20:44:23+09:00",
-            "team_context": "다음 주 만남 거론",
-            "source_name": "야구부장",
-            "title": "야구부장, 김호령의 다음 주 만남 거론",
-            "summary": "12월 10일 라이브의 공개 설명에 23분 49초부터 김호령의 다음 주 만남을 다룬다고 표시됐다. 이 항목은 영상 전언이며 합의 발표는 확인되지 않았다.",
-            "url": "https://www.youtube.com/watch?v=tft6dqZ8sto&t=1429s"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kia",
-            "published_on": "2026-12-08",
-            "published_at": "2026-12-08T01:10:00+09:00",
-            "team_context": "대면 협상 전",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "김근한",
-            "title": "KIA, 김호령과 아직 대면 협상 전",
-            "summary": "KIA 관계자는 유선으로 몇 차례 연락했으나 대면 협상은 아직 없고, 기존 제안 기준을 바탕으로 다시 논의가 필요하다고 밝혔다.",
-            "url": "https://www.xportsnews.com/article/2226907"
-          },
-          {
-            "tier": "reported",
-            "title": "김호령, KIA 잔류 쪽으로 무게",
-            "source_name": "스포츠조선",
-            "reporter": "김민경",
-            "published_on": "2026-12-07",
-            "summary": "김태군 계약 뒤 KIA에 남은 내부 FA는 김호령이다. 스포츠조선은 잔류 가능성이 높다고 보도했다.",
-            "url": "https://www.sportschosun.com/baseball/2026-12-07/202612070100045820003421",
-            "team_key": "kia",
-            "team_context": "잔류 전망",
-            "verified_public_at": "2026-12-07T21:50:46+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "김태군 계약 뒤 KIA 내부 FA는 김호령만 남아",
-            "source_name": "스포츠경향",
-            "reporter": "김은진",
-            "published_on": "2026-12-07",
-            "summary": "김태군의 잔류 계약으로 KIA 내부 FA 중 김호령만 남았다. 김호령의 새 조건이나 계약 체결은 확인되지 않았다.",
-            "url": "https://sports.khan.co.kr/article/202612071630003",
-            "team_key": "kia",
-            "team_context": "잔류 과제",
-            "published_at": "2026-12-07T16:30:00+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "김호령, FA 시장 개장 이후 KIA와 협상 진전 없다고 보도",
-            "source_name": "남도비즈",
-            "reporter": "양우철",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T07:00:00+09:00",
-            "summary": "시즌 중 두 차례 다년계약 제안과 구분해, 시장 개장 뒤에는 협상에 뚜렷한 진전이 없었다고 전했다.",
-            "url": "https://www.namdobiz.com/news/articleView.html?idxno=102251",
-            "team_key": "kia",
-            "team_context": "협상 답보 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "KIA \"김호령 협상 진척 없어…아직 제안 안 건네\"→'C등급' 인기 폭발 예감 FA 중견수, 왜 계약 소식 안 들릴까",
-            "source_name": "엑스포츠뉴스",
-            "published_on": "2026-12-02",
-            "summary": "KIA 관계자는 FA 시장이 열린 뒤 계약 조건을 새로 제시하지 않았다고 밝혔다.",
-            "url": "https://www.xportsnews.com/article/2225174",
-            "team": "KIA",
-            "team_key": "kia",
-            "team_context": "조건 제시 부인"
-          },
-          {
-            "tier": "reported",
-            "title": "김호령의 조건 전달 여부를 두고 다른 보도",
-            "source_name": "무등일보",
-            "published_on": "2026-12-02",
-            "summary": "무등일보는 KIA가 김호령을 포함한 내부 FA에게 조건을 전달한 것으로 알려졌다고 보도했다. 같은 날 나온 KIA 관계자 발언과 달라 추가 확인이 필요하다.",
-            "url": "https://www.mdilbo.com/detail/Gnhc66/761076",
-            "team": "KIA",
-            "team_context": "조건 전달 보도"
-          }
-        ],
-        "team_labels": {
-          "kia": "추가 면담 예정",
-          "kiwoom": "첫 대면 · 50억 원대 논의",
-          "nc": "관심 보도 · 접촉 미확인"
-        },
-        "contact_team_keys": [
-          "kia",
-          "kiwoom"
-        ]
-      },
       {
         "player_id": "p-0012",
         "sources": [
@@ -1602,10 +1376,16 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0011.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=65653",
       "grade": "C",
-      "contract_status": "pending",
-      "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_status": "moved",
+      "destination_team_key": "kiwoom",
+      "contract_source_url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560235",
+      "current_contract": {
+        "term": "4년",
+        "total_won": 5500000000,
+        "signing_bonus_won": 1500000000,
+        "options_won": 2000000000,
+        "salary_total_won": 2000000000
+      },
       "position": "중견수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
       "position_detail": "2026 KBO 정규시즌 KIA 중견수 140경기, 선발 133경기, 수비 1172이닝"
@@ -3676,6 +3456,13 @@ window.STOVE_DATA = {
         "c-62415"
       ],
       "articles": [
+        {
+          "title": "김호령, 키움 이적 발표",
+          "publisher": "KBO 뉴스 · 구단 발표 인용",
+          "date": "2026-12-20",
+          "url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560235",
+          "tier": "official"
+        },
         {
           "title": "키움 단장, 김호령과 첫 대면 확인…50억 원대 논의 보도",
           "publisher": "스포티비뉴스",
