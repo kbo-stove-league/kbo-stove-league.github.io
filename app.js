@@ -108,21 +108,25 @@
     return `<h1 class="sr-only">트레이드</h1>${groups.length ? `<div class="trade-timeline">${groups.map(([date, events]) =>
       `<section aria-labelledby="trades-${esc(date)}"><h2 class="sr-only" id="trades-${esc(date)}">${esc(date.replaceAll("-", "."))} 발표</h2><div class="trade-grid">${events.map(tradeCard).join("")}</div></section>`).join("")}</div>` : '<p class="board-empty-message">공식 발표 자료 확인 중</p>'}`;
   }
-  function faStatus(player) {
+  function faStatus(player, includeMethod = false) {
     if (player.contract_status === "retained") return "잔류";
     const destination = teamShort[player.destination_team_key];
-    if (player.sign_and_trade && destination) return `${destination}행 · 사인 앤 트레이드`;
-    if (player.contract_status === "moved" && destination) return destination + " 이적";
+    if (player.contract_status === "moved" && destination) {
+      return `${destination} 이적${includeMethod && player.sign_and_trade ? " · 사인 앤 트레이드" : ""}`;
+    }
     return "미정";
   }
   function approvalCard(player, showOriginalTeam = false) {
     const status = showOriginalTeam ? player.original_team : faStatus(player);
+    const destination = teamShort[player.destination_team_key];
+    const shortStatus = player.sign_and_trade && destination ? `${destination}행` : status;
+    const accessibleStatus = showOriginalTeam ? status : faStatus(player, true);
     const grade = player.grade || "?";
     const badge = `<span class="fa-grade" data-grade="${esc(grade)}" aria-hidden="true">${esc(grade)}</span>`;
     const tag = showOriginalTeam
       ? `<span class="approval-status status-chip watch-original-team" aria-hidden="true">${esc(status)}</span>`
-      : `<span class="approval-status status-chip" data-status="${esc(player.contract_status)}" aria-hidden="true">${esc(player.sign_and_trade ? "사인 앤 트레이드" : status)}</span>`;
-    return `<button type="button" class="player-card approval-card${showOriginalTeam ? " watch-profile" : ""}" data-player="${esc(player.id)}" data-status="${esc(player.contract_status)}" aria-label="${esc(player.name)} · ${esc(player.position || "포지션 확인 필요")} · ${player.grade ? esc(grade) + "등급" : "등급 확인 필요"} · ${esc(status)} · 상세 확인">
+      : `<span class="approval-status status-chip" data-status="${esc(player.contract_status)}" aria-hidden="true">${esc(shortStatus)}</span>`;
+    return `<button type="button" class="player-card approval-card${showOriginalTeam ? " watch-profile" : ""}" data-player="${esc(player.id)}" data-status="${esc(player.contract_status)}" aria-label="${esc(player.name)} · ${esc(player.position || "포지션 확인 필요")} · ${player.grade ? esc(grade) + "등급" : "등급 확인 필요"} · ${esc(accessibleStatus)} · 상세 확인">
       <span class="player-card-meta">${badge}${tag}</span>
       <span class="fa-photo" aria-hidden="true">${photo(player)}</span>
       ${cardLabel(player)}
@@ -329,9 +333,7 @@
   function confirmedPlayer(player) {
     const moved = player.contract_status === "moved";
     const club = moved ? `${player.original_team} → ${teamShort[player.destination_team_key]}` : player.original_team;
-    const transfer = player.sign_and_trade;
-    const tag = transfer ? "사인 앤 트레이드" : moved ? "이적" : "잔류";
-    return `<button type="button" class="confirmed-player" data-player="${esc(player.id)}" data-status="${esc(player.contract_status)}"${transfer ? ' data-sign-and-trade' : ""} aria-label="${esc(player.name)} · ${esc(faStatus(player))} · 상세 확인">${confirmedCardContent(player, club, player.contract_status, tag)}</button>`;
+    return `<button type="button" class="confirmed-player" data-player="${esc(player.id)}" data-status="${esc(player.contract_status)}" aria-label="${esc(player.name)} · ${esc(faStatus(player, true))} · 상세 확인">${confirmedCardContent(player, club, player.contract_status, moved ? "이적" : "잔류")}</button>`;
   }
   const nonFaLabels = {extension: "비FA 다년계약", signing: "영입"};
   function nonFaContracts() {
@@ -851,7 +853,7 @@
       .filter(([, amount]) => amount != null).map(([label, amount]) => `${label} ${formatAmount(amount)}`).join(" · ");
     const label = `${data.fa_year}년 FA · `;
     return [{
-      label: label + faStatus(player),
+      label: label + faStatus(player, true),
       value: [contract.term, contract.total_won == null ? null : `${contract.options_won > 0 ? "최대" : "총액"} ${formatAmount(contract.total_won)}`].filter(Boolean).join(" · ") || "계약 조건 미공개",
       breakdown,
     }, ...history.filter(entry => !entry.label.startsWith(label))];

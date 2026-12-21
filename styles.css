@@ -597,13 +597,12 @@ html:has(.profile-dialog[open]) { background: #080809; }
 .confirmed-player > :is(.player-photo, .photo-fallback) { grid-area: photo; align-self: center; width: 100%; }
 .confirmed-player > :is(strong, small) { min-width: 0; line-height: 1.25; word-break: keep-all; overflow-wrap: anywhere; }
 .confirmed-player strong { grid-area: name; align-self: end; font-size: 1rem; }
-.confirmed-player small { grid-area: club; align-self: start; color: #5b6b7d; font-size: .875rem; }
+.confirmed-player small { grid-area: club; align-self: start; color: #5b6b7d; font-size: .875rem; white-space: nowrap; }
 .confirmed-player[data-status="moved"] { background: #f8d8e1; border-color: #bb6077; }
 .confirmed-player[data-status="moved"] small { color: #654354; }
 .confirmed-player[data-status="moved"]:is(:hover, :focus-visible) { background: #f4bfce; border-color: #a73b55; }
 .confirmed-player[data-status="retained"]:is(:hover, :focus-visible) { background: #eff9f2; }
 .confirmed-player .status-chip { grid-area: status; align-self: center; padding: 0; border: 0; background: transparent; font-size: .8125rem; }
-.confirmed-player[data-sign-and-trade] .status-chip { max-inline-size: 5em; white-space: normal; word-break: keep-all; text-align: center; }
 .no-confirmed { font-size: .75rem; color: #576980; }
 @media (min-width: 1200px) {
   .confirmed-panel {
