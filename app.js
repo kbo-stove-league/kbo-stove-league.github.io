@@ -118,14 +118,12 @@
   }
   function approvalCard(player, showOriginalTeam = false) {
     const status = showOriginalTeam ? player.original_team : faStatus(player);
-    const destination = teamShort[player.destination_team_key];
-    const shortStatus = player.sign_and_trade && destination ? `${destination}행` : status;
     const accessibleStatus = showOriginalTeam ? status : faStatus(player, true);
     const grade = player.grade || "?";
     const badge = `<span class="fa-grade" data-grade="${esc(grade)}" aria-hidden="true">${esc(grade)}</span>`;
     const tag = showOriginalTeam
       ? `<span class="approval-status status-chip watch-original-team" aria-hidden="true">${esc(status)}</span>`
-      : `<span class="approval-status status-chip" data-status="${esc(player.contract_status)}" aria-hidden="true">${esc(shortStatus)}</span>`;
+      : `<span class="approval-status status-chip" data-status="${esc(player.contract_status)}" aria-hidden="true">${esc(status)}</span>`;
     return `<button type="button" class="player-card approval-card${showOriginalTeam ? " watch-profile" : ""}" data-player="${esc(player.id)}" data-status="${esc(player.contract_status)}" aria-label="${esc(player.name)} · ${esc(player.position || "포지션 확인 필요")} · ${player.grade ? esc(grade) + "등급" : "등급 확인 필요"} · ${esc(accessibleStatus)} · 상세 확인">
       <span class="player-card-meta">${badge}${tag}</span>
       <span class="fa-photo" aria-hidden="true">${photo(player)}</span>

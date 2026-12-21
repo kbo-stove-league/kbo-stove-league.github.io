@@ -706,6 +706,14 @@ body:has(.approval-grid, .foreign-board) main { min-height: 0; overflow-y: auto;
 .approval-card:not(:hover, :focus-visible) .approval-status[data-status="moved"] { background: transparent; color: #ffced0; }
 .approval-card .fa-grade { top: 0; right: auto; bottom: auto; left: 0; width: 20px; height: 20px; font-size: 12px; font-weight: 650; border-radius: 4px; }
 .approval-card:not(.watch-profile) .fa-grade { top: 5px; left: max(2px, calc((100% - var(--portrait-size)) / 2)); }
+@media (min-width: 881px) {
+  .approval-card[data-status="moved"]:not(.watch-profile) .fa-grade { left: 3px; }
+  .approval-team[data-count="6"] .approval-status[data-status="moved"] { padding-inline: 3px; font-size: .625rem; }
+}
+@media (min-width: 1041px) and (max-width: 1250px) {
+  .approval-team[data-count="6"] .approval-card[data-status="moved"] .fa-grade { left: 1px; width: 15px; height: 15px; font-size: .625rem; }
+  .approval-team[data-count="6"] .approval-status[data-status="moved"] { padding: 1px; font-size: .59375rem; letter-spacing: -.2px; }
+}
 @media (min-width: 701px) and (max-width: 1040px), (max-width: 520px) {
   .approval-team[data-count="6"] .approval-players { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
