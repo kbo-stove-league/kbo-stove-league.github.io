@@ -108,7 +108,7 @@ window.STOVE_DATA = {
       "credit": "키움 히어로즈 제공 · KBO 게재"
     },
     "p-0009": {
-      "headline": "배정대 두산행 · 사인 앤 트레이드 · 3년 최대 14억 원",
+      "headline": "배정대 두산 이적 · 사인 앤 트레이드 · 3년 최대 14억 원",
       "url": "https://www.mt.co.kr/amp/sports/2026/12/21/202612211125777965O"
     },
     "p-0012": {
@@ -2860,7 +2860,7 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
-          "title": "배정대 두산행 · 사인 앤 트레이드 · 3년 최대 14억 원",
+          "title": "배정대 두산 이적 · 사인 앤 트레이드 · 3년 최대 14억 원",
           "publisher": "OSEN · 두산·KT 발표 인용",
           "date": "2026-12-21",
           "tier": "official",
