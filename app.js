@@ -71,9 +71,13 @@
   function tradeMatchup(event) {
     return event.sides.map(side => teamShort[side.team_key]).join(" ↔ ");
   }
+  function tradeKind(event) {
+    return event.type === "sign_and_trade" ? "사인 앤 트레이드" : "트레이드";
+  }
   function tradeCard(event) {
-      const playerCounts = event.sides.map(side => side.received.filter(item => item.kind === "player").length);
-      const countLabel = playerCounts.every(Boolean) ? playerCounts.join("대") + " 트레이드" : "트레이드";
+      const playerCounts = event.sides.map((_, index) => event.sides[1 - index].received.filter(item => item.kind === "player").length);
+      const kind = tradeKind(event);
+      const countLabel = playerCounts.every(Boolean) ? `${playerCounts.join("대")} ${kind}` : kind;
       const title = `${tradeMatchup(event)} ${countLabel}`;
       return `<article class="trade-deal">
         <header class="trade-deal-heading">
@@ -107,6 +111,7 @@
   function faStatus(player) {
     if (player.contract_status === "retained") return "잔류";
     const destination = teamShort[player.destination_team_key];
+    if (player.sign_and_trade && destination) return `${destination}행 · 사인 앤 트레이드`;
     if (player.contract_status === "moved" && destination) return destination + " 이적";
     return "미정";
   }
@@ -116,7 +121,7 @@
     const badge = `<span class="fa-grade" data-grade="${esc(grade)}" aria-hidden="true">${esc(grade)}</span>`;
     const tag = showOriginalTeam
       ? `<span class="approval-status status-chip watch-original-team" aria-hidden="true">${esc(status)}</span>`
-      : `<span class="approval-status status-chip" data-status="${esc(player.contract_status)}" aria-hidden="true">${esc(status)}</span>`;
+      : `<span class="approval-status status-chip" data-status="${esc(player.contract_status)}" aria-hidden="true">${esc(player.sign_and_trade ? "사인 앤 트레이드" : status)}</span>`;
     return `<button type="button" class="player-card approval-card${showOriginalTeam ? " watch-profile" : ""}" data-player="${esc(player.id)}" data-status="${esc(player.contract_status)}" aria-label="${esc(player.name)} · ${esc(player.position || "포지션 확인 필요")} · ${player.grade ? esc(grade) + "등급" : "등급 확인 필요"} · ${esc(status)} · 상세 확인">
       <span class="player-card-meta">${badge}${tag}</span>
       <span class="fa-photo" aria-hidden="true">${photo(player)}</span>
@@ -324,7 +329,9 @@
   function confirmedPlayer(player) {
     const moved = player.contract_status === "moved";
     const club = moved ? `${player.original_team} → ${teamShort[player.destination_team_key]}` : player.original_team;
-    return `<button type="button" class="confirmed-player" data-player="${esc(player.id)}" data-status="${esc(player.contract_status)}" aria-label="${esc(player.name)} · ${esc(faStatus(player))} · 상세 확인">${confirmedCardContent(player, club, player.contract_status, moved ? "이적" : "잔류")}</button>`;
+    const transfer = player.sign_and_trade;
+    const tag = transfer ? "사인 앤 트레이드" : moved ? "이적" : "잔류";
+    return `<button type="button" class="confirmed-player" data-player="${esc(player.id)}" data-status="${esc(player.contract_status)}"${transfer ? ' data-sign-and-trade' : ""} aria-label="${esc(player.name)} · ${esc(faStatus(player))} · 상세 확인">${confirmedCardContent(player, club, player.contract_status, tag)}</button>`;
   }
   const nonFaLabels = {extension: "비FA 다년계약", signing: "영입"};
   function nonFaContracts() {
@@ -376,7 +383,7 @@
       <div class="movement-grid"><section class="movement-panel watch-panel" aria-labelledby="watch-heading"><header><h2 id="watch-heading">계약 전 소식</h2>${snapshot}</header>
       <div class="watch-list">${watched.map(item => item.html).join("") || '<p class="watch-empty">관련 소식 확인 중</p>'}</div>${pending > watched.length ? '<a class="watch-roster-link" href="#fa-roster">승인선수 전체 보기</a>' : ""}</section>
       <section class="movement-panel confirmed-panel" aria-labelledby="confirmed-heading" tabindex="0"><header><h2 id="confirmed-heading">FA 확정 <span class="confirmed-count"><strong>${confirmed.length}</strong>명</span></h2></header>
-      <ol class="confirmed-list" aria-label="2026 시즌 최종 순위 · 계약 구단 기준">${data.teams.map((team, index) => {
+      <ol class="confirmed-list" aria-label="2026 시즌 최종 순위 · 최종 소속 구단 기준">${data.teams.map((team, index) => {
         const players = confirmed.filter(player => (player.contract_status === "moved" ? player.destination_team_key : player.team_key) === team.key)
           .sort((a, b) => collator.compare(a.name, b.name));
         return `<li class="confirmed-team${players.length ? " has-contracts" : ""}" data-team="${esc(team.key)}"><div class="confirmed-team-label"><span>${index + 1}</span>${teamLogo(team)}</div>
@@ -543,7 +550,7 @@
       const text = (await response.text()).trim();
       const prefix = "window.STOVE_DATA = ";
       if (!text.startsWith(prefix) || !text.endsWith(";")) return;
-      const {foreign, fa_status, players, fa_watch, fa_details} = JSON.parse(text.slice(prefix.length, -1));
+      const {foreign, fa_status, players, fa_watch, fa_details, fa_contract_announcements, events} = JSON.parse(text.slice(prefix.length, -1));
       const tab = route().tab;
       if (!isContractTab(tab) || dialog.open) return;
       const isNewer = (next, current) => next?.updated_at && next.updated_at > (current?.updated_at || "");
@@ -551,7 +558,7 @@
       const foreignChanged = isNewer(foreign, data.foreign);
       const watchChanged = isNewer(fa_watch, data.fa_watch)
         || (fa_watch?.as_of && fa_watch.as_of > (data.fa_watch?.as_of || ""));
-      if (faChanged) Object.assign(data, {fa_status, players});
+      if (faChanged) Object.assign(data, {fa_status, players, fa_contract_announcements, events});
       if (faChanged || watchChanged) Object.assign(data, {fa_watch, fa_details});
       if (foreignChanged) data.foreign = foreign;
       if (faTabs.has(tab) ? faChanged || watchChanged : foreignChanged) render();
@@ -630,10 +637,11 @@
         </dl>
       </div>
       ${detail.seasons ? `<div class="trade-player-stats"><h5>2023–2026 정규시즌</h5><p class="compare-scroll-hint">표를 좌우로 밀면 나머지 지표를 볼 수 있어요.</p>${statsTable(detail, detail.kind, profileYears, item.name + " 정규시즌 기록", tradeMetrics[detail.kind])}</div>` : ""}
+      ${detail.futures_seasons ? `<div class="trade-player-stats"><h5>퓨처스리그</h5>${statsTable({...detail, seasons: detail.futures_seasons}, detail.kind, Object.keys(detail.futures_seasons), item.name + " 퓨처스리그 기록", tradeMetrics[detail.kind])}</div>` : ""}
     </article>`;
   }
   function tradeProfile(event) {
-    return `<div class="profile-header trade-profile-header"><div class="profile-heading"><div><p class="profile-meta">${esc(event.announced_on.replaceAll("-", "."))}</p><h2 id="dialog-title" tabindex="-1" autofocus>${esc(tradeMatchup(event))} 트레이드</h2></div>${profileCloseButton()}</div></div>
+    return `<div class="profile-header trade-profile-header"><div class="profile-heading"><div><p class="profile-meta">${esc(event.announced_on.replaceAll("-", "."))}</p><h2 id="dialog-title" tabindex="-1" autofocus>${esc(tradeMatchup(event))} ${tradeKind(event)}</h2></div>${profileCloseButton()}</div></div>
       <div class="trade-profile-body">
         ${event.impact ? `<section class="profile-scouting" aria-label="트레이드의 의미"><p class="profile-scouting-label">트레이드의 의미</p><p class="profile-headline">${esc(event.impact)}</p></section>` : ""}
         <div class="trade-profile-sides">${event.sides.map((side, index) => {
@@ -856,13 +864,15 @@
     const announcement = data.fa_contract_announcements?.[player.id];
     const source = safeUrl(announcement?.url || player.contract_source_url);
     if (source === "#") return "";
-    return profileAnnouncement(player, "FA 계약 확정", source, announcement?.headline || `${player.name} ${faStatus(player)} 발표`, announcement);
+    const trade = player.sign_and_trade;
+    return profileAnnouncement(player, "FA 계약 확정", source, announcement?.headline || `${player.name} ${faStatus(player)} 발표`, announcement, trade);
   }
-  function profileAnnouncement(player, label, source, headline, announcement) {
+  function profileAnnouncement(player, label, source, headline, announcement, trade) {
     return `<section class="profile-announcement" aria-label="${label}">
       ${announcement?.image ? `<figure><img src="${esc(announcement.image)}" alt="${esc(player.name)} 계약 발표 사진" decoding="async"><figcaption>${esc(announcement.credit)}</figcaption></figure>` : ""}
       <div><p class="profile-announcement-label">${label}</p>
         <a href="${source}" target="_blank" rel="noopener noreferrer">${articleTitle(headline)}</a>
+        ${trade ? `<p class="profile-trade-link">${esc(teamShort[trade.contract_team_key])}와 FA 계약 후 ${esc(teamShort[player.destination_team_key])}이 계약 승계 · <a href="#trade?trade=${encodeURIComponent(trade.trade_id)}">거래 상세 보기</a></p>` : ""}
       </div>
     </section>`;
   }
@@ -1208,7 +1218,7 @@
   dialog.addEventListener("cancel", event => { event.preventDefault(); setRoute({player: null, trade: null}); });
   function trackArticleClick(event) {
     const article = event.target.closest(".watch-evidence a, .profile-articles a, .profile-latest a, .profile-announcement a, .trade-profile-sources a");
-    if (!article || !/^https:\/\//.test(article.href)) return;
+    if (!article || !/^https:\/\//.test(article.getAttribute("href"))) return;
     const playerId = article.closest(".watch-card")?.querySelector("[data-player]")?.dataset.player
       || (dialog.contains(article) && route().player);
     window.trackStoveEvent?.("article_click", {

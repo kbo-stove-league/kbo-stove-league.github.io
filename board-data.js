@@ -106,6 +106,16 @@ window.STOVE_DATA = {
       "url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560235",
       "image": "assets/fa-announcements/p-0011.jpg",
       "credit": "키움 히어로즈 제공 · KBO 게재"
+    },
+    "p-0009": {
+      "headline": "배정대 두산행 · 사인 앤 트레이드 · 3년 최대 14억 원",
+      "url": "https://www.mt.co.kr/amp/sports/2026/12/21/202612211125777965O"
+    },
+    "p-0012": {
+      "headline": "박동원 두산 이적 · 4년 최대 50억 원",
+      "url": "https://www.fnnews.com/news/202612211504046293",
+      "image": "assets/fa-announcements/p-0012.jpg",
+      "credit": "두산 베어스 발표 사진 · 파이낸셜뉴스 게재"
     }
   },
   "fa_source": {
@@ -179,235 +189,16 @@ window.STOVE_DATA = {
     }
   ],
   "fa_status": {
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "grade_source_url": "https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243",
-    "updated_at": "2026-12-20T01:59:22.248849Z"
+    "updated_at": "2026-12-21T07:46:08Z"
   },
   "fa_watch": {
-    "checked_on": "2026-12-20",
-    "as_of": "2026-12-20T16:33:40+09:00",
-    "updated_at": "2026-12-20T16:33:40+09:00",
+    "checked_on": "2026-12-21",
+    "as_of": "2026-12-21T16:46:08+09:00",
+    "updated_at": "2026-12-21T16:46:08+09:00",
     "recent_since": "2026-12-08T15:00:00+09:00",
     "players": [
-      {
-        "player_id": "p-0012",
-        "sources": [
-          {
-            "tier": "reported",
-            "team_key": "lg",
-            "published_on": "2026-12-20",
-            "published_at": "2026-12-20T01:00:00+09:00",
-            "source_name": "OSEN · 조선비즈 게재",
-            "reporter": "한용섭",
-            "team_context": "선수 측 재면담 요청",
-            "title": "박동원 측, LG에 재면담 요청…차명석 단장과 일정 조율",
-            "summary": "LG가 9일 제시한 계약의 기간과 금액은 공개되지 않았다. 차명석 LG 단장은 박동원 측에서 먼저 연락해 만남 일정을 잡기로 했다고 밝혔다.",
-            "url": "https://biz.chosun.com/sports/baseball/2026/12/20/GA3DONZUGI4GEZJTMY4TSNTCGE/"
-          },
-          {
-            "tier": "reported",
-            "team_key": "lg",
-            "published_on": "2026-12-18",
-            "published_at": "2026-12-18T15:06:41+09:00",
-            "source_name": "일요신문",
-            "reporter": "이영미",
-            "team_context": "최종 제안 · 답변 대기",
-            "title": "LG 단장, 박동원에게 최종 제안 후 답변 기다리는 중",
-            "summary": "LG가 전달한 최종 제안의 기간과 금액은 공개되지 않았다. 차명석 LG 단장은 일요신문에 두 차례 면담 후 최종 제안을 전달했고 선수 측 답변을 기다리고 있다고 밝혔다.",
-            "url": "https://ilyo.co.kr/?ac=article_view&entry_id=514134"
-          },
-          {
-            "tier": "reported",
-            "team_key": "lg",
-            "published_on": "2026-12-18",
-            "published_at": "2026-12-18T00:05:00+09:00",
-            "source_name": "CBS노컷뉴스",
-            "reporter": "김조휘",
-            "team_context": "4년 완전 보장 없이 제안",
-            "title": "노컷뉴스, LG의 박동원 제안에 4년 보장 없었다고 보도",
-            "summary": "CBS노컷뉴스는 LG가 계약 조건을 전달했지만 4년을 온전히 보장하지 않았다고 전했다. 구체적인 보장 기간이나 제안 금액은 공개되지 않았다.",
-            "url": "https://www.nocutnews.co.kr/news/6623765"
-          },
-          {
-            "tier": "reported",
-            "team_key": "lg",
-            "published_on": "2026-12-17",
-            "published_at": "2026-12-17T15:25:00+09:00",
-            "source_name": "스포티비뉴스",
-            "reporter": "신원철",
-            "team_context": "두 차례 면담 · 조건 조율",
-            "title": "박동원, LG와 두 차례 면담…구체적인 계약 조건은 미공개",
-            "summary": "구체적인 제안 기간과 금액은 공개되지 않았다. 스포티비뉴스는 박동원과 LG가 두 차례 만났고, 4년보다 짧은 기간을 제시했다는 관측이 업계에서 나왔다고 전했다.",
-            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025627"
-          },
-          {
-            "tier": "reported",
-            "team_key": "lg",
-            "published_on": "2026-12-17",
-            "published_at": "2026-12-17T01:10:00+09:00",
-            "source_name": "OSEN",
-            "reporter": "한용섭",
-            "team_context": "4년 보장 없는 제안 보도",
-            "title": "OSEN, LG의 박동원 FA 제안에 4년 보장 없었다고 보도",
-            "summary": "OSEN은 LG가 박동원에게 4년을 보장하지 않는 FA 조건을 제시했다고 보도했다. 실제 제안 기간과 금액은 기사에 공개되지 않았다. 양측의 계약 합의 소식은 아직 없다.",
-            "url": "https://www1.osen.co.kr/article/G1112924418"
-          },
-          {
-            "tier": "reported",
-            "team_key": "lg",
-            "published_on": "2026-12-16",
-            "published_at": "2026-12-16T01:44:00+09:00",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "김근한",
-            "team_context": "LG와 계약 조건 조율",
-            "title": "KT, 외부 FA 영입 계획 없다고 밝혀…박동원은 LG와 조건 조율",
-            "summary": "이번 FA 제안의 기간과 금액은 공개되지 않았다. KT 관계자는 15일 외부 FA 영입 계획이 없으며 내부 FA 협상에 집중하겠다고 밝혔다. 엑스포츠뉴스는 박동원과 원소속팀 LG가 조건 차이를 좁히는 것이 관건이라고 전했다.",
-            "url": "https://www.xportsnews.com/article/2229332"
-          },
-          {
-            "tier": "reported",
-            "team_key": "lg",
-            "published_on": "2026-12-14",
-            "published_at": "2026-12-14T00:29:00+09:00",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "김지수",
-            "team_context": "계약 조건 이견",
-            "title": "LG와 박동원, 잔류 여부는 계약 조건이 관건",
-            "summary": "이번 FA의 구체적인 제안 기간과 금액은 공개되지 않았다. 엑스포츠뉴스는 LG의 주전 포수 수요와 샐러리캡을 함께 짚으며 양측이 조건을 좁히지 못하면 협상이 길어질 수 있다고 전했다.",
-            "url": "https://www.xportsnews.com/article/2228746"
-          },
-          {
-            "tier": "community",
-            "team_key": "lg",
-            "published_on": "2026-12-12",
-            "published_at": "2026-12-12T22:45:04+09:00",
-            "source_name": "매니아 KBO 게시판",
-            "team_context": "2년 25억 제안설",
-            "title": "LG의 박동원 FA 제안설",
-            "summary": "2년 25억 원을 LG가 제시했다는 커뮤니티 글이 올라왔다.",
-            "url": "https://mania.kr/g2/bbs/board.php?bo_table=kbotalk&wr_id=1084585"
-          },
-          {
-            "tier": "reported",
-            "team_key": "lg",
-            "published_on": "2026-12-13",
-            "published_at": "2026-12-13T12:10:00+09:00",
-            "source_name": "뉴스1",
-            "reporter": "서장원",
-            "team_context": "계약 조건 이견",
-            "title": "LG와 박동원, 계약 조건에 눈높이 차이",
-            "summary": "구체적인 계약 금액과 기간은 공개되지 않았다. 뉴스1은 LG와 박동원 측의 조건에 차이가 있어 아직 합의하지 못했다고 전했다.",
-            "url": "https://www.news1.kr/sports/baseball/6385017"
-          },
-          {
-            "tier": "reported",
-            "team_key": "lg",
-            "published_on": "2026-12-13",
-            "published_at": "2026-12-13T06:12:46+09:00",
-            "source_name": "마니아타임즈",
-            "reporter": "강해영",
-            "team_context": "조건 제시 · 답변 대기",
-            "title": "LG의 박동원 FA 제안, 종전 비FA 다년계약 제시 수준보다 낮다고 보도",
-            "summary": "LG는 이전 비FA 다년계약 제안보다 낮은 조건을 제시했다고 보도됐다. 제시액과 기간은 공개되지 않았으며 LG는 박동원 측의 답변을 기다리고 있다.",
-            "url": "https://mobile.maniareport.com/view.php?ud=20261213061024704791b55a0d56_19"
-          },
-          {
-            "team_key": "lg",
-            "tier": "reported",
-            "published_on": "2026-12-12",
-            "published_at": "2026-12-12T05:11:00+09:00",
-            "source_name": "OSEN",
-            "reporter": "한용섭",
-            "team_context": "조건 제시 · 답변 대기",
-            "title": "LG, 박동원 측과 만나 구체적인 FA 계약 조건 제시",
-            "summary": "OSEN은 LG가 박동원 측에 구체적인 계약안을 전달했다고 보도했다. 계약 성사나 다른 구단의 접촉은 확인되지 않았다.",
-            "url": "https://www4.osen.co.kr/article/G1112922394"
-          },
-          {
-            "tier": "reported",
-            "title": "LG, 박동원에게 계약 금액 제시하고 답변 대기",
-            "source_name": "OSEN · 조선비즈 게재",
-            "reporter": "한용섭",
-            "published_on": "2026-12-10",
-            "published_at": "2026-12-10T12:11:00+09:00",
-            "summary": "LG 관계자는 12월 8일 박동원 측에 계약 금액을 제시했다고 밝혔다. 제시액은 공개되지 않았고 구단은 선수 측의 답을 기다리고 있다.",
-            "url": "https://biz.chosun.com/sports/baseball/2026/12/10/MNSTAOBVGI2GEMRWMUZDAOJRGE/?outputType=amp",
-            "team_key": "lg",
-            "team_context": "조건 제시 · 답변 대기"
-          },
-          {
-            "tier": "reported",
-            "title": "LG 차명석 단장, 박동원 협상 장기화 전망",
-            "source_name": "스포츠경향",
-            "reporter": "심진용",
-            "published_on": "2026-12-09",
-            "published_at": "2026-12-09T16:20:00+09:00",
-            "summary": "차명석 LG 단장은 박동원과의 협상이 길어질 수 있다고 말했다. 구체적인 계약 조건이나 합의는 공개되지 않았다.",
-            "url": "https://sports.khan.co.kr/article/202612091620003/amp",
-            "team_key": "lg",
-            "team_context": "협상 장기화 전망"
-          },
-          {
-            "tier": "reported",
-            "title": "박동원, LG 안방 보강의 변수로 남아",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "김지수",
-            "published_on": "2026-12-07",
-            "summary": "박동원이 떠나면 LG의 주전 포수 자리에 공백이 생길 수 있다고 분석했다. 새 제안이나 협상 진전은 확인되지 않았다.",
-            "url": "https://www.xportsnews.com/article/2226654/",
-            "team_key": "lg",
-            "team_context": "거취 미정",
-            "published_at": "2026-12-07T00:28:00+09:00"
-          },
-          {
-            "tier": "reported",
-            "title": "LG, 홍창기·박동원과 본격적인 계약 협상은 아직이라는 보도",
-            "source_name": "OSEN",
-            "reporter": "한용섭",
-            "published_on": "2026-12-05",
-            "published_at": "2026-12-05T07:42:00+09:00",
-            "summary": "앞서 구단의 협상 추진이 보도됐으나, OSEN은 두 선수의 본격적인 협상이 아직 진행되지 않았다고 전했다.",
-            "url": "https://www.osen.co.kr/article/G1112919426",
-            "team_key": "lg",
-            "team_context": "협상 지연 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "LG, 박동원과 잔류 협상 중",
-            "source_name": "OSEN",
-            "published_on": "2026-11-30",
-            "summary": "차명석 LG 단장이 박동원과 FA 협상을 진행 중이라고 전했다.",
-            "url": "https://www.mt.co.kr/amp/sports/2026/11/30/202611292112778182O",
-            "team_key": "lg",
-            "team_context": "잔류 협상 보도"
-          },
-          {
-            "tier": "reported",
-            "title": "\"밑으로 내려가라고 했다, 남쪽으로\" LG 2023년 우승 멤버였는데…FA 박동원에게 왜 이런 말을",
-            "source_name": "스포티비뉴스",
-            "published_on": "2026-12-01",
-            "summary": "허도환 해설위원은 LG 잔류가 가장 좋은 결론이라면서도, 박동원에게 다른 선택지도 살펴보라고 조언했다.",
-            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022710",
-            "team": "LG",
-            "team_key": "lg",
-            "team_context": "잔류 조언"
-          },
-          {
-            "tier": "reported",
-            "title": "박동원, LG 자선행사에서 팬과 만나",
-            "source_name": "뉴시스",
-            "published_on": "2026-11-29",
-            "summary": "FA 신분인 박동원이 잠실 LG 러브기빙데이에서 한 시즌 동안 응원해 준 팬들에게 감사 인사를 전했다.",
-            "url": "https://www.newsis.com/view/NISX20261129_0003887746"
-          }
-        ],
-        "team_labels": {
-          "lg": "선수 측 재면담 요청"
-        },
-        "contact_team_keys": [
-          "lg"
-        ]
-      },
       {
         "player_id": "p-0006",
         "sources": [
@@ -1042,111 +833,6 @@ window.STOVE_DATA = {
         "contact_team_keys": []
       },
       {
-        "player_id": "p-0009",
-        "sources": [
-          {
-            "tier": "reported",
-            "team_key": "kt",
-            "published_on": "2026-12-18",
-            "published_at": "2026-12-18T10:34:43+09:00",
-            "source_name": "스타뉴스 · 머니투데이 게재",
-            "reporter": "김동윤",
-            "team_context": "계약 후 트레이드 가능성",
-            "title": "KT, 배정대 등 내부 FA의 시장 상황 지켜보는 중",
-            "summary": "배정대에게 제시한 기간과 금액은 공개되지 않았다. KT 구단 관계자는 선수들이 시장을 살펴보는 중이라며 협상이 1월로 넘어갈 수도 있다고 밝혔다. 사인 앤드 트레이드 제안도 듣겠지만 선수마다 여건이 다르다는 입장이다.",
-            "url": "https://www.mt.co.kr/sports/2026/12/18/2026121810291468432"
-          },
-          {
-            "tier": "reported",
-            "title": "KT, 배정대·김민혁의 계약 후 트레이드 제안에도 열린 입장",
-            "source_name": "엑스포츠뉴스",
-            "reporter": "김근한",
-            "published_at": "2026-12-16T02:31:09+09:00",
-            "summary": "계약 기간과 금액은 공개되지 않았다. KT 관계자는 배정대와 김민혁에 대해 FA 계약을 맺은 뒤 다른 구단과 트레이드하는 방식도 제안이 오면 검토할 수 있다고 밝혔다. 제안 구단이나 합의는 공개되지 않았다.",
-            "url": "https://www.xportsnews.com/article/2229371/",
-            "team_key": "kt",
-            "team_context": "계약 후 트레이드도 검토",
-            "published_on": "2026-12-16"
-          },
-          {
-            "tier": "reported",
-            "title": "KT, 남은 내부 FA 5명과 순차 면담",
-            "source_name": "중부일보",
-            "reporter": "조승화",
-            "published_at": "2026-12-15T17:02:00+09:00",
-            "summary": "KT 관계자는 단장과 실무진이 미계약 내부 FA 5명을 차례로 만나 의견을 나누고 있다고 밝혔다. 전지훈련까지 한 달가량 남아 협상을 서두르지 않겠다는 입장이며, 선수별 제시 기간과 금액은 공개되지 않았다.",
-            "url": "https://www.joongboo.com/news/articleView.html?idxno=363745396",
-            "team_key": "kt",
-            "team_context": "순차 면담 중",
-            "published_on": "2026-12-15"
-          },
-          {
-            "tier": "reported",
-            "team_key": "kt",
-            "published_on": "2026-12-14",
-            "published_at": "2026-12-14T10:19:00+09:00",
-            "source_name": "스포티비뉴스",
-            "reporter": "최원영",
-            "team_context": "잔류 협상 진행",
-            "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
-            "summary": "KT 내부 FA 5명의 계약 기간과 금액은 공개되지 않았다. 김상수가 팀의 내부 FA 중 처음으로 계약했고, 김민수·한승혁·오윤석·김민혁·배정대는 아직 거취가 확정되지 않았다.",
-            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116"
-          },
-          {
-            "team_key": "kt",
-            "tier": "reported",
-            "published_on": "2026-12-13",
-            "published_at": "2026-12-13T09:51:24+09:00",
-            "source_name": "마니아타임즈",
-            "reporter": "강해영",
-            "team_context": "잔류 협상 진행",
-            "title": "KT, 내부 FA 6명과 모두 접촉 후 잔류 협상 중",
-            "summary": "마니아타임즈는 나도현 KT 단장이 내부 FA 6명 모두와 접촉을 마치고 순차적으로 협상 중이라고 밝혔다고 전했다. 선수별 계약 기간과 금액은 공개되지 않았다.",
-            "url": "https://mobile.maniareport.com/view.php?ud=20261213094848834191b55a0d56_19"
-          },
-          {
-            "team_key": "kt",
-            "tier": "reported",
-            "published_on": "2026-12-12",
-            "published_at": "2026-12-12T06:15:00+09:00",
-            "source_name": "뉴스1",
-            "reporter": "권혁준",
-            "team_context": "내부 FA 우선",
-            "title": "KT, 내부 FA 6명에 집중 · 아직 계약 발표 없어",
-            "summary": "뉴스1은 KT가 내부 FA 6명의 잔류에 집중하면서도 과도한 지출은 피하는 기조라고 전했다. 선수별 합의나 계약 조건은 공개되지 않았다.",
-            "url": "https://www.news1.kr/sports/baseball/6384359"
-          },
-          {
-            "title": "KT, 내부 FA 6명과 순차 면담",
-            "source_name": "스포츠서울",
-            "reporter": "김동영",
-            "published_on": "2026-12-07",
-            "published_at": "2026-12-07T09:16:00+09:00",
-            "summary": "나도현 KT 단장은 내부 FA 선수들을 순차적으로 만나고 있다고 말했다. 선수별 제안 조건과 합의 여부는 공개되지 않았다.",
-            "url": "https://m.sports.naver.com/kbaseball/article/468/0001285830",
-            "tier": "reported",
-            "team_key": "kt",
-            "team_context": "구단 순차 면담"
-          },
-          {
-            "tier": "reported",
-            "source_name": "스포티비뉴스",
-            "published_on": "2026-11-26",
-            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1021894",
-            "title": "KT 단장, 내부 FA 6명과 순차적으로 만나는 중",
-            "summary": "나도현 단장이 내부 FA 선수들을 순차적으로 만나고 있다고 설명했다. 선수별 만남 날짜와 계약 조건은 공개되지 않았다.",
-            "reporter": "최원영",
-            "published_at": "2026-11-26T07:20:00+09:00",
-            "team_context": "내부 FA 협상",
-            "team_key": "kt"
-          }
-        ],
-        "team_labels": {
-          "kt": "계약 후 트레이드 가능성"
-        },
-        "contact_team_keys": []
-      },
-      {
         "player_id": "p-0020",
         "sources": [
           {
@@ -1358,13 +1044,24 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0009.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=64166",
       "grade": "A",
-      "contract_status": "pending",
-      "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_status": "moved",
+      "destination_team_key": "doosan",
+      "contract_source_url": "https://www.mt.co.kr/amp/sports/2026/12/21/202612211125777965O",
+      "current_contract": {
+        "term": "3년",
+        "total_won": 1400000000,
+        "signing_bonus_won": 300000000,
+        "salary_total_won": 600000000,
+        "options_won": 500000000,
+        "max_total": true
+      },
       "position": "중견수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
-      "position_detail": "2026 KBO 정규시즌 KT 중견수 85경기, 선발 19경기, 수비 307 1/3이닝"
+      "position_detail": "2026 KBO 정규시즌 KT 중견수 85경기, 선발 19경기, 수비 307 1/3이닝",
+      "sign_and_trade": {
+        "contract_team_key": "kt",
+        "trade_id": "trade-2026-12-21-doosan-kt"
+      }
     },
     {
       "id": "p-0010",
@@ -1417,10 +1114,17 @@ window.STOVE_DATA = {
       "photo": "assets/players/p-0012.jpg",
       "profile_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=79365",
       "grade": "B",
-      "contract_status": "pending",
-      "destination_team_key": null,
-      "contract_source_url": null,
-      "current_contract": null,
+      "contract_status": "moved",
+      "destination_team_key": "doosan",
+      "contract_source_url": "https://www.fnnews.com/news/202612211504046293",
+      "current_contract": {
+        "term": "4년",
+        "total_won": 5000000000,
+        "signing_bonus_won": 2600000000,
+        "salary_total_won": 1200000000,
+        "options_won": 1200000000,
+        "max_total": true
+      },
       "position": "포수",
       "position_source_url": "https://www.koreabaseball.com/Record/Player/Defense/Basic.aspx",
       "position_detail": "2026 KBO 정규시즌 LG 포수 127경기, 선발 102경기, 수비 915 2/3이닝"
@@ -3156,6 +2860,13 @@ window.STOVE_DATA = {
       ],
       "articles": [
         {
+          "title": "배정대 두산행 · 사인 앤 트레이드 · 3년 최대 14억 원",
+          "publisher": "OSEN · 두산·KT 발표 인용",
+          "date": "2026-12-21",
+          "tier": "official",
+          "url": "https://www.mt.co.kr/amp/sports/2026/12/21/202612211125777965O"
+        },
+        {
           "title": "김상수 잔류 확정, KT 내부 FA 5명은 미계약",
           "publisher": "스포티비뉴스",
           "reporter": "최원영",
@@ -3681,6 +3392,13 @@ window.STOVE_DATA = {
         "p-0010"
       ],
       "articles": [
+        {
+          "title": "박동원 두산 이적 · 4년 최대 50억 원",
+          "publisher": "파이낸셜뉴스 · 두산 발표 인용",
+          "date": "2026-12-21",
+          "tier": "official",
+          "url": "https://www.fnnews.com/news/202612211504046293"
+        },
         {
           "title": "LG와 박동원, 잔류 여부는 계약 조건이 관건",
           "publisher": "엑스포츠뉴스",
@@ -14256,6 +13974,276 @@ window.STOVE_DATA = {
     }
   },
   "events": [
+    {
+      "id": "trade-2026-12-21-doosan-kt",
+      "category": "trade",
+      "type": "sign_and_trade",
+      "announced_on": "2026-12-21",
+      "effective_on": null,
+      "checked_on": "2026-12-21",
+      "status": "confirmed",
+      "summary": "두산은 배정대를, KT는 김기연과 천현재를 영입한 2대1 사인 앤 트레이드",
+      "impact": "두산은 KT와 맺은 배정대의 FA 계약(3년 최대 14억 원)을 승계해 외야를 보강했다. KT는 1군 경험이 있는 포수 김기연과 타격·주루가 강점인 외야수 천현재를 확보했다.",
+      "source_type": "report_quoting_club",
+      "source_title": "OSEN · 두산·KT 구단 발표 인용",
+      "source_url": "https://www.mt.co.kr/amp/sports/2026/12/21/202612211125777965O",
+      "corrections": [],
+      "sides": [
+        {
+          "team_key": "doosan",
+          "received": [
+            {
+              "kind": "player",
+              "name": "배정대",
+              "position": "중견수",
+              "photo": "assets/players/p-0009.jpg",
+              "photo_source_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=64166",
+              "details": {
+                "kind": "hitter",
+                "hand": "우타",
+                "throw_bat": "우투우타",
+                "size": "185cm · 80kg",
+                "schools": [
+                  "도신초",
+                  "성남중",
+                  "성남고",
+                  "디지털문예대"
+                ],
+                "salary": "2.6억 원",
+                "seasons": {
+                  "2023": {
+                    "team": "KT",
+                    "G": "97",
+                    "PA": "361",
+                    "AVG": "0.277",
+                    "OBP": "0.356",
+                    "SLG": "0.347",
+                    "HR": "2",
+                    "RBI": "38",
+                    "SB": "13",
+                    "OPS": "0.703"
+                  },
+                  "2024": {
+                    "team": "KT",
+                    "G": "113",
+                    "PA": "473",
+                    "AVG": "0.275",
+                    "OBP": "0.355",
+                    "SLG": "0.394",
+                    "HR": "7",
+                    "RBI": "59",
+                    "SB": "9",
+                    "OPS": "0.749"
+                  },
+                  "2025": {
+                    "team": "KT",
+                    "G": "99",
+                    "PA": "276",
+                    "AVG": "0.204",
+                    "OBP": "0.279",
+                    "SLG": "0.292",
+                    "HR": "2",
+                    "RBI": "28",
+                    "SB": "6",
+                    "OPS": "0.571"
+                  },
+                  "2026": {
+                    "team": "KT",
+                    "G": "95",
+                    "PA": "129",
+                    "AVG": "0.214",
+                    "OBP": "0.273",
+                    "SLG": "0.316",
+                    "HR": "0",
+                    "RBI": "14",
+                    "SB": "3",
+                    "OPS": "0.589"
+                  }
+                },
+                "advanced": {
+                  "source": {
+                    "name": "봄데연구소",
+                    "url": "https://bomdelab.com/players/64166/"
+                  },
+                  "rows": [
+                    {
+                      "season": "2026",
+                      "league": "KBO",
+                      "wrc": "53",
+                      "war": "-0.27"
+                    },
+                    {
+                      "season": "2025",
+                      "league": "KBO",
+                      "wrc": "55",
+                      "war": "-0.46"
+                    },
+                    {
+                      "season": "2024",
+                      "league": "KBO",
+                      "wrc": "92",
+                      "war": "1.17"
+                    },
+                    {
+                      "season": "2023",
+                      "league": "KBO",
+                      "wrc": "90",
+                      "war": "0.92"
+                    }
+                  ],
+                  "note": "지표는 출처의 산식을 사용했습니다."
+                },
+                "history": "LG → KT → 두산",
+                "source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=64166"
+              },
+              "player_id": "p-0009"
+            }
+          ]
+        },
+        {
+          "team_key": "kt",
+          "received": [
+            {
+              "kind": "player",
+              "name": "김기연",
+              "position": "포수",
+              "photo": "assets/players/trade-66112.jpg",
+              "photo_source_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=66112",
+              "details": {
+                "kind": "hitter",
+                "throw_bat": "우투우타",
+                "size": "178cm · 106kg",
+                "schools": [
+                  "광주수창초",
+                  "진흥중",
+                  "진흥고"
+                ],
+                "salary": "9,500만 원",
+                "history": "LG → 두산 → KT",
+                "seasons": {
+                  "2023": {
+                    "G": "28",
+                    "PA": "40",
+                    "AVG": "0.118",
+                    "OBP": "0.231",
+                    "SLG": "0.118",
+                    "H": "4",
+                    "2B": "0",
+                    "HR": "0",
+                    "RBI": "2",
+                    "SB": "1",
+                    "BB": "5",
+                    "SO": "10",
+                    "OPS": "0.349"
+                  },
+                  "2024": {
+                    "G": "95",
+                    "PA": "283",
+                    "AVG": "0.278",
+                    "OBP": "0.337",
+                    "SLG": "0.377",
+                    "H": "70",
+                    "2B": "10",
+                    "HR": "5",
+                    "RBI": "31",
+                    "SB": "0",
+                    "BB": "22",
+                    "SO": "47",
+                    "OPS": "0.714"
+                  },
+                  "2025": {
+                    "G": "100",
+                    "PA": "245",
+                    "AVG": "0.247",
+                    "OBP": "0.307",
+                    "SLG": "0.315",
+                    "H": "54",
+                    "2B": "9",
+                    "HR": "2",
+                    "RBI": "24",
+                    "SB": "1",
+                    "BB": "19",
+                    "SO": "44",
+                    "OPS": "0.622"
+                  },
+                  "2026": {
+                    "G": "44",
+                    "PA": "65",
+                    "AVG": "0.241",
+                    "OBP": "0.286",
+                    "SLG": "0.259",
+                    "H": "14",
+                    "2B": "1",
+                    "HR": "0",
+                    "RBI": "8",
+                    "SB": "0",
+                    "BB": "3",
+                    "SO": "13",
+                    "OPS": "0.545"
+                  }
+                },
+                "source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=66112"
+              }
+            },
+            {
+              "kind": "player",
+              "name": "천현재",
+              "position": "외야수",
+              "photo": "assets/players/trade-52208.jpg",
+              "photo_source_url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=52208",
+              "details": {
+                "kind": "hitter",
+                "throw_bat": "우투좌타",
+                "size": "183cm · 90kg",
+                "schools": [
+                  "연제초",
+                  "신정중",
+                  "부경고",
+                  "성균관대"
+                ],
+                "history": "두산 → KT",
+                "salary": "3,100만 원",
+                "seasons": {
+                  "2025": {
+                    "G": "3",
+                    "PA": "3",
+                    "AVG": "0.000",
+                    "OBP": "0.000",
+                    "SLG": "0.000",
+                    "H": "0",
+                    "2B": "0",
+                    "HR": "0",
+                    "RBI": "0",
+                    "SB": "0",
+                    "BB": "0",
+                    "SO": "0",
+                    "OPS": "0.000"
+                  }
+                },
+                "futures_seasons": {
+                  "2026": {
+                    "G": "67",
+                    "AVG": "0.372",
+                    "OBP": "0.473",
+                    "SLG": "0.449",
+                    "OPS": "0.922",
+                    "H": "29",
+                    "2B": "2",
+                    "HR": "0",
+                    "RBI": "17",
+                    "SB": "11",
+                    "BB": "14",
+                    "SO": "11"
+                  }
+                },
+                "futures_source_url": "https://www.koreabaseball.com/Futures/Player/HitterDetail.aspx?playerId=52208",
+                "source": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=52208"
+              }
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "non-fa-ham-deok-ju",
       "category": "non_fa",
