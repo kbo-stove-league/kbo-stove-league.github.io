@@ -194,9 +194,9 @@ window.STOVE_DATA = {
     "updated_at": "2026-12-21T07:46:08Z"
   },
   "fa_watch": {
-    "checked_on": "2026-12-21",
-    "as_of": "2026-12-21T16:46:08+09:00",
-    "updated_at": "2026-12-21T16:46:08+09:00",
+    "checked_on": "2026-12-23",
+    "as_of": "2026-12-23T12:46:51+09:00",
+    "updated_at": "2026-12-23T12:46:51+09:00",
     "recent_since": "2026-12-08T15:00:00+09:00",
     "players": [
       {
@@ -272,6 +272,18 @@ window.STOVE_DATA = {
           {
             "tier": "reported",
             "team_key": "hanwha",
+            "published_on": "2026-12-23",
+            "published_at": "2026-12-23T00:47:22+09:00",
+            "source_name": "스포츠조선",
+            "reporter": "고재완",
+            "team_context": "한화 잔류 전망 보도",
+            "title": "포수 FA 최재훈, 한화 잔류 가능성 보도",
+            "summary": "이번 계약의 제안 기간과 금액은 공개되지 않았다. 스포츠조선은 허인서 중심으로 포수진을 꾸리는 한화에서 단기 계약으로 잔류할 가능성을 전망했다.",
+            "url": "https://www.sportschosun.com/baseball/2026-12-22/202612230100132340009910"
+          },
+          {
+            "tier": "reported",
+            "team_key": "hanwha",
             "published_on": "2026-12-18",
             "published_at": "2026-12-18T08:13:00+09:00",
             "source_name": "OSEN · 조선비즈 게재",
@@ -327,7 +339,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "hanwha": "잔류 협상 진전 더뎌"
+          "hanwha": "한화 잔류 전망 보도"
         },
         "contact_team_keys": [
           "hanwha"
@@ -336,6 +348,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0014",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "doosan",
+            "published_on": "2026-12-22",
+            "published_at": "2026-12-22T13:28:00+09:00",
+            "source_name": "스포츠경향",
+            "reporter": "김하진",
+            "team_context": "잔류 계약 미정",
+            "title": "두산, 내부 FA 박치국과 계약 남겨둬",
+            "summary": "이번 계약의 제안 기간과 금액은 공개되지 않았다. 스포츠경향은 두산의 내부 FA 가운데 박치국이 아직 계약을 맺지 않았다고 전했다.",
+            "url": "https://sports.khan.co.kr/article/202612221328003"
+          },
           {
             "tier": "reported",
             "team_key": "doosan",
@@ -406,7 +430,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "doosan": "에이전트 면담 예정"
+          "doosan": "잔류 계약 미정"
         },
         "contact_team_keys": [
           "doosan"
@@ -415,6 +439,18 @@ window.STOVE_DATA = {
       {
         "player_id": "p-0004",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-22",
+            "published_at": "2026-12-22T07:11:00+09:00",
+            "source_name": "OSEN · 머니투데이 게재",
+            "reporter": "이후광",
+            "team_context": "계약까지 시간 필요",
+            "title": "KT, 김민수 등 내부 FA 4명 계약까지 시간 필요",
+            "summary": "김민수에게 제시한 기간과 금액은 공개되지 않았다. KT 관계자는 배정대 트레이드 뒤 남은 내부 FA 4명의 계약까지 시간이 더 걸릴 것으로 봤다.",
+            "url": "https://www.mt.co.kr/sports/2026/12/22/202612220007773764O"
+          },
           {
             "tier": "reported",
             "team_key": "kt",
@@ -513,13 +549,25 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "연말까지 시장 지켜봄"
+          "kt": "계약까지 시간 필요"
         },
         "contact_team_keys": []
       },
       {
         "player_id": "p-0005",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-22",
+            "published_at": "2026-12-22T07:11:00+09:00",
+            "source_name": "OSEN · 머니투데이 게재",
+            "reporter": "이후광",
+            "team_context": "계약까지 시간 필요",
+            "title": "KT, 한승혁 등 내부 FA 4명 계약까지 시간 필요",
+            "summary": "한승혁에게 제시한 기간과 금액은 공개되지 않았다. KT 관계자는 배정대 트레이드 뒤 남은 내부 FA 4명의 계약까지 시간이 더 걸릴 것으로 봤다.",
+            "url": "https://www.mt.co.kr/sports/2026/12/22/202612220007773764O"
+          },
           {
             "tier": "reported",
             "team_key": "kt",
@@ -618,13 +666,25 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "연말까지 시장 지켜봄"
+          "kt": "계약까지 시간 필요"
         },
         "contact_team_keys": []
       },
       {
         "player_id": "p-0007",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-22",
+            "published_at": "2026-12-22T07:11:00+09:00",
+            "source_name": "OSEN · 머니투데이 게재",
+            "reporter": "이후광",
+            "team_context": "계약까지 시간 필요",
+            "title": "KT, 오윤석 등 내부 FA 4명 계약까지 시간 필요",
+            "summary": "오윤석에게 제시한 기간과 금액은 공개되지 않았다. KT 관계자는 배정대 트레이드 뒤 남은 내부 FA 4명의 계약까지 시간이 더 걸릴 것으로 봤다.",
+            "url": "https://www.mt.co.kr/sports/2026/12/22/202612220007773764O"
+          },
           {
             "tier": "reported",
             "team_key": "kt",
@@ -723,13 +783,25 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "연말까지 시장 지켜봄"
+          "kt": "계약까지 시간 필요"
         },
         "contact_team_keys": []
       },
       {
         "player_id": "p-0008",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "kt",
+            "published_on": "2026-12-22",
+            "published_at": "2026-12-22T07:11:00+09:00",
+            "source_name": "OSEN · 머니투데이 게재",
+            "reporter": "이후광",
+            "team_context": "계약까지 시간 필요",
+            "title": "KT, 김민혁 등 내부 FA 4명 계약까지 시간 필요",
+            "summary": "김민혁에게 제시한 기간과 금액은 공개되지 않았다. KT 관계자는 배정대 트레이드 뒤 남은 내부 FA 4명의 계약까지 시간이 더 걸릴 것으로 봤다.",
+            "url": "https://www.mt.co.kr/sports/2026/12/22/202612220007773764O"
+          },
           {
             "tier": "reported",
             "team_key": "kt",
@@ -828,13 +900,25 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "kt": "계약 후 트레이드 가능성"
+          "kt": "계약까지 시간 필요"
         },
         "contact_team_keys": []
       },
       {
         "player_id": "p-0020",
         "sources": [
+          {
+            "tier": "reported",
+            "team_key": "nc",
+            "published_on": "2026-12-22",
+            "published_at": "2026-12-22T13:28:00+09:00",
+            "source_name": "스포츠경향",
+            "reporter": "김하진",
+            "team_context": "NC 잔류 전망 보도",
+            "title": "스포츠경향, 권희동의 NC 잔류 가능성 전망",
+            "summary": "이번 계약의 제안 기간과 금액은 공개되지 않았다. 스포츠경향은 NC 잔류 가능성을 높게 봤으며 새 합의는 전하지 않았다.",
+            "url": "https://sports.khan.co.kr/article/202612221328003"
+          },
           {
             "tier": "reported",
             "team_key": "nc",
@@ -872,7 +956,7 @@ window.STOVE_DATA = {
           }
         ],
         "team_labels": {
-          "nc": "잔류 협상"
+          "nc": "NC 잔류 전망 보도"
         },
         "contact_team_keys": [
           "nc"
@@ -7614,8 +7698,8 @@ window.STOVE_DATA = {
   },
   "foreign": {
     "season": 2027,
-    "checked_on": "2026-12-18",
-    "updated_at": "2026-12-18T20:50:07+09:00",
+    "checked_on": "2026-12-23",
+    "updated_at": "2026-12-23T12:46:51+09:00",
     "details": {
       "f-lg-01": {
         "native_name": "Tristan Robert Beck",
@@ -12922,6 +13006,194 @@ window.STOVE_DATA = {
             }
           ]
         }
+      },
+      "f-kt-04": {
+        "native_name": "Michael Clifton Lorenzen",
+        "headline": "150km/h대 포심과 싱커에 체인지업·커터를 섞는 우완 선발",
+        "size": "185cm · 95kg",
+        "schools": [
+          "풀러턴 유니언 고교",
+          "캘리포니아주립대 풀러턴"
+        ],
+        "career": [
+          "신시내티 레즈",
+          "LA 에인절스",
+          "디트로이트 타이거스",
+          "필라델피아 필리스",
+          "텍사스 레인저스",
+          "캔자스시티 로열스",
+          "콜로라도 로키스",
+          "토론토 블루제이스"
+        ],
+        "kbo_teams": [
+          "2027 계약 · KT"
+        ],
+        "awards": [
+          "2023 MLB 아메리칸리그 올스타 선정",
+          "2023년 워싱턴전 노히트노런"
+        ],
+        "hand": "우완",
+        "hand_source": "https://www.mlb.com/player/michael-lorenzen-547179",
+        "arm_slot": "쓰리쿼터",
+        "arm_slot_source": "https://baseballsavant.mlb.com/savant-player/michael-lorenzen-547179?stats=statcast-r-pitching-mlb",
+        "coverage_note": "2024~2026년 MLB 정규시즌 기록. 2027시즌 중 MLB 구단의 제안을 받으면 이적료 지급을 조건으로 이적할 수 있다.",
+        "records": [
+          {
+            "season": "2026",
+            "league": "MLB",
+            "team": "콜로라도·토론토 합계",
+            "stats": {
+              "G": "32",
+              "GS": "25",
+              "IP": "127 1/3",
+              "ERA": "7.21",
+              "WHIP": "1.88",
+              "W": "3",
+              "L": "13",
+              "SO": "90",
+              "BB": "54",
+              "SV": "1"
+            }
+          },
+          {
+            "season": "2025",
+            "league": "MLB",
+            "team": "캔자스시티",
+            "stats": {
+              "G": "27",
+              "GS": "26",
+              "IP": "141 2/3",
+              "ERA": "4.64",
+              "WHIP": "1.33",
+              "W": "7",
+              "L": "11",
+              "SO": "127",
+              "BB": "39",
+              "SV": "0"
+            }
+          },
+          {
+            "season": "2024",
+            "league": "MLB",
+            "team": "텍사스·캔자스시티 합계",
+            "stats": {
+              "G": "26",
+              "GS": "24",
+              "IP": "130 1/3",
+              "ERA": "3.31",
+              "WHIP": "1.24",
+              "W": "7",
+              "L": "6",
+              "SO": "97",
+              "BB": "60",
+              "SV": "0"
+            }
+          }
+        ],
+        "videos": [
+          {
+            "id": "B6MsHt-wPC4",
+            "title": "2023년 워싱턴전 노히트노런 · 아웃 27개",
+            "channel": "MLB"
+          },
+          {
+            "id": "_8eoDUcc8HM",
+            "title": "2025년 LA 에인절스전 · 9탈삼진",
+            "channel": "캔자스시티 로열스"
+          }
+        ],
+        "pitch_mix": {
+          "scope": "2026년 MLB 정규시즌 2,400구 · Baseball Savant",
+          "source": "https://baseballsavant.mlb.com/savant-player/michael-lorenzen-547179?stats=statcast-r-pitching-mlb",
+          "rows": [
+            {
+              "pitch": "체인지업",
+              "usage": "20.4%",
+              "velocity": "136.2",
+              "value": "-8"
+            },
+            {
+              "pitch": "싱커",
+              "usage": "20.3%",
+              "velocity": "150.3",
+              "value": "-11"
+            },
+            {
+              "pitch": "포심",
+              "usage": "18.9%",
+              "velocity": "151.3",
+              "value": "-12"
+            },
+            {
+              "pitch": "커터",
+              "usage": "14.4%",
+              "velocity": "145.0",
+              "value": "-2"
+            },
+            {
+              "pitch": "커브",
+              "usage": "10.5%",
+              "velocity": "133.1",
+              "value": "-5"
+            },
+            {
+              "pitch": "스위퍼",
+              "usage": "8.0%",
+              "velocity": "133.3",
+              "value": "-3"
+            },
+            {
+              "pitch": "슬라이더",
+              "usage": "7.5%",
+              "velocity": "138.9",
+              "value": "-1"
+            }
+          ],
+          "note": "구종가치는 Baseball Savant의 투수 기준 누적 Run Value이며, 구속은 mph를 km/h로 환산했다."
+        },
+        "scouting": {
+          "strength": "최근 세 시즌 모두 24경기 이상 선발 등판. 2026년에는 일곱 구종을 모두 7% 이상 던짐",
+          "risk": "2026년 127⅓이닝에서 23홈런 허용. 포심과 싱커의 장타 억제가 관건",
+          "source": "https://baseballsavant.mlb.com/savant-player/michael-lorenzen-547179?stats=statcast-r-pitching-mlb"
+        },
+        "stats_source": "https://baseballsavant.mlb.com/savant-player/michael-lorenzen-547179?stats=statcast-r-pitching-mlb",
+        "profile_source": "https://www.mlb.com/player/michael-lorenzen-547179",
+        "advanced": {
+          "source": "https://www.baseball-reference.com/players/l/lorenmi01.shtml",
+          "note": "FIP와 WAR는 Baseball-Reference 기준이며, K%와 BB%는 상대 타자 수를 기준으로 계산했다.",
+          "rows": [
+            {
+              "season": "2026",
+              "league": "MLB",
+              "fip": "5.45",
+              "k": "14.5%",
+              "bb": "8.7%",
+              "war": "-2.0"
+            },
+            {
+              "season": "2025",
+              "league": "MLB",
+              "fip": "4.59",
+              "k": "21.0%",
+              "bb": "6.4%",
+              "war": "0.4"
+            },
+            {
+              "season": "2024",
+              "league": "MLB",
+              "fip": "4.89",
+              "k": "18.1%",
+              "bb": "11.2%",
+              "war": "2.5"
+            }
+          ]
+        },
+        "sources": [
+          "https://www.xportsnews.com/article/2231068",
+          "https://www.mlb.com/player/michael-lorenzen-547179",
+          "https://baseballsavant.mlb.com/savant-player/michael-lorenzen-547179?stats=statcast-r-pitching-mlb",
+          "https://www.baseball-reference.com/players/l/lorenmi01.shtml"
+        ]
       }
     },
     "players": [
@@ -13955,6 +14227,33 @@ window.STOVE_DATA = {
         "country": "캐나다",
         "flag": "assets/flags/ca.png",
         "photo_reference_year": null
+      },
+      {
+        "id": "f-kt-04",
+        "team_key": "kt",
+        "name": "로렌젠",
+        "full_name": "마이클 로렌젠",
+        "slot_group": "foreign",
+        "contract_status": "confirmed",
+        "announcement_date": "2026-12-22",
+        "source_url": "https://www.xportsnews.com/article/2231068",
+        "source_title": "KT 위즈, 마이클 로렌젠 영입 발표 · 엑스포츠뉴스",
+        "source_type": "announcement_report",
+        "contract": {
+          "term": "1년",
+          "currency": "USD",
+          "total": 1000000,
+          "signing_bonus": 200000,
+          "salary": 800000,
+          "source_url": "https://www.xportsnews.com/article/2231068"
+        },
+        "photo": "assets/players/foreign-f-kt-04.png",
+        "photo_source_url": "https://m-en.yna.co.kr/view/AEN20261222005800315",
+        "photo_kind": "club_provided_press_portrait",
+        "position": "투수",
+        "new_signing": true,
+        "country": "미국",
+        "flag": "assets/flags/us.png"
       }
     ]
   },
